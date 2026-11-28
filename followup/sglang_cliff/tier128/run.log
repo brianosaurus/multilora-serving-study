@@ -1,0 +1,31 @@
+2026-11-28T18:44:21 start stock_s1 (stock) load 11.44 9.64 8.98 | module /root/pr/sglang-base/python/sglang/srt/mem_cache/kv_cache_configurator.py
+2026-11-28T18:45:58 stock_s1 ready |  | max_running_requests=4096 | KV #tokens: 600201 | decode graph max 48] mem usage=0.15 GB
+{"rate": 40.0, "ok": 500, "errors": 0, "ttft_ms": {"p50": 73.12303152866662, "p95": 13363.09235584922, "p99": 15195.71366150747}, "tpot_ms": {"p50": 40.32385205496176, "p95": 43.98043656008553}, "tok_per_s": 3060.1, "max_send_lag_s": 0.014}
+2026-11-28T18:47:06 stock_s1 decode log lines: 38, with graph: 16
+2026-11-28T18:47:18 done stock_s1
+2026-11-28T18:47:29 start patched_s1 (patched) load 11.87 10.30 9.32 | module /root/pr/sglang/python/sglang/srt/mem_cache/kv_cache_configurator.py
+2026-11-28T18:48:09 patched_s1 ready | max_running_requests defaults to 128 (was 4096) | max_running_requests=128 | KV #tokens: 599470 | decode graph max 128] mem usage=0.31 GB
+{"rate": 40.0, "ok": 500, "errors": 0, "ttft_ms": {"p50": 40.94082850497216, "p95": 1993.6444025079252, "p99": 2279.5038990047756}, "tpot_ms": {"p50": 11.512485669199817, "p95": 12.519180315627356}, "tok_per_s": 4719.5, "max_send_lag_s": 0.007}
+2026-11-28T18:49:00 patched_s1 decode log lines: 91, with graph: 91
+2026-11-28T18:49:12 done patched_s1
+2026-11-28T18:49:23 start stock_s2 (stock) load 10.96 10.78 9.63 | module /root/pr/sglang-base/python/sglang/srt/mem_cache/kv_cache_configurator.py
+2026-11-28T18:50:00 stock_s2 ready |  | max_running_requests=4096 | KV #tokens: 599470 | decode graph max 48] mem usage=0.15 GB
+{"rate": 40.0, "ok": 500, "errors": 0, "ttft_ms": {"p50": 72.58205802645534, "p95": 13376.724001596447, "p99": 15007.344525993103}, "tpot_ms": {"p50": 40.805208165174534, "p95": 45.43678843742603}, "tok_per_s": 3073.4, "max_send_lag_s": 0.01}
+2026-11-28T18:51:04 stock_s2 decode log lines: 42, with graph: 17
+2026-11-28T18:51:16 done stock_s2
+2026-11-28T18:51:26 start patched_s2 (patched) load 10.96 11.16 9.94 | module /root/pr/sglang/python/sglang/srt/mem_cache/kv_cache_configurator.py
+2026-11-28T18:52:06 patched_s2 ready | max_running_requests defaults to 128 (was 4096) | max_running_requests=128 | KV #tokens: 599470 | decode graph max 128] mem usage=0.31 GB
+{"rate": 40.0, "ok": 500, "errors": 0, "ttft_ms": {"p50": 42.37349849427119, "p95": 2043.3843529841397, "p99": 2525.2186208590865}, "tpot_ms": {"p50": 11.793551528455929, "p95": 12.823504105844629}, "tok_per_s": 4700.4, "max_send_lag_s": 0.002}
+2026-11-28T18:52:57 patched_s2 decode log lines: 91, with graph: 91
+2026-11-28T18:53:09 done patched_s2
+2026-11-28T18:53:19 start stock_s3 (stock) load 9.88 10.72 9.91 | module /root/pr/sglang-base/python/sglang/srt/mem_cache/kv_cache_configurator.py
+2026-11-28T18:53:59 stock_s3 ready |  | max_running_requests=4096 | KV #tokens: 599470 | decode graph max 48] mem usage=0.15 GB
+{"rate": 40.0, "ok": 500, "errors": 0, "ttft_ms": {"p50": 71.51946006342769, "p95": 13353.848402947186, "p99": 15170.894918350969}, "tpot_ms": {"p50": 39.862998389990956, "p95": 43.99930349179175}, "tok_per_s": 3062.9, "max_send_lag_s": 0.006}
+2026-11-28T18:55:02 stock_s3 decode log lines: 43, with graph: 17
+2026-11-28T18:55:14 done stock_s3
+2026-11-28T18:55:25 start patched_s3 (patched) load 8.48 10.11 9.81 | module /root/pr/sglang/python/sglang/srt/mem_cache/kv_cache_configurator.py
+2026-11-28T18:56:05 patched_s3 ready | max_running_requests defaults to 128 (was 4096) | max_running_requests=128 | KV #tokens: 599470 | decode graph max 128] mem usage=0.31 GB
+{"rate": 40.0, "ok": 500, "errors": 0, "ttft_ms": {"p50": 43.36535994661972, "p95": 2003.758712537819, "p99": 2408.4260827791873}, "tpot_ms": {"p50": 11.41594570060444, "p95": 12.51633051231936}, "tok_per_s": 4721.9, "max_send_lag_s": 0.003}
+2026-11-28T18:56:56 patched_s3 decode log lines: 91, with graph: 91
+2026-11-28T18:57:08 done patched_s3
+2026-11-28T18:57:08 DONE_4090_128

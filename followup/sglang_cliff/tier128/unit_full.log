@@ -1,0 +1,1973 @@
+............................................................................... [  1%]
+.................................................. [  2%]
+........................................................................................................................................................................................ [  5%]
+............................................. [  6%]
+........................................................................................................ [  8%]
+......................... [  9%]
+......................................................................... [ 10%]
+............................... [ 11%]
+..................................................................................................... [ 13%]
+............................................................s...................................................... [ 15%]
+.......................................... [ 16%]
+......................................................................... [ 17%]
+............................................................................................................. [ 19%]
+........................................................ [ 20%]
+........................................................................... [ 21%]
+............................................. [ 22%]
+......................s................................................................................................................... [ 25%]
+........................................................ [ 26%]
+................................................... [ 27%]
+............................................................................ [ 28%]
+........................................................................... [ 30%]
+.............................................. [ 31%]
+..................................... [ 31%]
+...................................... [ 32%]
+.................................s.................... [ 33%]
+.................................. [ 34%]
+............................... [ 34%]
+.................................................................. [ 36%]
+............................................................. [ 37%]
+..............................................................sssssssssss.ss...s............................................................................... [ 40%]
+..................................................................... [ 41%]
+.......................... [ 42%]
+...................................................... [ 43%]
+...................................................... [ 44%]
+........................................................................ [ 45%]
+........................................................................ [ 46%]
+........................................................................ [ 48%]
+........................................................................ [ 49%]
+........................................................................ [ 50%]
+........................................................................ [ 52%]
+........................................................................ [ 53%]
+........................................................................ [ 54%]
+........................................................................ [ 56%]
+................................................... [ 57%]
+................................................ [ 58%]
+....................................... [ 58%]
+........................................................ [ 59%]
+.................................................................. [ 61%]
+................................................. [ 62%]
+.............................................................................................F.FFFFFF.F................................................................................................... [ 65%]
+.................................................................. [ 67%]
+............................................................................. [ 68%]
+........................................................... [ 69%]
+................................ [ 70%]
+.............................................................. [ 71%]
+............................................. [ 72%]
+..........s................ssss.s..................ssss.s [ 73%]
+..................ssss.s..................ssss.s..................ssss.. [ 74%]
+...................ssss.......................ssss...................... [ 76%]
+.ssss.......................ssss...................................... [ 77%]
+.................................................................... [ 78%]
+...........ssss..................................................... [ 80%]
+..........................................................ssss.s.. [ 81%]
+.......................ssss.s..........................ssss...........................s....ss..........s...ss..........s...ss.... [ 83%]
+......s...ss..........s...ss................ss..................ss...... [ 85%]
+............ss..................ss................................... [ 86%]
+...ss..........s.......ss..........s.......ss..........s....... [ 87%]
+ss..........s.......ss..........s.......ss..........s.......s.. [ 88%]
+...............ss.........ss................................... [ 90%]
+........................................s.s.s..s..s..s...s.......... [ 91%]
+.......s..s..s..............s.....s....s....s....s....s..........sss.... [ 92%]
+...............ss................ss..............ss..............ss..... [ 94%]
+.........ssssssssssssssssssssssssssssssssssssssssssssssssssssss........................................s.............s............s. [ 96%]
+............s............s.............s............s............ [ 97%]
+.s............s.............s............s.............s........ [ 98%]
+.................s.s.........ssssss....................           [100%]
+==================================== ERRORS ====================================
+_ ERROR collecting registered/unit/server_args/test_server_args_docs_coverage.py _
+test/registered/unit/server_args/test_server_args_docs_coverage.py:51: in <module>
+    _UNDOCUMENTED = _undocumented()
+                    ^^^^^^^^^^^^^^^
+test/registered/unit/server_args/test_server_args_docs_coverage.py:45: in _undocumented
+    lines = _UNDOCUMENTED_PATH.read_text(encoding="utf-8").splitlines()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.12/pathlib.py:1029: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.12/pathlib.py:1015: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/root/pr/sglang/docs/docs/advanced_features/server_arguments_undocumented.txt'
+___ ERROR collecting registered/unit/mem_cache/test_hicache_nixl_storage.py ____
+ImportError while importing test module '/root/pr/sglang/test/registered/unit/mem_cache/test_hicache_nixl_storage.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+python/sglang/srt/mem_cache/storage/nixl/hicache_nixl.py:35: in <module>
+    from nixl._api import nixl_agent, nixl_agent_config, nixlBind
+E   ModuleNotFoundError: No module named 'nixl'
+
+The above exception was the direct cause of the following exception:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test/registered/unit/mem_cache/test_hicache_nixl_storage.py:33: in <module>
+    from sglang.srt.mem_cache.storage.nixl.hicache_nixl import HiCacheNixl
+python/sglang/srt/mem_cache/storage/nixl/hicache_nixl.py:37: in <module>
+    raise ImportError(
+E   ImportError: Please install NIXL by following the instructions at https://github.com/ai-dynamo/nixl/blob/main/README.md to use HiCacheNixl storage backend.
+___ ERROR collecting registered/unit/mem_cache/test_page_interleave_shard.py ___
+ImportError while importing test module '/root/pr/sglang/test/registered/unit/mem_cache/test_page_interleave_shard.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test/registered/unit/mem_cache/test_page_interleave_shard.py:63: in <module>
+    from parameterized import parameterized_class
+E   ModuleNotFoundError: No module named 'parameterized'
+________ ERROR collecting registered/unit/mem_cache/test_umbp_store.py _________
+ImportError while importing test module '/root/pr/sglang/test/registered/unit/mem_cache/test_umbp_store.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test/registered/unit/mem_cache/test_umbp_store.py:14: in <module>
+    import mori.umbp  # noqa: F401
+    ^^^^^^^^^^^^^^^^
+E   ModuleNotFoundError: No module named 'mori'
+=================================== FAILURES ===================================
+_ TestPrefixValidFp8Pool.test_scale_kind_preserves_eager_division (dtype=torch.float32, k_kind='gpu', v_kind='gpu') _
+
+self = <test_prefix_valid_fp8_pool.TestPrefixValidFp8Pool testMethod=test_scale_kind_preserves_eager_division>
+
+    def test_scale_kind_preserves_eager_division(self):
+        """Preserve the BF16 0.1 counterexample and independent K/V scale kinds."""
+        loc = torch.tensor([[2, -1, -1], [5, 1, -1]], device=DEVICE)
+        lengths = torch.tensor([1, 2], dtype=torch.int32, device=DEVICE)
+        kinds = (
+            ("gpu", "gpu"),
+            ("gpu", "python"),
+            ("python", "gpu"),
+            ("cpu", "gpu"),
+            ("gpu", "cpu"),
+        )
+        for dtype in (torch.bfloat16, torch.float16, torch.float32):
+            for k_kind, v_kind in kinds:
+                with self.subTest(dtype=dtype, k_kind=k_kind, v_kind=v_kind):
+                    pool, layer = _make_pool(65, 8), _make_layer(0.1, 0.3)
+                    k_scale = {
+                        "gpu": layer.k_scale,
+                        "python": layer.k_scale_float,
+                        "cpu": layer.k_scale.cpu(),
+                    }[k_kind]
+                    v_scale = {
+                        "gpu": layer.v_scale,
+                        "python": layer.v_scale_float,
+                        "cpu": layer.v_scale.cpu(),
+                    }[v_kind]
+                    k = (
+                        torch.linspace(-2, 2, 390, device=DEVICE)
+                        .to(dtype)
+                        .view(6, 1, 65)
+                    )
+                    k[:, :, 0] = 0.0966796875
+                    v = k.flip(-1)
+>                   with _check_pool_commit(pool, k, v, loc, lengths, k_scale, v_scale):
+
+test/registered/unit/mem_cache/test_prefix_valid_fp8_pool.py:230: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3.12/contextlib.py:144: in __exit__
+    next(self.gen)
+python/sglang/test/kernels/prefix_valid.py:63: in assert_prefix_commit
+    assert_bytes_equal(cache, reference, label)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+actual = tensor([[[-0.2031, -0.2031, -0.2031, -0.2031, -0.2031, -0.2031, -0.2031,
+          -0.2031, -0.2031, -0.2031, -0.2031,...-0.2031, -0.2031, -0.2031, -0.2031, -0.2031,
+          -0.2031, -0.2031]]], device='cuda:0', dtype=torch.float8_e4m3fn)
+expected = tensor([[[165, 165, 165, 165, 165, 165, 165, 165, 165, 165, 165, 165, 165, 165,
+          165, 165, 165, 165, 165, 165...65, 165, 165, 165,
+          165, 165, 165, 165, 165, 165, 165, 165, 165]]], device='cuda:0',
+       dtype=torch.uint8)
+label = 'V cache'
+
+    def assert_bytes_equal(actual, expected, label):
+        # Integer comparison preserves NaN encodings and the sign of zero.
+>       torch.testing.assert_close(
+            actual.contiguous().view(torch.uint8),
+            expected.contiguous().view(torch.uint8),
+            rtol=0,
+            atol=0,
+            msg=lambda message: f"{label}: {message}",
+        )
+E       AssertionError: V cache: Tensor-likes are not equal!
+E       
+E       Mismatched elements: 1 / 520 (0.2%)
+E       Greatest absolute difference: 1 at index (5, 0, 49)
+E       Greatest relative difference: 0.020408162847161293 at index (5, 0, 49)
+
+python/sglang/test/kernels/prefix_valid.py:22: AssertionError
+_ TestPrefixValidFp8Pool.test_scale_kind_preserves_eager_division (dtype=torch.float32, k_kind='gpu', v_kind='python') _
+
+self = <test_prefix_valid_fp8_pool.TestPrefixValidFp8Pool testMethod=test_scale_kind_preserves_eager_division>
+
+    def test_scale_kind_preserves_eager_division(self):
+        """Preserve the BF16 0.1 counterexample and independent K/V scale kinds."""
+        loc = torch.tensor([[2, -1, -1], [5, 1, -1]], device=DEVICE)
+        lengths = torch.tensor([1, 2], dtype=torch.int32, device=DEVICE)
+        kinds = (
+            ("gpu", "gpu"),
+            ("gpu", "python"),
+            ("python", "gpu"),
+            ("cpu", "gpu"),
+            ("gpu", "cpu"),
+        )
+        for dtype in (torch.bfloat16, torch.float16, torch.float32):
+            for k_kind, v_kind in kinds:
+                with self.subTest(dtype=dtype, k_kind=k_kind, v_kind=v_kind):
+                    pool, layer = _make_pool(65, 8), _make_layer(0.1, 0.3)
+                    k_scale = {
+                        "gpu": layer.k_scale,
+                        "python": layer.k_scale_float,
+                        "cpu": layer.k_scale.cpu(),
+                    }[k_kind]
+                    v_scale = {
+                        "gpu": layer.v_scale,
+                        "python": layer.v_scale_float,
+                        "cpu": layer.v_scale.cpu(),
+                    }[v_kind]
+                    k = (
+                        torch.linspace(-2, 2, 390, device=DEVICE)
+                        .to(dtype)
+                        .view(6, 1, 65)
+                    )
+                    k[:, :, 0] = 0.0966796875
+                    v = k.flip(-1)
+>                   with _check_pool_commit(pool, k, v, loc, lengths, k_scale, v_scale):
+
+test/registered/unit/mem_cache/test_prefix_valid_fp8_pool.py:230: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3.12/contextlib.py:144: in __exit__
+    next(self.gen)
+python/sglang/test/kernels/prefix_valid.py:63: in assert_prefix_commit
+    assert_bytes_equal(cache, reference, label)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+actual = tensor([[[-0.2031, -0.2031, -0.2031, -0.2031, -0.2031, -0.2031, -0.2031,
+          -0.2031, -0.2031, -0.2031, -0.2031,...-0.2031, -0.2031, -0.2031, -0.2031, -0.2031,
+          -0.2031, -0.2031]]], device='cuda:0', dtype=torch.float8_e4m3fn)
+expected = tensor([[[165, 165, 165, 165, 165, 165, 165, 165, 165, 165, 165, 165, 165, 165,
+          165, 165, 165, 165, 165, 165...65, 165, 165, 165,
+          165, 165, 165, 165, 165, 165, 165, 165, 165]]], device='cuda:0',
+       dtype=torch.uint8)
+label = 'V cache'
+
+    def assert_bytes_equal(actual, expected, label):
+        # Integer comparison preserves NaN encodings and the sign of zero.
+>       torch.testing.assert_close(
+            actual.contiguous().view(torch.uint8),
+            expected.contiguous().view(torch.uint8),
+            rtol=0,
+            atol=0,
+            msg=lambda message: f"{label}: {message}",
+        )
+E       AssertionError: V cache: Tensor-likes are not equal!
+E       
+E       Mismatched elements: 1 / 520 (0.2%)
+E       Greatest absolute difference: 1 at index (5, 0, 49)
+E       Greatest relative difference: 0.020408162847161293 at index (5, 0, 49)
+
+python/sglang/test/kernels/prefix_valid.py:22: AssertionError
+_ TestPrefixValidFp8Pool.test_scale_kind_preserves_eager_division (dtype=torch.float32, k_kind='python', v_kind='gpu') _
+
+self = <test_prefix_valid_fp8_pool.TestPrefixValidFp8Pool testMethod=test_scale_kind_preserves_eager_division>
+
+    def test_scale_kind_preserves_eager_division(self):
+        """Preserve the BF16 0.1 counterexample and independent K/V scale kinds."""
+        loc = torch.tensor([[2, -1, -1], [5, 1, -1]], device=DEVICE)
+        lengths = torch.tensor([1, 2], dtype=torch.int32, device=DEVICE)
+        kinds = (
+            ("gpu", "gpu"),
+            ("gpu", "python"),
+            ("python", "gpu"),
+            ("cpu", "gpu"),
+            ("gpu", "cpu"),
+        )
+        for dtype in (torch.bfloat16, torch.float16, torch.float32):
+            for k_kind, v_kind in kinds:
+                with self.subTest(dtype=dtype, k_kind=k_kind, v_kind=v_kind):
+                    pool, layer = _make_pool(65, 8), _make_layer(0.1, 0.3)
+                    k_scale = {
+                        "gpu": layer.k_scale,
+                        "python": layer.k_scale_float,
+                        "cpu": layer.k_scale.cpu(),
+                    }[k_kind]
+                    v_scale = {
+                        "gpu": layer.v_scale,
+                        "python": layer.v_scale_float,
+                        "cpu": layer.v_scale.cpu(),
+                    }[v_kind]
+                    k = (
+                        torch.linspace(-2, 2, 390, device=DEVICE)
+                        .to(dtype)
+                        .view(6, 1, 65)
+                    )
+                    k[:, :, 0] = 0.0966796875
+                    v = k.flip(-1)
+>                   with _check_pool_commit(pool, k, v, loc, lengths, k_scale, v_scale):
+
+test/registered/unit/mem_cache/test_prefix_valid_fp8_pool.py:230: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3.12/contextlib.py:144: in __exit__
+    next(self.gen)
+python/sglang/test/kernels/prefix_valid.py:63: in assert_prefix_commit
+    assert_bytes_equal(cache, reference, label)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+actual = tensor([[[-0.2031, -0.2031, -0.2031, -0.2031, -0.2031, -0.2031, -0.2031,
+          -0.2031, -0.2031, -0.2031, -0.2031,...-0.2031, -0.2031, -0.2031, -0.2031, -0.2031,
+          -0.2031, -0.2031]]], device='cuda:0', dtype=torch.float8_e4m3fn)
+expected = tensor([[[165, 165, 165, 165, 165, 165, 165, 165, 165, 165, 165, 165, 165, 165,
+          165, 165, 165, 165, 165, 165...65, 165, 165, 165,
+          165, 165, 165, 165, 165, 165, 165, 165, 165]]], device='cuda:0',
+       dtype=torch.uint8)
+label = 'V cache'
+
+    def assert_bytes_equal(actual, expected, label):
+        # Integer comparison preserves NaN encodings and the sign of zero.
+>       torch.testing.assert_close(
+            actual.contiguous().view(torch.uint8),
+            expected.contiguous().view(torch.uint8),
+            rtol=0,
+            atol=0,
+            msg=lambda message: f"{label}: {message}",
+        )
+E       AssertionError: V cache: Tensor-likes are not equal!
+E       
+E       Mismatched elements: 1 / 520 (0.2%)
+E       Greatest absolute difference: 1 at index (5, 0, 49)
+E       Greatest relative difference: 0.020408162847161293 at index (5, 0, 49)
+
+python/sglang/test/kernels/prefix_valid.py:22: AssertionError
+_ TestPrefixValidFp8Pool.test_scale_kind_preserves_eager_division (dtype=torch.float32, k_kind='cpu', v_kind='gpu') _
+
+self = <test_prefix_valid_fp8_pool.TestPrefixValidFp8Pool testMethod=test_scale_kind_preserves_eager_division>
+
+    def test_scale_kind_preserves_eager_division(self):
+        """Preserve the BF16 0.1 counterexample and independent K/V scale kinds."""
+        loc = torch.tensor([[2, -1, -1], [5, 1, -1]], device=DEVICE)
+        lengths = torch.tensor([1, 2], dtype=torch.int32, device=DEVICE)
+        kinds = (
+            ("gpu", "gpu"),
+            ("gpu", "python"),
+            ("python", "gpu"),
+            ("cpu", "gpu"),
+            ("gpu", "cpu"),
+        )
+        for dtype in (torch.bfloat16, torch.float16, torch.float32):
+            for k_kind, v_kind in kinds:
+                with self.subTest(dtype=dtype, k_kind=k_kind, v_kind=v_kind):
+                    pool, layer = _make_pool(65, 8), _make_layer(0.1, 0.3)
+                    k_scale = {
+                        "gpu": layer.k_scale,
+                        "python": layer.k_scale_float,
+                        "cpu": layer.k_scale.cpu(),
+                    }[k_kind]
+                    v_scale = {
+                        "gpu": layer.v_scale,
+                        "python": layer.v_scale_float,
+                        "cpu": layer.v_scale.cpu(),
+                    }[v_kind]
+                    k = (
+                        torch.linspace(-2, 2, 390, device=DEVICE)
+                        .to(dtype)
+                        .view(6, 1, 65)
+                    )
+                    k[:, :, 0] = 0.0966796875
+                    v = k.flip(-1)
+>                   with _check_pool_commit(pool, k, v, loc, lengths, k_scale, v_scale):
+
+test/registered/unit/mem_cache/test_prefix_valid_fp8_pool.py:230: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3.12/contextlib.py:144: in __exit__
+    next(self.gen)
+python/sglang/test/kernels/prefix_valid.py:63: in assert_prefix_commit
+    assert_bytes_equal(cache, reference, label)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+actual = tensor([[[-0.2031, -0.2031, -0.2031, -0.2031, -0.2031, -0.2031, -0.2031,
+          -0.2031, -0.2031, -0.2031, -0.2031,...-0.2031, -0.2031, -0.2031, -0.2031, -0.2031,
+          -0.2031, -0.2031]]], device='cuda:0', dtype=torch.float8_e4m3fn)
+expected = tensor([[[165, 165, 165, 165, 165, 165, 165, 165, 165, 165, 165, 165, 165, 165,
+          165, 165, 165, 165, 165, 165...65, 165, 165, 165,
+          165, 165, 165, 165, 165, 165, 165, 165, 165]]], device='cuda:0',
+       dtype=torch.uint8)
+label = 'V cache'
+
+    def assert_bytes_equal(actual, expected, label):
+        # Integer comparison preserves NaN encodings and the sign of zero.
+>       torch.testing.assert_close(
+            actual.contiguous().view(torch.uint8),
+            expected.contiguous().view(torch.uint8),
+            rtol=0,
+            atol=0,
+            msg=lambda message: f"{label}: {message}",
+        )
+E       AssertionError: V cache: Tensor-likes are not equal!
+E       
+E       Mismatched elements: 1 / 520 (0.2%)
+E       Greatest absolute difference: 1 at index (5, 0, 49)
+E       Greatest relative difference: 0.020408162847161293 at index (5, 0, 49)
+
+python/sglang/test/kernels/prefix_valid.py:22: AssertionError
+_ TestPrefixValidFp8Pool.test_scale_kind_preserves_eager_division (dtype=torch.float32, k_kind='gpu', v_kind='cpu') _
+
+self = <test_prefix_valid_fp8_pool.TestPrefixValidFp8Pool testMethod=test_scale_kind_preserves_eager_division>
+
+    def test_scale_kind_preserves_eager_division(self):
+        """Preserve the BF16 0.1 counterexample and independent K/V scale kinds."""
+        loc = torch.tensor([[2, -1, -1], [5, 1, -1]], device=DEVICE)
+        lengths = torch.tensor([1, 2], dtype=torch.int32, device=DEVICE)
+        kinds = (
+            ("gpu", "gpu"),
+            ("gpu", "python"),
+            ("python", "gpu"),
+            ("cpu", "gpu"),
+            ("gpu", "cpu"),
+        )
+        for dtype in (torch.bfloat16, torch.float16, torch.float32):
+            for k_kind, v_kind in kinds:
+                with self.subTest(dtype=dtype, k_kind=k_kind, v_kind=v_kind):
+                    pool, layer = _make_pool(65, 8), _make_layer(0.1, 0.3)
+                    k_scale = {
+                        "gpu": layer.k_scale,
+                        "python": layer.k_scale_float,
+                        "cpu": layer.k_scale.cpu(),
+                    }[k_kind]
+                    v_scale = {
+                        "gpu": layer.v_scale,
+                        "python": layer.v_scale_float,
+                        "cpu": layer.v_scale.cpu(),
+                    }[v_kind]
+                    k = (
+                        torch.linspace(-2, 2, 390, device=DEVICE)
+                        .to(dtype)
+                        .view(6, 1, 65)
+                    )
+                    k[:, :, 0] = 0.0966796875
+                    v = k.flip(-1)
+>                   with _check_pool_commit(pool, k, v, loc, lengths, k_scale, v_scale):
+
+test/registered/unit/mem_cache/test_prefix_valid_fp8_pool.py:230: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3.12/contextlib.py:144: in __exit__
+    next(self.gen)
+python/sglang/test/kernels/prefix_valid.py:63: in assert_prefix_commit
+    assert_bytes_equal(cache, reference, label)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+actual = tensor([[[-0.2031, -0.2031, -0.2031, -0.2031, -0.2031, -0.2031, -0.2031,
+          -0.2031, -0.2031, -0.2031, -0.2031,...-0.2031, -0.2031, -0.2031, -0.2031, -0.2031,
+          -0.2031, -0.2031]]], device='cuda:0', dtype=torch.float8_e4m3fn)
+expected = tensor([[[165, 165, 165, 165, 165, 165, 165, 165, 165, 165, 165, 165, 165, 165,
+          165, 165, 165, 165, 165, 165...65, 165, 165, 165,
+          165, 165, 165, 165, 165, 165, 165, 165, 165]]], device='cuda:0',
+       dtype=torch.uint8)
+label = 'V cache'
+
+    def assert_bytes_equal(actual, expected, label):
+        # Integer comparison preserves NaN encodings and the sign of zero.
+>       torch.testing.assert_close(
+            actual.contiguous().view(torch.uint8),
+            expected.contiguous().view(torch.uint8),
+            rtol=0,
+            atol=0,
+            msg=lambda message: f"{label}: {message}",
+        )
+E       AssertionError: V cache: Tensor-likes are not equal!
+E       
+E       Mismatched elements: 1 / 520 (0.2%)
+E       Greatest absolute difference: 1 at index (5, 0, 49)
+E       Greatest relative difference: 0.020408162847161293 at index (5, 0, 49)
+
+python/sglang/test/kernels/prefix_valid.py:22: AssertionError
+_ TestSwaLoadBackReservation.test_reservation_retries_once_after_device_eviction _
+
+self = <test_unified_hicache_transfer_lifecycle.TestSwaLoadBackReservation testMethod=test_reservation_retries_once_after_device_eviction>
+
+    def test_reservation_retries_once_after_device_eviction(self):
+        self._cache(write_policy="write_through", tokens=64)
+        swa = self.allocator.swa_attn_allocator
+        # Tree-owned rows fill the SWA end; once their backups are acked,
+        # device eviction may reclaim them.
+        fillers = 0
+        while self.allocator.swa_available_size() >= 2 * PAGE:
+            fillers += 1
+            self._insert(
+                list(range(100 * fillers, 100 * fillers + PAGE)), 100 * fillers
+            )
+>       self.cache.flush_pending_backups()
+
+test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py:556: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+python/sglang/srt/mem_cache/unified_radix_cache.py:4813: in flush_pending_backups
+    self.cache_controller.start_writing()
+python/sglang/srt/managers/cache_controller.py:1123: in start_writing
+    completion = self.l2_transfer_engine.submit_device_to_host(transfers)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:206: in submit_device_to_host
+    with self._submission(
+/usr/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:163: in _submission
+    start_event = self._start_event(start_event)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:268: in _start_event
+    start_event.record()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <torch.cuda.Event uninitialized>
+stream = <test_unified_hicache_transfer_lifecycle._Stream object at 0x7b4fb06178f0>
+
+    def record(self, stream: Stream | torch.Stream | None = None):
+        r"""Record the event in a given stream.
+    
+        Args:
+            stream (Stream, torch.Stream, optional): Uses ``torch.cuda.current_stream()`` if no stream is specified.
+                The stream's device must match the event's device.
+        """
+        if stream is None:
+            stream = torch.cuda.current_stream()
+        # pyrefly: ignore [bad-argument-type]
+>       super().record(stream)
+E       RuntimeError: expected stream to be a torch.Stream or torch.cuda.Stream object
+
+../venv/lib/python3.12/site-packages/torch/cuda/streams.py:209: RuntimeError
+----------------------------- Captured stderr call -----------------------------
+[2026-11-28 18:00:03] [unified-memory-pool] KVArena allocated: total_bytes=0.00 GB (=4224 B), 2 band(s)
+[2026-11-28 18:00:03] [unified-memory-pool]   band 'window': grow=up, entry_bytes=32, unit_entries=4, entries=132, first_entry=4 (entries [0,4) are the sink)
+[2026-11-28 18:00:03] [unified-memory-pool]   band 'full': grow=down, entry_bytes=32, unit_entries=4, entries=132, first_entry=4 (entries [0,4) are the sink)
+[2026-11-28 18:00:03] [unified-memory-pool] Band('full') ready: grow=down, max_slots=132, min_slot_index=4, page_size=4, num_pages=33, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=True, initial_watermark_page=32, allocatable_pages=32
+[2026-11-28 18:00:03] [unified-memory-pool] Band('window') ready: grow=up, max_slots=132, min_slot_index=4, page_size=4, num_pages=33, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=False, initial_watermark_page=1, allocatable_pages=32
+[2026-11-28 18:00:03] [unified-memory-pool] ChainAllocator ready: window(up) max_slots=132 entry_bytes=32, full(down) max_slots=132 entry_bytes=32, joint available=64
+[2026-11-28 18:00:03] [unified-memory-pool] ============================================================
+[2026-11-28 18:00:03] [unified-memory-pool] UNIFIED MEMORY POOL ENABLED -- sub-pools full(1 layers, entry_bytes=32), window(1 layers, entry_bytes=32)
+[2026-11-28 18:00:03] [unified-memory-pool]   page_size=4, total_bytes=4224 (=0.00 GB), max_num_reqs=1, joint_available=64
+[2026-11-28 18:00:03] [unified-memory-pool] ============================================================
+[2026-11-28 18:00:03] Init Unified Radix Cache. Components: (<ComponentType.FULL: 0>, <ComponentType.WINDOW: 9>). Tree Core: RustUnifiedTreeCoreInspector
+[2026-11-28 18:00:03] HiCache memory headroom: host 423.0 GiB, cgroup 54.3 GiB
+[2026-11-28 18:00:03] Attached hybrid pool stack to UnifiedRadixCache: pools=KV + WINDOW, transfer_layer_id_max=2
+[2026-11-28 18:00:03] cudaHostUnregister failed during host-pool destroy (rc=713, pointer does not correspond to a registered memory region) for ptr=0x7b51d89fd000 size=8576
+------------------------------ Captured log call -------------------------------
+INFO     sglang.srt.mem_cache.kv.memory.arena:arena.py:159 [unified-memory-pool] KVArena allocated: total_bytes=0.00 GB (=4224 B), 2 band(s)
+INFO     sglang.srt.mem_cache.kv.memory.arena:arena.py:167 [unified-memory-pool]   band 'window': grow=up, entry_bytes=32, unit_entries=4, entries=132, first_entry=4 (entries [0,4) are the sink)
+INFO     sglang.srt.mem_cache.kv.memory.arena:arena.py:167 [unified-memory-pool]   band 'full': grow=down, entry_bytes=32, unit_entries=4, entries=132, first_entry=4 (entries [0,4) are the sink)
+INFO     sglang.srt.mem_cache.kv.alloc.band:band.py:561 [unified-memory-pool] Band('full') ready: grow=down, max_slots=132, min_slot_index=4, page_size=4, num_pages=33, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=True, initial_watermark_page=32, allocatable_pages=32
+INFO     sglang.srt.mem_cache.kv.alloc.band:band.py:561 [unified-memory-pool] Band('window') ready: grow=up, max_slots=132, min_slot_index=4, page_size=4, num_pages=33, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=False, initial_watermark_page=1, allocatable_pages=32
+INFO     sglang.srt.mem_cache.kv.alloc.chain:chain.py:428 [unified-memory-pool] ChainAllocator ready: window(up) max_slots=132 entry_bytes=32, full(down) max_slots=132 entry_bytes=32, joint available=64
+INFO     sglang.srt.mem_cache.kv.build:build.py:92 [unified-memory-pool] ============================================================
+INFO     sglang.srt.mem_cache.kv.build:build.py:94 [unified-memory-pool] UNIFIED MEMORY POOL ENABLED -- sub-pools full(1 layers, entry_bytes=32), window(1 layers, entry_bytes=32)
+INFO     sglang.srt.mem_cache.kv.build:build.py:94 [unified-memory-pool]   page_size=4, total_bytes=4224 (=0.00 GB), max_num_reqs=1, joint_available=64
+INFO     sglang.srt.mem_cache.kv.build:build.py:95 [unified-memory-pool] ============================================================
+INFO     sglang.srt.mem_cache.unified_radix_cache:unified_radix_cache.py:428 Init Unified Radix Cache. Components: (<ComponentType.FULL: 0>, <ComponentType.WINDOW: 9>). Tree Core: RustUnifiedTreeCoreInspector
+INFO     sglang.srt.mem_cache.host_memory:host_memory.py:213 HiCache memory headroom: host 423.0 GiB, cgroup 54.3 GiB
+INFO     sglang.srt.mem_cache.hybrid_cache.hybrid_pool_assembler:hybrid_pool_assembler.py:2579 Attached hybrid pool stack to UnifiedRadixCache: pools=KV + WINDOW, transfer_layer_id_max=2
+WARNING  sglang.srt.mem_cache.pool_host.common:common.py:305 cudaHostUnregister failed during host-pool destroy (rc=713, pointer does not correspond to a registered memory region) for ptr=0x7b51d89fd000 size=8576
+_ TestLoadBackAdmission.test_a_later_load_back_moves_a_queued_one_under_pipeline_stages (stages=1) _
+
+self = <test_unified_hicache_transfer_lifecycle.TestLoadBackAdmission testMethod=test_a_later_load_back_moves_a_queued_one_under_pipeline_stages>
+
+    def test_a_later_load_back_moves_a_queued_one_under_pipeline_stages(self):
+        """A later load-back in the same pass is realized by compacting the window
+        band through a queued load-back's rows, which hold no page fixed, on one
+        stage and as the first of two pipeline stages."""
+        for stages in (1, 2):
+            with self.subTest(stages=stages):
+>               self._later_load_back_moves_a_queued_one(stages)
+
+test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py:866: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py:875: in _later_load_back_moves_a_queued_one
+    self.cache.flush_pending_backups()
+python/sglang/srt/mem_cache/unified_radix_cache.py:4813: in flush_pending_backups
+    self.cache_controller.start_writing()
+python/sglang/srt/managers/cache_controller.py:1123: in start_writing
+    completion = self.l2_transfer_engine.submit_device_to_host(transfers)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:206: in submit_device_to_host
+    with self._submission(
+/usr/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:163: in _submission
+    start_event = self._start_event(start_event)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:268: in _start_event
+    start_event.record()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <torch.cuda.Event uninitialized>
+stream = <test_unified_hicache_transfer_lifecycle._Stream object at 0x7b4ff94e05c0>
+
+    def record(self, stream: Stream | torch.Stream | None = None):
+        r"""Record the event in a given stream.
+    
+        Args:
+            stream (Stream, torch.Stream, optional): Uses ``torch.cuda.current_stream()`` if no stream is specified.
+                The stream's device must match the event's device.
+        """
+        if stream is None:
+            stream = torch.cuda.current_stream()
+        # pyrefly: ignore [bad-argument-type]
+>       super().record(stream)
+E       RuntimeError: expected stream to be a torch.Stream or torch.cuda.Stream object
+
+../venv/lib/python3.12/site-packages/torch/cuda/streams.py:209: RuntimeError
+_ TestLoadBackAdmission.test_a_later_load_back_moves_a_queued_one_under_pipeline_stages (stages=2) _
+
+self = <test_unified_hicache_transfer_lifecycle.TestLoadBackAdmission testMethod=test_a_later_load_back_moves_a_queued_one_under_pipeline_stages>
+
+    def test_a_later_load_back_moves_a_queued_one_under_pipeline_stages(self):
+        """A later load-back in the same pass is realized by compacting the window
+        band through a queued load-back's rows, which hold no page fixed, on one
+        stage and as the first of two pipeline stages."""
+        for stages in (1, 2):
+            with self.subTest(stages=stages):
+>               self._later_load_back_moves_a_queued_one(stages)
+
+test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py:866: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py:875: in _later_load_back_moves_a_queued_one
+    self.cache.flush_pending_backups()
+python/sglang/srt/mem_cache/unified_radix_cache.py:4813: in flush_pending_backups
+    self.cache_controller.start_writing()
+python/sglang/srt/managers/cache_controller.py:1123: in start_writing
+    completion = self.l2_transfer_engine.submit_device_to_host(transfers)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:206: in submit_device_to_host
+    with self._submission(
+/usr/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:163: in _submission
+    start_event = self._start_event(start_event)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:268: in _start_event
+    start_event.record()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <torch.cuda.Event uninitialized>
+stream = <test_unified_hicache_transfer_lifecycle._Stream object at 0x7b4ff8503920>
+
+    def record(self, stream: Stream | torch.Stream | None = None):
+        r"""Record the event in a given stream.
+    
+        Args:
+            stream (Stream, torch.Stream, optional): Uses ``torch.cuda.current_stream()`` if no stream is specified.
+                The stream's device must match the event's device.
+        """
+        if stream is None:
+            stream = torch.cuda.current_stream()
+        # pyrefly: ignore [bad-argument-type]
+>       super().record(stream)
+E       RuntimeError: expected stream to be a torch.Stream or torch.cuda.Stream object
+
+../venv/lib/python3.12/site-packages/torch/cuda/streams.py:209: RuntimeError
+_ TestLoadBackAdmission.test_host_match_stays_pinned_while_reclaim_evicts_host_leaves _
+
+self = <sglang.srt.mem_cache.unified_radix_cache.UnifiedRadixCache object at 0x7b4ff899fef0>
+ct = <ComponentType.FULL: 0>, walk_quota = 16, request_cnt = 16
+tracker = {<ComponentType.FULL: 0>: 0, <ComponentType.WINDOW: 9>: 0}
+target_reached = <function UnifiedRadixCache._evict_components.<locals>.target_reached at 0x7b4f622828e0>
+demand = None, satisfied = None
+
+    def _evict_device_walk(
+        self,
+        ct: ComponentType,
+        walk_quota: int,
+        request_cnt: int,
+        tracker: dict[ComponentType, int],
+        target_reached: Callable[[ComponentType], bool],
+        demand: Optional[dict[ComponentType, int]],
+        satisfied: Optional[Callable[[], bool]],
+    ) -> None:
+        """One device-eviction walk: write-back victims queue their copies and
+        demotes, then one wait lands the batch. Queued victims count as
+        evicted, so the walk takes the per-victim walk's victims in its order.
+        One decision can differ: a queued victim's fresh host copy is not
+        host-evictable until its demote, so a later victim's host eviction
+        takes another entry."""
+        pending: list[NodeId] = []
+        pending_tokens = 0
+        # Nodes whose device slots the queued copies read.
+        copied: set[NodeId] = set()
+    
+        def batch_need() -> int:
+            return self._write_back_batch_tokens(
+                ct,
+                request_cnt,
+                tracker,
+                demand,
+                satisfied,
+            )
+    
+        def demote_queued() -> None:
+            nonlocal pending_tokens
+            self._demote_backed_up(pending, tracker)
+            pending_tokens = 0
+            copied.clear()
+    
+        self.tree_core.evict_device_start(ct, walk_quota)
+        try:
+            while True:
+                # Queued victims count as evicted toward the walk's quota.
+                tracker[ct] += pending_tokens
+                node_id, made_progress = self._evict_device_next_node(ct, tracker)
+                tracker[ct] -= pending_tokens
+                if node_id is None:
+                    if not made_progress:
+                        break
+                elif (
+                    pending
+                    and self.tree_core.is_backuped(node_id)
+                    and not self.tree_core.needs_incremental_component_backup(node_id)
+                ):
+                    pending.append(node_id)
+                    pending_tokens += self.tree_core.mark_write_back_queued(node_id)
+                else:
+                    if node_id in copied and self.tree_core.is_backuped(node_id):
+                        # Land the batch first: a demote frees slots its copies read.
+                        demote_queued()
+                    backup_kv = self._evict_device_leaf(node_id, tracker)
+                    if backup_kv is not None:
+                        written = self._execute_and_commit_kv_backup(
+                            backup_kv, write_back=True
+                        )
+                        if written is None and pending:
+                            # Make the queued victims host-evictable, as the
+                            # per-victim walk would have by now, and retry once.
+                            demote_queued()
+                            written = self._execute_and_commit_kv_backup(
+                                backup_kv, write_back=True
+                            )
+                        if written is not None:
+                            pending.append(node_id)
+                            receipt = self.ongoing_write_through.get(node_id)
+                            publish = (
+                                receipt.publish_node_ids if receipt is not None else ()
+                            )
+                            copied.update(publish)
+                            pending_tokens += self.tree_core.mark_write_back_queued(
+                                node_id, publish
+                            )
+                        elif self.tree_core.is_backuped(node_id):
+                            # Keep host KV even if the component state can't be saved.
+                            self._demote(node_id, tracker)
+                            logger.warning(
+                                "write_back: device-only component state dropped "
+                                "without backup due to host memory pressure, node %d",
+                                node_id,
+                            )
+                        elif self._drop_subtree_no_host(node_id, tracker):
+                            logger.warning(
+                                "write_back: KV subtree dropped without backup "
+                                "due to host memory pressure, root node %d",
+                                node_id,
+                            )
+                        else:
+                            logger.warning(
+                                "write_back: backup failed under host memory "
+                                "pressure but subtree drop declined (node "
+                                "locked); root node %d stays device-resident "
+                                "until host space frees",
+                                node_id,
+                            )
+                if pending and pending_tokens >= batch_need():
+>                   demote_queued()
+
+python/sglang/srt/mem_cache/unified_radix_cache.py:1393: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+python/sglang/srt/mem_cache/unified_radix_cache.py:1323: in demote_queued
+    self._demote_backed_up(pending, tracker)
+python/sglang/srt/mem_cache/unified_radix_cache.py:1411: in _demote_backed_up
+    self.writing_check(write_back=True)
+python/sglang/srt/mem_cache/unified_radix_cache.py:4511: in writing_check
+    cc.start_writing()
+python/sglang/srt/managers/cache_controller.py:1123: in start_writing
+    completion = self.l2_transfer_engine.submit_device_to_host(transfers)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:206: in submit_device_to_host
+    with self._submission(
+/usr/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:163: in _submission
+    start_event = self._start_event(start_event)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:268: in _start_event
+    start_event.record()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <torch.cuda.Event uninitialized>
+stream = <test_unified_hicache_transfer_lifecycle._Stream object at 0x7b4ffbd31e80>
+
+    def record(self, stream: Stream | torch.Stream | None = None):
+        r"""Record the event in a given stream.
+    
+        Args:
+            stream (Stream, torch.Stream, optional): Uses ``torch.cuda.current_stream()`` if no stream is specified.
+                The stream's device must match the event's device.
+        """
+        if stream is None:
+            stream = torch.cuda.current_stream()
+        # pyrefly: ignore [bad-argument-type]
+>       super().record(stream)
+E       RuntimeError: expected stream to be a torch.Stream or torch.cuda.Stream object
+
+../venv/lib/python3.12/site-packages/torch/cuda/streams.py:209: RuntimeError
+
+During handling of the above exception, another exception occurred:
+
+self = <sglang.srt.mem_cache.unified_radix_cache.UnifiedRadixCache object at 0x7b4ff899fef0>
+ct = <ComponentType.FULL: 0>, walk_quota = 16, request_cnt = 16
+tracker = {<ComponentType.FULL: 0>: 0, <ComponentType.WINDOW: 9>: 0}
+target_reached = <function UnifiedRadixCache._evict_components.<locals>.target_reached at 0x7b4f622828e0>
+demand = None, satisfied = None
+
+    def _evict_device_walk(
+        self,
+        ct: ComponentType,
+        walk_quota: int,
+        request_cnt: int,
+        tracker: dict[ComponentType, int],
+        target_reached: Callable[[ComponentType], bool],
+        demand: Optional[dict[ComponentType, int]],
+        satisfied: Optional[Callable[[], bool]],
+    ) -> None:
+        """One device-eviction walk: write-back victims queue their copies and
+        demotes, then one wait lands the batch. Queued victims count as
+        evicted, so the walk takes the per-victim walk's victims in its order.
+        One decision can differ: a queued victim's fresh host copy is not
+        host-evictable until its demote, so a later victim's host eviction
+        takes another entry."""
+        pending: list[NodeId] = []
+        pending_tokens = 0
+        # Nodes whose device slots the queued copies read.
+        copied: set[NodeId] = set()
+    
+        def batch_need() -> int:
+            return self._write_back_batch_tokens(
+                ct,
+                request_cnt,
+                tracker,
+                demand,
+                satisfied,
+            )
+    
+        def demote_queued() -> None:
+            nonlocal pending_tokens
+            self._demote_backed_up(pending, tracker)
+            pending_tokens = 0
+            copied.clear()
+    
+        self.tree_core.evict_device_start(ct, walk_quota)
+        try:
+            while True:
+                # Queued victims count as evicted toward the walk's quota.
+                tracker[ct] += pending_tokens
+                node_id, made_progress = self._evict_device_next_node(ct, tracker)
+                tracker[ct] -= pending_tokens
+                if node_id is None:
+                    if not made_progress:
+                        break
+                elif (
+                    pending
+                    and self.tree_core.is_backuped(node_id)
+                    and not self.tree_core.needs_incremental_component_backup(node_id)
+                ):
+                    pending.append(node_id)
+                    pending_tokens += self.tree_core.mark_write_back_queued(node_id)
+                else:
+                    if node_id in copied and self.tree_core.is_backuped(node_id):
+                        # Land the batch first: a demote frees slots its copies read.
+                        demote_queued()
+                    backup_kv = self._evict_device_leaf(node_id, tracker)
+                    if backup_kv is not None:
+                        written = self._execute_and_commit_kv_backup(
+                            backup_kv, write_back=True
+                        )
+                        if written is None and pending:
+                            # Make the queued victims host-evictable, as the
+                            # per-victim walk would have by now, and retry once.
+                            demote_queued()
+                            written = self._execute_and_commit_kv_backup(
+                                backup_kv, write_back=True
+                            )
+                        if written is not None:
+                            pending.append(node_id)
+                            receipt = self.ongoing_write_through.get(node_id)
+                            publish = (
+                                receipt.publish_node_ids if receipt is not None else ()
+                            )
+                            copied.update(publish)
+                            pending_tokens += self.tree_core.mark_write_back_queued(
+                                node_id, publish
+                            )
+                        elif self.tree_core.is_backuped(node_id):
+                            # Keep host KV even if the component state can't be saved.
+                            self._demote(node_id, tracker)
+                            logger.warning(
+                                "write_back: device-only component state dropped "
+                                "without backup due to host memory pressure, node %d",
+                                node_id,
+                            )
+                        elif self._drop_subtree_no_host(node_id, tracker):
+                            logger.warning(
+                                "write_back: KV subtree dropped without backup "
+                                "due to host memory pressure, root node %d",
+                                node_id,
+                            )
+                        else:
+                            logger.warning(
+                                "write_back: backup failed under host memory "
+                                "pressure but subtree drop declined (node "
+                                "locked); root node %d stays device-resident "
+                                "until host space frees",
+                                node_id,
+                            )
+                if pending and pending_tokens >= batch_need():
+                    demote_queued()
+                if not pending and target_reached(ct):
+                    break
+        finally:
+            try:
+>               self._demote_backed_up(pending, tracker)
+
+python/sglang/srt/mem_cache/unified_radix_cache.py:1398: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+python/sglang/srt/mem_cache/unified_radix_cache.py:1411: in _demote_backed_up
+    self.writing_check(write_back=True)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <sglang.srt.mem_cache.unified_radix_cache.UnifiedRadixCache object at 0x7b4ff899fef0>
+write_back = True, finish_count = None
+
+    def writing_check(
+        self, write_back: bool = False, finish_count: Optional[int] = None
+    ) -> None:
+        """Poll write-through completions."""
+        cc = self.cache_controller
+        if cc is None:
+            return
+        if self._fenced_write_acks:
+            self._log_fenced_write_acks()
+    
+        if write_back:
+            # Blocking: submit what is still queued, then wait for every ack.
+            cc.start_writing()
+            while self.ongoing_write_through:
+                for ack in cc.ack_write_queue:
+                    ack.finish_event.synchronize()
+                    for ack_id in ack.node_ids:
+                        if ack_id in self.ongoing_write_through:
+                            self._finish_write_through_ack(ack_id)
+                    self._log_write_ack_metrics(ack)
+                cc.ack_write_queue.clear()
+>               assert len(self.ongoing_write_through) == 0
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E               AssertionError
+
+python/sglang/srt/mem_cache/unified_radix_cache.py:4520: AssertionError
+
+During handling of the above exception, another exception occurred:
+
+self = <test_unified_hicache_transfer_lifecycle.TestLoadBackAdmission testMethod=test_host_match_stays_pinned_while_reclaim_evicts_host_leaves>
+
+    def test_host_match_stays_pinned_while_reclaim_evicts_host_leaves(self):
+>       tokens, expected = self._host_pressure()
+                           ^^^^^^^^^^^^^^^^^^^^^
+
+test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py:669: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py:654: in _host_pressure
+    self.cache.evict(EvictParams(num_tokens=len(match_tokens)))
+python/sglang/srt/mem_cache/unified_radix_cache.py:818: in evict
+    return self._evict(params)
+           ^^^^^^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/unified_radix_cache.py:1081: in _evict
+    self._evict_components(
+python/sglang/srt/mem_cache/unified_radix_cache.py:1264: in _evict_components
+    self._evict_device_walk(
+python/sglang/srt/mem_cache/unified_radix_cache.py:1400: in _evict_device_walk
+    self.tree_core.evict_device_end(ct)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <sglang.test.kits.unified_radix_cache.rust_unified_tree_core_inspector.RustUnifiedTreeCoreInspector object at 0x7b4ff899fa40>
+component_type = <ComponentType.FULL: 0>
+
+    def evict_device_end(self, component_type: ComponentType) -> None:
+>       self._binding.evict_device_end(self._ids.core(component_type))
+E       RuntimeError: Rust TreeCore panicked: assertion `left == right` failed: a device-eviction walk ended with queued write-back victims not demoted
+E         left: 2
+E        right: 0
+
+python/sglang/srt/mem_cache/rust_tree_core/adapter.py:860: RuntimeError
+----------------------------- Captured stderr call -----------------------------
+[2026-11-28 18:00:04] [unified-memory-pool] KVArena allocated: total_bytes=0.00 GB (=4224 B), 2 band(s)
+[2026-11-28 18:00:04] [unified-memory-pool]   band 'window': grow=up, entry_bytes=32, unit_entries=4, entries=132, first_entry=4 (entries [0,4) are the sink)
+[2026-11-28 18:00:04] [unified-memory-pool]   band 'full': grow=down, entry_bytes=32, unit_entries=4, entries=132, first_entry=4 (entries [0,4) are the sink)
+[2026-11-28 18:00:04] [unified-memory-pool] Band('full') ready: grow=down, max_slots=132, min_slot_index=4, page_size=4, num_pages=33, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=True, initial_watermark_page=32, allocatable_pages=32
+[2026-11-28 18:00:04] [unified-memory-pool] Band('window') ready: grow=up, max_slots=132, min_slot_index=4, page_size=4, num_pages=33, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=False, initial_watermark_page=1, allocatable_pages=32
+[2026-11-28 18:00:04] [unified-memory-pool] ChainAllocator ready: window(up) max_slots=132 entry_bytes=32, full(down) max_slots=132 entry_bytes=32, joint available=64
+[2026-11-28 18:00:04] [unified-memory-pool] ============================================================
+[2026-11-28 18:00:04] [unified-memory-pool] UNIFIED MEMORY POOL ENABLED -- sub-pools full(1 layers, entry_bytes=32), window(1 layers, entry_bytes=32)
+[2026-11-28 18:00:04] [unified-memory-pool]   page_size=4, total_bytes=4224 (=0.00 GB), max_num_reqs=1, joint_available=64
+[2026-11-28 18:00:04] [unified-memory-pool] ============================================================
+[2026-11-28 18:00:04] Init Unified Radix Cache. Components: (<ComponentType.FULL: 0>, <ComponentType.WINDOW: 9>). Tree Core: RustUnifiedTreeCoreInspector
+[2026-11-28 18:00:04] HiCache memory headroom: host 422.6 GiB, cgroup 54.3 GiB
+[2026-11-28 18:00:04] Attached hybrid pool stack to UnifiedRadixCache: pools=KV + WINDOW, transfer_layer_id_max=2
+
+thread '<unnamed>' (19836) panicked at src/unified_tree_core.rs:2978:9:
+assertion `left == right` failed: a device-eviction walk ended with queued write-back victims not demoted
+  left: 2
+ right: 0
+[2026-11-28 18:00:04] cudaHostUnregister failed during host-pool destroy (rc=713, pointer does not correspond to a registered memory region) for ptr=0x7b51d89fd000 size=8576
+------------------------------ Captured log call -------------------------------
+INFO     sglang.srt.mem_cache.kv.memory.arena:arena.py:159 [unified-memory-pool] KVArena allocated: total_bytes=0.00 GB (=4224 B), 2 band(s)
+INFO     sglang.srt.mem_cache.kv.memory.arena:arena.py:167 [unified-memory-pool]   band 'window': grow=up, entry_bytes=32, unit_entries=4, entries=132, first_entry=4 (entries [0,4) are the sink)
+INFO     sglang.srt.mem_cache.kv.memory.arena:arena.py:167 [unified-memory-pool]   band 'full': grow=down, entry_bytes=32, unit_entries=4, entries=132, first_entry=4 (entries [0,4) are the sink)
+INFO     sglang.srt.mem_cache.kv.alloc.band:band.py:561 [unified-memory-pool] Band('full') ready: grow=down, max_slots=132, min_slot_index=4, page_size=4, num_pages=33, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=True, initial_watermark_page=32, allocatable_pages=32
+INFO     sglang.srt.mem_cache.kv.alloc.band:band.py:561 [unified-memory-pool] Band('window') ready: grow=up, max_slots=132, min_slot_index=4, page_size=4, num_pages=33, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=False, initial_watermark_page=1, allocatable_pages=32
+INFO     sglang.srt.mem_cache.kv.alloc.chain:chain.py:428 [unified-memory-pool] ChainAllocator ready: window(up) max_slots=132 entry_bytes=32, full(down) max_slots=132 entry_bytes=32, joint available=64
+INFO     sglang.srt.mem_cache.kv.build:build.py:92 [unified-memory-pool] ============================================================
+INFO     sglang.srt.mem_cache.kv.build:build.py:94 [unified-memory-pool] UNIFIED MEMORY POOL ENABLED -- sub-pools full(1 layers, entry_bytes=32), window(1 layers, entry_bytes=32)
+INFO     sglang.srt.mem_cache.kv.build:build.py:94 [unified-memory-pool]   page_size=4, total_bytes=4224 (=0.00 GB), max_num_reqs=1, joint_available=64
+INFO     sglang.srt.mem_cache.kv.build:build.py:95 [unified-memory-pool] ============================================================
+INFO     sglang.srt.mem_cache.unified_radix_cache:unified_radix_cache.py:428 Init Unified Radix Cache. Components: (<ComponentType.FULL: 0>, <ComponentType.WINDOW: 9>). Tree Core: RustUnifiedTreeCoreInspector
+INFO     sglang.srt.mem_cache.host_memory:host_memory.py:213 HiCache memory headroom: host 422.6 GiB, cgroup 54.3 GiB
+INFO     sglang.srt.mem_cache.hybrid_cache.hybrid_pool_assembler:hybrid_pool_assembler.py:2579 Attached hybrid pool stack to UnifiedRadixCache: pools=KV + WINDOW, transfer_layer_id_max=2
+WARNING  sglang.srt.mem_cache.pool_host.common:common.py:305 cudaHostUnregister failed during host-pool destroy (rc=713, pointer does not correspond to a registered memory region) for ptr=0x7b51d89fd000 size=8576
+_ TestLoadBackAdmission.test_pricing_ignores_queued_and_unacknowledged_copies __
+
+self = <test_unified_hicache_transfer_lifecycle.TestLoadBackAdmission testMethod=test_pricing_ignores_queued_and_unacknowledged_copies>
+
+    def test_pricing_ignores_queued_and_unacknowledged_copies(self):
+        self._cache(write_policy="write_through", tokens=64)
+        self._insert(list(range(1, 17)), 100)
+        self.assertTrue(self.controller.write_queue)
+        queued = chain_snapshot(self.allocator)
+>       self.cache.flush_pending_backups()
+
+test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py:762: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+python/sglang/srt/mem_cache/unified_radix_cache.py:4813: in flush_pending_backups
+    self.cache_controller.start_writing()
+python/sglang/srt/managers/cache_controller.py:1123: in start_writing
+    completion = self.l2_transfer_engine.submit_device_to_host(transfers)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:206: in submit_device_to_host
+    with self._submission(
+/usr/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:163: in _submission
+    start_event = self._start_event(start_event)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:268: in _start_event
+    start_event.record()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <torch.cuda.Event uninitialized>
+stream = <test_unified_hicache_transfer_lifecycle._Stream object at 0x7b4f6d80f6e0>
+
+    def record(self, stream: Stream | torch.Stream | None = None):
+        r"""Record the event in a given stream.
+    
+        Args:
+            stream (Stream, torch.Stream, optional): Uses ``torch.cuda.current_stream()`` if no stream is specified.
+                The stream's device must match the event's device.
+        """
+        if stream is None:
+            stream = torch.cuda.current_stream()
+        # pyrefly: ignore [bad-argument-type]
+>       super().record(stream)
+E       RuntimeError: expected stream to be a torch.Stream or torch.cuda.Stream object
+
+../venv/lib/python3.12/site-packages/torch/cuda/streams.py:209: RuntimeError
+----------------------------- Captured stderr call -----------------------------
+[2026-11-28 18:00:04] [unified-memory-pool] KVArena allocated: total_bytes=0.00 GB (=4224 B), 2 band(s)
+[2026-11-28 18:00:04] [unified-memory-pool]   band 'window': grow=up, entry_bytes=32, unit_entries=4, entries=132, first_entry=4 (entries [0,4) are the sink)
+[2026-11-28 18:00:04] [unified-memory-pool]   band 'full': grow=down, entry_bytes=32, unit_entries=4, entries=132, first_entry=4 (entries [0,4) are the sink)
+[2026-11-28 18:00:04] [unified-memory-pool] Band('full') ready: grow=down, max_slots=132, min_slot_index=4, page_size=4, num_pages=33, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=True, initial_watermark_page=32, allocatable_pages=32
+[2026-11-28 18:00:04] [unified-memory-pool] Band('window') ready: grow=up, max_slots=132, min_slot_index=4, page_size=4, num_pages=33, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=False, initial_watermark_page=1, allocatable_pages=32
+[2026-11-28 18:00:04] [unified-memory-pool] ChainAllocator ready: window(up) max_slots=132 entry_bytes=32, full(down) max_slots=132 entry_bytes=32, joint available=64
+[2026-11-28 18:00:04] [unified-memory-pool] ============================================================
+[2026-11-28 18:00:04] [unified-memory-pool] UNIFIED MEMORY POOL ENABLED -- sub-pools full(1 layers, entry_bytes=32), window(1 layers, entry_bytes=32)
+[2026-11-28 18:00:04] [unified-memory-pool]   page_size=4, total_bytes=4224 (=0.00 GB), max_num_reqs=1, joint_available=64
+[2026-11-28 18:00:04] [unified-memory-pool] ============================================================
+[2026-11-28 18:00:04] Init Unified Radix Cache. Components: (<ComponentType.FULL: 0>, <ComponentType.WINDOW: 9>). Tree Core: RustUnifiedTreeCoreInspector
+[2026-11-28 18:00:04] HiCache memory headroom: host 422.6 GiB, cgroup 54.3 GiB
+[2026-11-28 18:00:04] Attached hybrid pool stack to UnifiedRadixCache: pools=KV + WINDOW, transfer_layer_id_max=2
+[2026-11-28 18:00:04] cudaHostUnregister failed during host-pool destroy (rc=713, pointer does not correspond to a registered memory region) for ptr=0x7b51d89fd000 size=8576
+------------------------------ Captured log call -------------------------------
+INFO     sglang.srt.mem_cache.kv.memory.arena:arena.py:159 [unified-memory-pool] KVArena allocated: total_bytes=0.00 GB (=4224 B), 2 band(s)
+INFO     sglang.srt.mem_cache.kv.memory.arena:arena.py:167 [unified-memory-pool]   band 'window': grow=up, entry_bytes=32, unit_entries=4, entries=132, first_entry=4 (entries [0,4) are the sink)
+INFO     sglang.srt.mem_cache.kv.memory.arena:arena.py:167 [unified-memory-pool]   band 'full': grow=down, entry_bytes=32, unit_entries=4, entries=132, first_entry=4 (entries [0,4) are the sink)
+INFO     sglang.srt.mem_cache.kv.alloc.band:band.py:561 [unified-memory-pool] Band('full') ready: grow=down, max_slots=132, min_slot_index=4, page_size=4, num_pages=33, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=True, initial_watermark_page=32, allocatable_pages=32
+INFO     sglang.srt.mem_cache.kv.alloc.band:band.py:561 [unified-memory-pool] Band('window') ready: grow=up, max_slots=132, min_slot_index=4, page_size=4, num_pages=33, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=False, initial_watermark_page=1, allocatable_pages=32
+INFO     sglang.srt.mem_cache.kv.alloc.chain:chain.py:428 [unified-memory-pool] ChainAllocator ready: window(up) max_slots=132 entry_bytes=32, full(down) max_slots=132 entry_bytes=32, joint available=64
+INFO     sglang.srt.mem_cache.kv.build:build.py:92 [unified-memory-pool] ============================================================
+INFO     sglang.srt.mem_cache.kv.build:build.py:94 [unified-memory-pool] UNIFIED MEMORY POOL ENABLED -- sub-pools full(1 layers, entry_bytes=32), window(1 layers, entry_bytes=32)
+INFO     sglang.srt.mem_cache.kv.build:build.py:94 [unified-memory-pool]   page_size=4, total_bytes=4224 (=0.00 GB), max_num_reqs=1, joint_available=64
+INFO     sglang.srt.mem_cache.kv.build:build.py:95 [unified-memory-pool] ============================================================
+INFO     sglang.srt.mem_cache.unified_radix_cache:unified_radix_cache.py:428 Init Unified Radix Cache. Components: (<ComponentType.FULL: 0>, <ComponentType.WINDOW: 9>). Tree Core: RustUnifiedTreeCoreInspector
+INFO     sglang.srt.mem_cache.host_memory:host_memory.py:213 HiCache memory headroom: host 422.6 GiB, cgroup 54.3 GiB
+INFO     sglang.srt.mem_cache.hybrid_cache.hybrid_pool_assembler:hybrid_pool_assembler.py:2579 Attached hybrid pool stack to UnifiedRadixCache: pools=KV + WINDOW, transfer_layer_id_max=2
+WARNING  sglang.srt.mem_cache.pool_host.common:common.py:305 cudaHostUnregister failed during host-pool destroy (rc=713, pointer does not correspond to a registered memory region) for ptr=0x7b51d89fd000 size=8576
+_ TestLoadBackAdmission.test_queued_backup_follows_a_window_move_and_loads_back _
+
+self = <test_unified_hicache_transfer_lifecycle.TestLoadBackAdmission testMethod=test_queued_backup_follows_a_window_move_and_loads_back>
+
+    def test_queued_backup_follows_a_window_move_and_loads_back(self):
+        self._cache(write_policy="write_through", tokens=64)
+        swa = self.allocator.swa_attn_allocator
+        # Window rows below the node, freed once its backup is queued: the
+        # node's window pages then move down into them.
+        gap = self.allocator.alloc(2 * PAGE)
+        tokens = list(range(1, 17))
+        ids, expected = self._insert(tokens, 100)
+        self.assertTrue(self.controller.write_queue)
+        before = self.rows.swa_rows(ids)
+        self.allocator.free(gap)
+        moves = []
+        _record_moves(self.allocator, moves)
+        with _recorded_stream():
+            self.assertGreater(swa._flush(urgent=True), 0)
+        self.assertIn(("move", swa.sub_pool_name), moves)
+        after = self.rows.swa_rows(ids)
+        vacated = before[~torch.isin(before, after)]
+        self.assertGreater(vacated.numel(), 0)
+        # Reuse of the vacated rows: a copy still aimed at them reads this.
+        self.rows.swa[vacated] = -7
+        self._assert_rows(ids, expected, swa_tail=self.window)
+    
+        # Submitted after the move: the copy reads where the rows went.
+>       self.cache.flush_pending_backups()
+
+test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py:793: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+python/sglang/srt/mem_cache/unified_radix_cache.py:4813: in flush_pending_backups
+    self.cache_controller.start_writing()
+python/sglang/srt/managers/cache_controller.py:1123: in start_writing
+    completion = self.l2_transfer_engine.submit_device_to_host(transfers)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:206: in submit_device_to_host
+    with self._submission(
+/usr/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:163: in _submission
+    start_event = self._start_event(start_event)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:268: in _start_event
+    start_event.record()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <torch.cuda.Event uninitialized>
+stream = <test_unified_hicache_transfer_lifecycle._Stream object at 0x7b4ff9077470>
+
+    def record(self, stream: Stream | torch.Stream | None = None):
+        r"""Record the event in a given stream.
+    
+        Args:
+            stream (Stream, torch.Stream, optional): Uses ``torch.cuda.current_stream()`` if no stream is specified.
+                The stream's device must match the event's device.
+        """
+        if stream is None:
+            stream = torch.cuda.current_stream()
+        # pyrefly: ignore [bad-argument-type]
+>       super().record(stream)
+E       RuntimeError: expected stream to be a torch.Stream or torch.cuda.Stream object
+
+../venv/lib/python3.12/site-packages/torch/cuda/streams.py:209: RuntimeError
+----------------------------- Captured stderr call -----------------------------
+[2026-11-28 18:00:04] [unified-memory-pool] KVArena allocated: total_bytes=0.00 GB (=4224 B), 2 band(s)
+[2026-11-28 18:00:04] [unified-memory-pool]   band 'window': grow=up, entry_bytes=32, unit_entries=4, entries=132, first_entry=4 (entries [0,4) are the sink)
+[2026-11-28 18:00:04] [unified-memory-pool]   band 'full': grow=down, entry_bytes=32, unit_entries=4, entries=132, first_entry=4 (entries [0,4) are the sink)
+[2026-11-28 18:00:04] [unified-memory-pool] Band('full') ready: grow=down, max_slots=132, min_slot_index=4, page_size=4, num_pages=33, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=True, initial_watermark_page=32, allocatable_pages=32
+[2026-11-28 18:00:04] [unified-memory-pool] Band('window') ready: grow=up, max_slots=132, min_slot_index=4, page_size=4, num_pages=33, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=False, initial_watermark_page=1, allocatable_pages=32
+[2026-11-28 18:00:04] [unified-memory-pool] ChainAllocator ready: window(up) max_slots=132 entry_bytes=32, full(down) max_slots=132 entry_bytes=32, joint available=64
+[2026-11-28 18:00:04] [unified-memory-pool] ============================================================
+[2026-11-28 18:00:04] [unified-memory-pool] UNIFIED MEMORY POOL ENABLED -- sub-pools full(1 layers, entry_bytes=32), window(1 layers, entry_bytes=32)
+[2026-11-28 18:00:04] [unified-memory-pool]   page_size=4, total_bytes=4224 (=0.00 GB), max_num_reqs=1, joint_available=64
+[2026-11-28 18:00:04] [unified-memory-pool] ============================================================
+[2026-11-28 18:00:04] Init Unified Radix Cache. Components: (<ComponentType.FULL: 0>, <ComponentType.WINDOW: 9>). Tree Core: RustUnifiedTreeCoreInspector
+[2026-11-28 18:00:04] HiCache memory headroom: host 422.5 GiB, cgroup 54.3 GiB
+[2026-11-28 18:00:04] Attached hybrid pool stack to UnifiedRadixCache: pools=KV + WINDOW, transfer_layer_id_max=2
+[2026-11-28 18:00:04] cudaHostUnregister failed during host-pool destroy (rc=713, pointer does not correspond to a registered memory region) for ptr=0x7b51d89fd000 size=8576
+------------------------------ Captured log call -------------------------------
+INFO     sglang.srt.mem_cache.kv.memory.arena:arena.py:159 [unified-memory-pool] KVArena allocated: total_bytes=0.00 GB (=4224 B), 2 band(s)
+INFO     sglang.srt.mem_cache.kv.memory.arena:arena.py:167 [unified-memory-pool]   band 'window': grow=up, entry_bytes=32, unit_entries=4, entries=132, first_entry=4 (entries [0,4) are the sink)
+INFO     sglang.srt.mem_cache.kv.memory.arena:arena.py:167 [unified-memory-pool]   band 'full': grow=down, entry_bytes=32, unit_entries=4, entries=132, first_entry=4 (entries [0,4) are the sink)
+INFO     sglang.srt.mem_cache.kv.alloc.band:band.py:561 [unified-memory-pool] Band('full') ready: grow=down, max_slots=132, min_slot_index=4, page_size=4, num_pages=33, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=True, initial_watermark_page=32, allocatable_pages=32
+INFO     sglang.srt.mem_cache.kv.alloc.band:band.py:561 [unified-memory-pool] Band('window') ready: grow=up, max_slots=132, min_slot_index=4, page_size=4, num_pages=33, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=False, initial_watermark_page=1, allocatable_pages=32
+INFO     sglang.srt.mem_cache.kv.alloc.chain:chain.py:428 [unified-memory-pool] ChainAllocator ready: window(up) max_slots=132 entry_bytes=32, full(down) max_slots=132 entry_bytes=32, joint available=64
+INFO     sglang.srt.mem_cache.kv.build:build.py:92 [unified-memory-pool] ============================================================
+INFO     sglang.srt.mem_cache.kv.build:build.py:94 [unified-memory-pool] UNIFIED MEMORY POOL ENABLED -- sub-pools full(1 layers, entry_bytes=32), window(1 layers, entry_bytes=32)
+INFO     sglang.srt.mem_cache.kv.build:build.py:94 [unified-memory-pool]   page_size=4, total_bytes=4224 (=0.00 GB), max_num_reqs=1, joint_available=64
+INFO     sglang.srt.mem_cache.kv.build:build.py:95 [unified-memory-pool] ============================================================
+INFO     sglang.srt.mem_cache.unified_radix_cache:unified_radix_cache.py:428 Init Unified Radix Cache. Components: (<ComponentType.FULL: 0>, <ComponentType.WINDOW: 9>). Tree Core: RustUnifiedTreeCoreInspector
+INFO     sglang.srt.mem_cache.host_memory:host_memory.py:213 HiCache memory headroom: host 422.5 GiB, cgroup 54.3 GiB
+INFO     sglang.srt.mem_cache.hybrid_cache.hybrid_pool_assembler:hybrid_pool_assembler.py:2579 Attached hybrid pool stack to UnifiedRadixCache: pools=KV + WINDOW, transfer_layer_id_max=2
+WARNING  sglang.srt.mem_cache.pool_host.common:common.py:305 cudaHostUnregister failed during host-pool destroy (rc=713, pointer does not correspond to a registered memory region) for ptr=0x7b51d89fd000 size=8576
+_ TestLoadBackAdmission.test_reserved_rows_moved_before_submission_receive_the_load _
+
+self = <test_unified_hicache_transfer_lifecycle.TestLoadBackAdmission testMethod=test_reserved_rows_moved_before_submission_receive_the_load>
+
+    def test_reserved_rows_moved_before_submission_receive_the_load(self):
+        # A queued load-back's window rows stop being fixed once the tree names
+        # them by owner ids; a move before submission is followed by the copy.
+        self._cache(write_policy="write_through", tokens=64)
+        swa = self.allocator.swa_attn_allocator
+        tokens = list(range(1, 17))
+        ids, expected = self._insert(tokens, 100)
+>       self.cache.flush_pending_backups()
+
+test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py:823: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+python/sglang/srt/mem_cache/unified_radix_cache.py:4813: in flush_pending_backups
+    self.cache_controller.start_writing()
+python/sglang/srt/managers/cache_controller.py:1123: in start_writing
+    completion = self.l2_transfer_engine.submit_device_to_host(transfers)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:206: in submit_device_to_host
+    with self._submission(
+/usr/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:163: in _submission
+    start_event = self._start_event(start_event)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:268: in _start_event
+    start_event.record()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <torch.cuda.Event uninitialized>
+stream = <test_unified_hicache_transfer_lifecycle._Stream object at 0x7b4ff8569ca0>
+
+    def record(self, stream: Stream | torch.Stream | None = None):
+        r"""Record the event in a given stream.
+    
+        Args:
+            stream (Stream, torch.Stream, optional): Uses ``torch.cuda.current_stream()`` if no stream is specified.
+                The stream's device must match the event's device.
+        """
+        if stream is None:
+            stream = torch.cuda.current_stream()
+        # pyrefly: ignore [bad-argument-type]
+>       super().record(stream)
+E       RuntimeError: expected stream to be a torch.Stream or torch.cuda.Stream object
+
+../venv/lib/python3.12/site-packages/torch/cuda/streams.py:209: RuntimeError
+----------------------------- Captured stderr call -----------------------------
+[2026-11-28 18:00:04] [unified-memory-pool] KVArena allocated: total_bytes=0.00 GB (=4224 B), 2 band(s)
+[2026-11-28 18:00:04] [unified-memory-pool]   band 'window': grow=up, entry_bytes=32, unit_entries=4, entries=132, first_entry=4 (entries [0,4) are the sink)
+[2026-11-28 18:00:04] [unified-memory-pool]   band 'full': grow=down, entry_bytes=32, unit_entries=4, entries=132, first_entry=4 (entries [0,4) are the sink)
+[2026-11-28 18:00:04] [unified-memory-pool] Band('full') ready: grow=down, max_slots=132, min_slot_index=4, page_size=4, num_pages=33, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=True, initial_watermark_page=32, allocatable_pages=32
+[2026-11-28 18:00:04] [unified-memory-pool] Band('window') ready: grow=up, max_slots=132, min_slot_index=4, page_size=4, num_pages=33, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=False, initial_watermark_page=1, allocatable_pages=32
+[2026-11-28 18:00:04] [unified-memory-pool] ChainAllocator ready: window(up) max_slots=132 entry_bytes=32, full(down) max_slots=132 entry_bytes=32, joint available=64
+[2026-11-28 18:00:04] [unified-memory-pool] ============================================================
+[2026-11-28 18:00:04] [unified-memory-pool] UNIFIED MEMORY POOL ENABLED -- sub-pools full(1 layers, entry_bytes=32), window(1 layers, entry_bytes=32)
+[2026-11-28 18:00:04] [unified-memory-pool]   page_size=4, total_bytes=4224 (=0.00 GB), max_num_reqs=1, joint_available=64
+[2026-11-28 18:00:04] [unified-memory-pool] ============================================================
+[2026-11-28 18:00:04] Init Unified Radix Cache. Components: (<ComponentType.FULL: 0>, <ComponentType.WINDOW: 9>). Tree Core: RustUnifiedTreeCoreInspector
+[2026-11-28 18:00:04] HiCache memory headroom: host 422.5 GiB, cgroup 54.3 GiB
+[2026-11-28 18:00:04] Attached hybrid pool stack to UnifiedRadixCache: pools=KV + WINDOW, transfer_layer_id_max=2
+[2026-11-28 18:00:04] cudaHostUnregister failed during host-pool destroy (rc=713, pointer does not correspond to a registered memory region) for ptr=0x7b51d89fd000 size=8576
+------------------------------ Captured log call -------------------------------
+INFO     sglang.srt.mem_cache.kv.memory.arena:arena.py:159 [unified-memory-pool] KVArena allocated: total_bytes=0.00 GB (=4224 B), 2 band(s)
+INFO     sglang.srt.mem_cache.kv.memory.arena:arena.py:167 [unified-memory-pool]   band 'window': grow=up, entry_bytes=32, unit_entries=4, entries=132, first_entry=4 (entries [0,4) are the sink)
+INFO     sglang.srt.mem_cache.kv.memory.arena:arena.py:167 [unified-memory-pool]   band 'full': grow=down, entry_bytes=32, unit_entries=4, entries=132, first_entry=4 (entries [0,4) are the sink)
+INFO     sglang.srt.mem_cache.kv.alloc.band:band.py:561 [unified-memory-pool] Band('full') ready: grow=down, max_slots=132, min_slot_index=4, page_size=4, num_pages=33, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=True, initial_watermark_page=32, allocatable_pages=32
+INFO     sglang.srt.mem_cache.kv.alloc.band:band.py:561 [unified-memory-pool] Band('window') ready: grow=up, max_slots=132, min_slot_index=4, page_size=4, num_pages=33, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=False, initial_watermark_page=1, allocatable_pages=32
+INFO     sglang.srt.mem_cache.kv.alloc.chain:chain.py:428 [unified-memory-pool] ChainAllocator ready: window(up) max_slots=132 entry_bytes=32, full(down) max_slots=132 entry_bytes=32, joint available=64
+INFO     sglang.srt.mem_cache.kv.build:build.py:92 [unified-memory-pool] ============================================================
+INFO     sglang.srt.mem_cache.kv.build:build.py:94 [unified-memory-pool] UNIFIED MEMORY POOL ENABLED -- sub-pools full(1 layers, entry_bytes=32), window(1 layers, entry_bytes=32)
+INFO     sglang.srt.mem_cache.kv.build:build.py:94 [unified-memory-pool]   page_size=4, total_bytes=4224 (=0.00 GB), max_num_reqs=1, joint_available=64
+INFO     sglang.srt.mem_cache.kv.build:build.py:95 [unified-memory-pool] ============================================================
+INFO     sglang.srt.mem_cache.unified_radix_cache:unified_radix_cache.py:428 Init Unified Radix Cache. Components: (<ComponentType.FULL: 0>, <ComponentType.WINDOW: 9>). Tree Core: RustUnifiedTreeCoreInspector
+INFO     sglang.srt.mem_cache.host_memory:host_memory.py:213 HiCache memory headroom: host 422.5 GiB, cgroup 54.3 GiB
+INFO     sglang.srt.mem_cache.hybrid_cache.hybrid_pool_assembler:hybrid_pool_assembler.py:2579 Attached hybrid pool stack to UnifiedRadixCache: pools=KV + WINDOW, transfer_layer_id_max=2
+WARNING  sglang.srt.mem_cache.pool_host.common:common.py:305 cudaHostUnregister failed during host-pool destroy (rc=713, pointer does not correspond to a registered memory region) for ptr=0x7b51d89fd000 size=8576
+_ TestLoadBackAdmission.test_shared_budget_reclaims_for_the_load_and_pending_demand _
+
+self = <test_unified_hicache_transfer_lifecycle.TestLoadBackAdmission testMethod=test_shared_budget_reclaims_for_the_load_and_pending_demand>
+
+    def test_shared_budget_reclaims_for_the_load_and_pending_demand(self):
+        # FULL stays resident under a host-only SWA window.
+        self._cache(write_policy="write_through", tokens=80)
+        tokens = list(range(1, 17))
+        _, expected = self._insert(tokens, 100)
+>       self.cache.flush_pending_backups()
+
+test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py:705: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+python/sglang/srt/mem_cache/unified_radix_cache.py:4813: in flush_pending_backups
+    self.cache_controller.start_writing()
+python/sglang/srt/managers/cache_controller.py:1123: in start_writing
+    completion = self.l2_transfer_engine.submit_device_to_host(transfers)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:206: in submit_device_to_host
+    with self._submission(
+/usr/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:163: in _submission
+    start_event = self._start_event(start_event)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:268: in _start_event
+    start_event.record()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <torch.cuda.Event uninitialized>
+stream = <test_unified_hicache_transfer_lifecycle._Stream object at 0x7b4ffa71d9a0>
+
+    def record(self, stream: Stream | torch.Stream | None = None):
+        r"""Record the event in a given stream.
+    
+        Args:
+            stream (Stream, torch.Stream, optional): Uses ``torch.cuda.current_stream()`` if no stream is specified.
+                The stream's device must match the event's device.
+        """
+        if stream is None:
+            stream = torch.cuda.current_stream()
+        # pyrefly: ignore [bad-argument-type]
+>       super().record(stream)
+E       RuntimeError: expected stream to be a torch.Stream or torch.cuda.Stream object
+
+../venv/lib/python3.12/site-packages/torch/cuda/streams.py:209: RuntimeError
+----------------------------- Captured stderr call -----------------------------
+[2026-11-28 18:00:04] [unified-memory-pool] KVArena allocated: total_bytes=0.00 GB (=5248 B), 2 band(s)
+[2026-11-28 18:00:04] [unified-memory-pool]   band 'window': grow=up, entry_bytes=32, unit_entries=4, entries=164, first_entry=4 (entries [0,4) are the sink)
+[2026-11-28 18:00:04] [unified-memory-pool]   band 'full': grow=down, entry_bytes=32, unit_entries=4, entries=164, first_entry=4 (entries [0,4) are the sink)
+[2026-11-28 18:00:04] [unified-memory-pool] Band('full') ready: grow=down, max_slots=164, min_slot_index=4, page_size=4, num_pages=41, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=True, initial_watermark_page=40, allocatable_pages=40
+[2026-11-28 18:00:04] [unified-memory-pool] Band('window') ready: grow=up, max_slots=164, min_slot_index=4, page_size=4, num_pages=41, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=False, initial_watermark_page=1, allocatable_pages=40
+[2026-11-28 18:00:04] [unified-memory-pool] ChainAllocator ready: window(up) max_slots=164 entry_bytes=32, full(down) max_slots=164 entry_bytes=32, joint available=80
+[2026-11-28 18:00:04] [unified-memory-pool] ============================================================
+[2026-11-28 18:00:04] [unified-memory-pool] UNIFIED MEMORY POOL ENABLED -- sub-pools full(1 layers, entry_bytes=32), window(1 layers, entry_bytes=32)
+[2026-11-28 18:00:04] [unified-memory-pool]   page_size=4, total_bytes=5248 (=0.00 GB), max_num_reqs=1, joint_available=80
+[2026-11-28 18:00:04] [unified-memory-pool] ============================================================
+[2026-11-28 18:00:04] Init Unified Radix Cache. Components: (<ComponentType.FULL: 0>, <ComponentType.WINDOW: 9>). Tree Core: RustUnifiedTreeCoreInspector
+[2026-11-28 18:00:04] HiCache memory headroom: host 422.7 GiB, cgroup 54.3 GiB
+[2026-11-28 18:00:04] Attached hybrid pool stack to UnifiedRadixCache: pools=KV + WINDOW, transfer_layer_id_max=2
+[2026-11-28 18:00:04] cudaHostUnregister failed during host-pool destroy (rc=713, pointer does not correspond to a registered memory region) for ptr=0x7b51d89fd000 size=10624
+------------------------------ Captured log call -------------------------------
+INFO     sglang.srt.mem_cache.kv.memory.arena:arena.py:159 [unified-memory-pool] KVArena allocated: total_bytes=0.00 GB (=5248 B), 2 band(s)
+INFO     sglang.srt.mem_cache.kv.memory.arena:arena.py:167 [unified-memory-pool]   band 'window': grow=up, entry_bytes=32, unit_entries=4, entries=164, first_entry=4 (entries [0,4) are the sink)
+INFO     sglang.srt.mem_cache.kv.memory.arena:arena.py:167 [unified-memory-pool]   band 'full': grow=down, entry_bytes=32, unit_entries=4, entries=164, first_entry=4 (entries [0,4) are the sink)
+INFO     sglang.srt.mem_cache.kv.alloc.band:band.py:561 [unified-memory-pool] Band('full') ready: grow=down, max_slots=164, min_slot_index=4, page_size=4, num_pages=41, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=True, initial_watermark_page=40, allocatable_pages=40
+INFO     sglang.srt.mem_cache.kv.alloc.band:band.py:561 [unified-memory-pool] Band('window') ready: grow=up, max_slots=164, min_slot_index=4, page_size=4, num_pages=41, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=False, initial_watermark_page=1, allocatable_pages=40
+INFO     sglang.srt.mem_cache.kv.alloc.chain:chain.py:428 [unified-memory-pool] ChainAllocator ready: window(up) max_slots=164 entry_bytes=32, full(down) max_slots=164 entry_bytes=32, joint available=80
+INFO     sglang.srt.mem_cache.kv.build:build.py:92 [unified-memory-pool] ============================================================
+INFO     sglang.srt.mem_cache.kv.build:build.py:94 [unified-memory-pool] UNIFIED MEMORY POOL ENABLED -- sub-pools full(1 layers, entry_bytes=32), window(1 layers, entry_bytes=32)
+INFO     sglang.srt.mem_cache.kv.build:build.py:94 [unified-memory-pool]   page_size=4, total_bytes=5248 (=0.00 GB), max_num_reqs=1, joint_available=80
+INFO     sglang.srt.mem_cache.kv.build:build.py:95 [unified-memory-pool] ============================================================
+INFO     sglang.srt.mem_cache.unified_radix_cache:unified_radix_cache.py:428 Init Unified Radix Cache. Components: (<ComponentType.FULL: 0>, <ComponentType.WINDOW: 9>). Tree Core: RustUnifiedTreeCoreInspector
+INFO     sglang.srt.mem_cache.host_memory:host_memory.py:213 HiCache memory headroom: host 422.7 GiB, cgroup 54.3 GiB
+INFO     sglang.srt.mem_cache.hybrid_cache.hybrid_pool_assembler:hybrid_pool_assembler.py:2579 Attached hybrid pool stack to UnifiedRadixCache: pools=KV + WINDOW, transfer_layer_id_max=2
+WARNING  sglang.srt.mem_cache.pool_host.common:common.py:305 cudaHostUnregister failed during host-pool destroy (rc=713, pointer does not correspond to a registered memory region) for ptr=0x7b51d89fd000 size=10624
+_ TestWritePolicySwitch.test_incompatible_host_tree_is_rejected_without_side_effects _
+
+self = <sglang.srt.mem_cache.unified_radix_cache.UnifiedRadixCache object at 0x7b4ff856ae70>
+ct = <ComponentType.FULL: 0>, walk_quota = 8, request_cnt = 8
+tracker = {<ComponentType.FULL: 0>: 0, <ComponentType.WINDOW: 9>: 0}
+target_reached = <function UnifiedRadixCache._evict_components.<locals>.target_reached at 0x7b4fb0b32ca0>
+demand = None, satisfied = None
+
+    def _evict_device_walk(
+        self,
+        ct: ComponentType,
+        walk_quota: int,
+        request_cnt: int,
+        tracker: dict[ComponentType, int],
+        target_reached: Callable[[ComponentType], bool],
+        demand: Optional[dict[ComponentType, int]],
+        satisfied: Optional[Callable[[], bool]],
+    ) -> None:
+        """One device-eviction walk: write-back victims queue their copies and
+        demotes, then one wait lands the batch. Queued victims count as
+        evicted, so the walk takes the per-victim walk's victims in its order.
+        One decision can differ: a queued victim's fresh host copy is not
+        host-evictable until its demote, so a later victim's host eviction
+        takes another entry."""
+        pending: list[NodeId] = []
+        pending_tokens = 0
+        # Nodes whose device slots the queued copies read.
+        copied: set[NodeId] = set()
+    
+        def batch_need() -> int:
+            return self._write_back_batch_tokens(
+                ct,
+                request_cnt,
+                tracker,
+                demand,
+                satisfied,
+            )
+    
+        def demote_queued() -> None:
+            nonlocal pending_tokens
+            self._demote_backed_up(pending, tracker)
+            pending_tokens = 0
+            copied.clear()
+    
+        self.tree_core.evict_device_start(ct, walk_quota)
+        try:
+            while True:
+                # Queued victims count as evicted toward the walk's quota.
+                tracker[ct] += pending_tokens
+                node_id, made_progress = self._evict_device_next_node(ct, tracker)
+                tracker[ct] -= pending_tokens
+                if node_id is None:
+                    if not made_progress:
+                        break
+                elif (
+                    pending
+                    and self.tree_core.is_backuped(node_id)
+                    and not self.tree_core.needs_incremental_component_backup(node_id)
+                ):
+                    pending.append(node_id)
+                    pending_tokens += self.tree_core.mark_write_back_queued(node_id)
+                else:
+                    if node_id in copied and self.tree_core.is_backuped(node_id):
+                        # Land the batch first: a demote frees slots its copies read.
+                        demote_queued()
+                    backup_kv = self._evict_device_leaf(node_id, tracker)
+                    if backup_kv is not None:
+                        written = self._execute_and_commit_kv_backup(
+                            backup_kv, write_back=True
+                        )
+                        if written is None and pending:
+                            # Make the queued victims host-evictable, as the
+                            # per-victim walk would have by now, and retry once.
+                            demote_queued()
+                            written = self._execute_and_commit_kv_backup(
+                                backup_kv, write_back=True
+                            )
+                        if written is not None:
+                            pending.append(node_id)
+                            receipt = self.ongoing_write_through.get(node_id)
+                            publish = (
+                                receipt.publish_node_ids if receipt is not None else ()
+                            )
+                            copied.update(publish)
+                            pending_tokens += self.tree_core.mark_write_back_queued(
+                                node_id, publish
+                            )
+                        elif self.tree_core.is_backuped(node_id):
+                            # Keep host KV even if the component state can't be saved.
+                            self._demote(node_id, tracker)
+                            logger.warning(
+                                "write_back: device-only component state dropped "
+                                "without backup due to host memory pressure, node %d",
+                                node_id,
+                            )
+                        elif self._drop_subtree_no_host(node_id, tracker):
+                            logger.warning(
+                                "write_back: KV subtree dropped without backup "
+                                "due to host memory pressure, root node %d",
+                                node_id,
+                            )
+                        else:
+                            logger.warning(
+                                "write_back: backup failed under host memory "
+                                "pressure but subtree drop declined (node "
+                                "locked); root node %d stays device-resident "
+                                "until host space frees",
+                                node_id,
+                            )
+                if pending and pending_tokens >= batch_need():
+>                   demote_queued()
+
+python/sglang/srt/mem_cache/unified_radix_cache.py:1393: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+python/sglang/srt/mem_cache/unified_radix_cache.py:1323: in demote_queued
+    self._demote_backed_up(pending, tracker)
+python/sglang/srt/mem_cache/unified_radix_cache.py:1411: in _demote_backed_up
+    self.writing_check(write_back=True)
+python/sglang/srt/mem_cache/unified_radix_cache.py:4511: in writing_check
+    cc.start_writing()
+python/sglang/srt/managers/cache_controller.py:1123: in start_writing
+    completion = self.l2_transfer_engine.submit_device_to_host(transfers)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:206: in submit_device_to_host
+    with self._submission(
+/usr/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:163: in _submission
+    start_event = self._start_event(start_event)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/l2_transfer.py:268: in _start_event
+    start_event.record()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <torch.cuda.Event uninitialized>
+stream = <test_unified_hicache_transfer_lifecycle._Stream object at 0x7b4ffb0b0e00>
+
+    def record(self, stream: Stream | torch.Stream | None = None):
+        r"""Record the event in a given stream.
+    
+        Args:
+            stream (Stream, torch.Stream, optional): Uses ``torch.cuda.current_stream()`` if no stream is specified.
+                The stream's device must match the event's device.
+        """
+        if stream is None:
+            stream = torch.cuda.current_stream()
+        # pyrefly: ignore [bad-argument-type]
+>       super().record(stream)
+E       RuntimeError: expected stream to be a torch.Stream or torch.cuda.Stream object
+
+../venv/lib/python3.12/site-packages/torch/cuda/streams.py:209: RuntimeError
+
+During handling of the above exception, another exception occurred:
+
+self = <sglang.srt.mem_cache.unified_radix_cache.UnifiedRadixCache object at 0x7b4ff856ae70>
+ct = <ComponentType.FULL: 0>, walk_quota = 8, request_cnt = 8
+tracker = {<ComponentType.FULL: 0>: 0, <ComponentType.WINDOW: 9>: 0}
+target_reached = <function UnifiedRadixCache._evict_components.<locals>.target_reached at 0x7b4fb0b32ca0>
+demand = None, satisfied = None
+
+    def _evict_device_walk(
+        self,
+        ct: ComponentType,
+        walk_quota: int,
+        request_cnt: int,
+        tracker: dict[ComponentType, int],
+        target_reached: Callable[[ComponentType], bool],
+        demand: Optional[dict[ComponentType, int]],
+        satisfied: Optional[Callable[[], bool]],
+    ) -> None:
+        """One device-eviction walk: write-back victims queue their copies and
+        demotes, then one wait lands the batch. Queued victims count as
+        evicted, so the walk takes the per-victim walk's victims in its order.
+        One decision can differ: a queued victim's fresh host copy is not
+        host-evictable until its demote, so a later victim's host eviction
+        takes another entry."""
+        pending: list[NodeId] = []
+        pending_tokens = 0
+        # Nodes whose device slots the queued copies read.
+        copied: set[NodeId] = set()
+    
+        def batch_need() -> int:
+            return self._write_back_batch_tokens(
+                ct,
+                request_cnt,
+                tracker,
+                demand,
+                satisfied,
+            )
+    
+        def demote_queued() -> None:
+            nonlocal pending_tokens
+            self._demote_backed_up(pending, tracker)
+            pending_tokens = 0
+            copied.clear()
+    
+        self.tree_core.evict_device_start(ct, walk_quota)
+        try:
+            while True:
+                # Queued victims count as evicted toward the walk's quota.
+                tracker[ct] += pending_tokens
+                node_id, made_progress = self._evict_device_next_node(ct, tracker)
+                tracker[ct] -= pending_tokens
+                if node_id is None:
+                    if not made_progress:
+                        break
+                elif (
+                    pending
+                    and self.tree_core.is_backuped(node_id)
+                    and not self.tree_core.needs_incremental_component_backup(node_id)
+                ):
+                    pending.append(node_id)
+                    pending_tokens += self.tree_core.mark_write_back_queued(node_id)
+                else:
+                    if node_id in copied and self.tree_core.is_backuped(node_id):
+                        # Land the batch first: a demote frees slots its copies read.
+                        demote_queued()
+                    backup_kv = self._evict_device_leaf(node_id, tracker)
+                    if backup_kv is not None:
+                        written = self._execute_and_commit_kv_backup(
+                            backup_kv, write_back=True
+                        )
+                        if written is None and pending:
+                            # Make the queued victims host-evictable, as the
+                            # per-victim walk would have by now, and retry once.
+                            demote_queued()
+                            written = self._execute_and_commit_kv_backup(
+                                backup_kv, write_back=True
+                            )
+                        if written is not None:
+                            pending.append(node_id)
+                            receipt = self.ongoing_write_through.get(node_id)
+                            publish = (
+                                receipt.publish_node_ids if receipt is not None else ()
+                            )
+                            copied.update(publish)
+                            pending_tokens += self.tree_core.mark_write_back_queued(
+                                node_id, publish
+                            )
+                        elif self.tree_core.is_backuped(node_id):
+                            # Keep host KV even if the component state can't be saved.
+                            self._demote(node_id, tracker)
+                            logger.warning(
+                                "write_back: device-only component state dropped "
+                                "without backup due to host memory pressure, node %d",
+                                node_id,
+                            )
+                        elif self._drop_subtree_no_host(node_id, tracker):
+                            logger.warning(
+                                "write_back: KV subtree dropped without backup "
+                                "due to host memory pressure, root node %d",
+                                node_id,
+                            )
+                        else:
+                            logger.warning(
+                                "write_back: backup failed under host memory "
+                                "pressure but subtree drop declined (node "
+                                "locked); root node %d stays device-resident "
+                                "until host space frees",
+                                node_id,
+                            )
+                if pending and pending_tokens >= batch_need():
+                    demote_queued()
+                if not pending and target_reached(ct):
+                    break
+        finally:
+            try:
+>               self._demote_backed_up(pending, tracker)
+
+python/sglang/srt/mem_cache/unified_radix_cache.py:1398: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+python/sglang/srt/mem_cache/unified_radix_cache.py:1411: in _demote_backed_up
+    self.writing_check(write_back=True)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <sglang.srt.mem_cache.unified_radix_cache.UnifiedRadixCache object at 0x7b4ff856ae70>
+write_back = True, finish_count = None
+
+    def writing_check(
+        self, write_back: bool = False, finish_count: Optional[int] = None
+    ) -> None:
+        """Poll write-through completions."""
+        cc = self.cache_controller
+        if cc is None:
+            return
+        if self._fenced_write_acks:
+            self._log_fenced_write_acks()
+    
+        if write_back:
+            # Blocking: submit what is still queued, then wait for every ack.
+            cc.start_writing()
+            while self.ongoing_write_through:
+                for ack in cc.ack_write_queue:
+                    ack.finish_event.synchronize()
+                    for ack_id in ack.node_ids:
+                        if ack_id in self.ongoing_write_through:
+                            self._finish_write_through_ack(ack_id)
+                    self._log_write_ack_metrics(ack)
+                cc.ack_write_queue.clear()
+>               assert len(self.ongoing_write_through) == 0
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E               AssertionError
+
+python/sglang/srt/mem_cache/unified_radix_cache.py:4520: AssertionError
+
+During handling of the above exception, another exception occurred:
+
+self = <test_unified_hicache_transfer_lifecycle.TestWritePolicySwitch testMethod=test_incompatible_host_tree_is_rejected_without_side_effects>
+
+    def test_incompatible_host_tree_is_rejected_without_side_effects(self):
+        self._cache(write_policy="write_back", tokens=64)
+        self._insert(list(range(1, 9)), 100)
+        self._insert(list(range(1, 17)), 200)
+        # Write-back backs up only the evicted leaf: a host suffix below an
+        # unbacked FULL parent.
+>       self.cache.evict(EvictParams(num_tokens=8))
+
+test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py:945: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+python/sglang/srt/mem_cache/unified_radix_cache.py:818: in evict
+    return self._evict(params)
+           ^^^^^^^^^^^^^^^^^^^
+python/sglang/srt/mem_cache/unified_radix_cache.py:1081: in _evict
+    self._evict_components(
+python/sglang/srt/mem_cache/unified_radix_cache.py:1264: in _evict_components
+    self._evict_device_walk(
+python/sglang/srt/mem_cache/unified_radix_cache.py:1400: in _evict_device_walk
+    self.tree_core.evict_device_end(ct)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <sglang.test.kits.unified_radix_cache.rust_unified_tree_core_inspector.RustUnifiedTreeCoreInspector object at 0x7b4ff8569520>
+component_type = <ComponentType.FULL: 0>
+
+    def evict_device_end(self, component_type: ComponentType) -> None:
+>       self._binding.evict_device_end(self._ids.core(component_type))
+E       RuntimeError: Rust TreeCore panicked: assertion `left == right` failed: a device-eviction walk ended with queued write-back victims not demoted
+E         left: 1
+E        right: 0
+
+python/sglang/srt/mem_cache/rust_tree_core/adapter.py:860: RuntimeError
+----------------------------- Captured stderr call -----------------------------
+[2026-11-28 18:00:04] [unified-memory-pool] KVArena allocated: total_bytes=0.00 GB (=4224 B), 2 band(s)
+[2026-11-28 18:00:04] [unified-memory-pool]   band 'window': grow=up, entry_bytes=32, unit_entries=4, entries=132, first_entry=4 (entries [0,4) are the sink)
+[2026-11-28 18:00:04] [unified-memory-pool]   band 'full': grow=down, entry_bytes=32, unit_entries=4, entries=132, first_entry=4 (entries [0,4) are the sink)
+[2026-11-28 18:00:04] [unified-memory-pool] Band('full') ready: grow=down, max_slots=132, min_slot_index=4, page_size=4, num_pages=33, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=True, initial_watermark_page=32, allocatable_pages=32
+[2026-11-28 18:00:04] [unified-memory-pool] Band('window') ready: grow=up, max_slots=132, min_slot_index=4, page_size=4, num_pages=33, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=False, initial_watermark_page=1, allocatable_pages=32
+[2026-11-28 18:00:04] [unified-memory-pool] ChainAllocator ready: window(up) max_slots=132 entry_bytes=32, full(down) max_slots=132 entry_bytes=32, joint available=64
+[2026-11-28 18:00:04] [unified-memory-pool] ============================================================
+[2026-11-28 18:00:04] [unified-memory-pool] UNIFIED MEMORY POOL ENABLED -- sub-pools full(1 layers, entry_bytes=32), window(1 layers, entry_bytes=32)
+[2026-11-28 18:00:04] [unified-memory-pool]   page_size=4, total_bytes=4224 (=0.00 GB), max_num_reqs=1, joint_available=64
+[2026-11-28 18:00:04] [unified-memory-pool] ============================================================
+[2026-11-28 18:00:04] Init Unified Radix Cache. Components: (<ComponentType.FULL: 0>, <ComponentType.WINDOW: 9>). Tree Core: RustUnifiedTreeCoreInspector
+[2026-11-28 18:00:04] HiCache memory headroom: host 422.7 GiB, cgroup 54.3 GiB
+[2026-11-28 18:00:04] Attached hybrid pool stack to UnifiedRadixCache: pools=KV + WINDOW, transfer_layer_id_max=2
+
+thread '<unnamed>' (19836) panicked at src/unified_tree_core.rs:2978:9:
+assertion `left == right` failed: a device-eviction walk ended with queued write-back victims not demoted
+  left: 1
+ right: 0
+[2026-11-28 18:00:04] cudaHostUnregister failed during host-pool destroy (rc=713, pointer does not correspond to a registered memory region) for ptr=0x7b51d89fd000 size=8576
+------------------------------ Captured log call -------------------------------
+INFO     sglang.srt.mem_cache.kv.memory.arena:arena.py:159 [unified-memory-pool] KVArena allocated: total_bytes=0.00 GB (=4224 B), 2 band(s)
+INFO     sglang.srt.mem_cache.kv.memory.arena:arena.py:167 [unified-memory-pool]   band 'window': grow=up, entry_bytes=32, unit_entries=4, entries=132, first_entry=4 (entries [0,4) are the sink)
+INFO     sglang.srt.mem_cache.kv.memory.arena:arena.py:167 [unified-memory-pool]   band 'full': grow=down, entry_bytes=32, unit_entries=4, entries=132, first_entry=4 (entries [0,4) are the sink)
+INFO     sglang.srt.mem_cache.kv.alloc.band:band.py:561 [unified-memory-pool] Band('full') ready: grow=down, max_slots=132, min_slot_index=4, page_size=4, num_pages=33, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=True, initial_watermark_page=32, allocatable_pages=32
+INFO     sglang.srt.mem_cache.kv.alloc.band:band.py:561 [unified-memory-pool] Band('window') ready: grow=up, max_slots=132, min_slot_index=4, page_size=4, num_pages=33, min_page_index=1, entry_bytes=32, entry_bytes_per_page=128, is_id_owner=False, initial_watermark_page=1, allocatable_pages=32
+INFO     sglang.srt.mem_cache.kv.alloc.chain:chain.py:428 [unified-memory-pool] ChainAllocator ready: window(up) max_slots=132 entry_bytes=32, full(down) max_slots=132 entry_bytes=32, joint available=64
+INFO     sglang.srt.mem_cache.kv.build:build.py:92 [unified-memory-pool] ============================================================
+INFO     sglang.srt.mem_cache.kv.build:build.py:94 [unified-memory-pool] UNIFIED MEMORY POOL ENABLED -- sub-pools full(1 layers, entry_bytes=32), window(1 layers, entry_bytes=32)
+INFO     sglang.srt.mem_cache.kv.build:build.py:94 [unified-memory-pool]   page_size=4, total_bytes=4224 (=0.00 GB), max_num_reqs=1, joint_available=64
+INFO     sglang.srt.mem_cache.kv.build:build.py:95 [unified-memory-pool] ============================================================
+INFO     sglang.srt.mem_cache.unified_radix_cache:unified_radix_cache.py:428 Init Unified Radix Cache. Components: (<ComponentType.FULL: 0>, <ComponentType.WINDOW: 9>). Tree Core: RustUnifiedTreeCoreInspector
+INFO     sglang.srt.mem_cache.host_memory:host_memory.py:213 HiCache memory headroom: host 422.7 GiB, cgroup 54.3 GiB
+INFO     sglang.srt.mem_cache.hybrid_cache.hybrid_pool_assembler:hybrid_pool_assembler.py:2579 Attached hybrid pool stack to UnifiedRadixCache: pools=KV + WINDOW, transfer_layer_id_max=2
+WARNING  sglang.srt.mem_cache.pool_host.common:common.py:305 cudaHostUnregister failed during host-pool destroy (rc=713, pointer does not correspond to a registered memory region) for ptr=0x7b51d89fd000 size=8576
+_____ TestHostCopyIds.test_host_resident_ids_translate_on_the_band_device ______
+
+self = <test_unified_host_transfer_tracking.TestHostCopyIds testMethod=test_host_resident_ids_translate_on_the_band_device>
+
+    @unittest.skipUnless(torch.cuda.is_available(), "needs a CUDA device")
+    def test_host_resident_ids_translate_on_the_band_device(self):
+        """A direct I/O backend hands the ids on the host; the band's tables
+        live on the device."""
+>       band = _band_stub(page_size=4, pool_page_size=4, device="cuda")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/registered/unit/mem_cache/test_unified_host_transfer_tracking.py:104: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+test/registered/unit/mem_cache/test_unified_host_transfer_tracking.py:35: in _band_stub
+    ids = UnitIds(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <sglang.srt.mem_cache.kv.alloc.id_space.UnitIds object at 0x7b4ff856a360>
+num_virtual_ids = 16, num_physical_units = 16, unit_tokens = 4
+shards_under_dcp = False, device = 'cuda'
+
+    def __init__(
+        self,
+        *,
+        num_virtual_ids: int,
+        num_physical_units: int,
+        unit_tokens: int,
+        shards_under_dcp: bool,
+        device: str,
+    ):
+        assert num_virtual_ids > 0, "virtual page count must be positive"
+        # Under decode context parallelism `unit_tokens` stays the PHYSICAL rows
+        # one unit occupies: read ids arrive DCP-collapsed, and only write ids
+        # carry the widened owner rule (`translate_write`).
+        self.unit_tokens = unit_tokens
+        self.shards_under_dcp = shards_under_dcp
+        self.num_virtual_ids = num_virtual_ids
+>       self.virtual_to_physical = torch.full(
+            (num_virtual_ids + 1,), -1, dtype=torch.int64, device=device
+        )
+E       torch.AcceleratorError: CUDA error: pointer does not correspond to a registered memory region
+E       Search for `cudaErrorHostMemoryNotRegistered' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+
+python/sglang/srt/mem_cache/kv/alloc/id_space.py:113: AcceleratorError
+
+During handling of the above exception, another exception occurred:
+python/sglang/test/test_utils.py:2526: in _callTestMethod
+    retry(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+fn = <function CustomTestCase._callTestMethod.<locals>.<lambda> at 0x7b4fb0b30860>
+max_retry = 0, initial_delay = 2.0, max_delay = 60.0
+should_retry = <function <lambda> at 0x7b50f8e46d40>
+
+    def retry(
+        fn,
+        max_retry: int,
+        initial_delay: float = 2.0,
+        max_delay: float = 60.0,
+        should_retry: Callable[[Any], bool] = lambda e: True,
+    ):
+        for try_index in itertools.count():
+            try:
+                return fn()
+            except SkipTest:
+                # Do NOT retry skipped tests - used in CI and unittest
+                raise
+            except _ShouldStop:
+                # `unittest.case._ShouldStop` is raised by `subTest.__exit__`
+                # when a subtest fails/skips and `result.failfast` is True
+                # (CI invokes `python3 file.py -f`). It signals the outer
+                # `testPartExecutor` to stop the test method cleanly; do
+                # NOT retry, just propagate so unittest handles it.
+                raise
+            except Exception as e:
+                traceback.print_exc()
+    
+                if try_index >= max_retry:
+>                   raise Exception("retry() exceed maximum number of retries.")
+E                   Exception: retry() exceed maximum number of retries.
+
+python/sglang/srt/utils/common.py:424: Exception
+----------------------------- Captured stdout call -----------------------------
+[CI Test Method] TestHostCopyIds.test_host_resident_ids_translate_on_the_band_device
+----------------------------- Captured stderr call -----------------------------
+Traceback (most recent call last):
+  File "/root/pr/sglang/python/sglang/srt/utils/common.py", line 409, in retry
+    return fn()
+           ^^^^
+  File "/root/pr/sglang/python/sglang/test/test_utils.py", line 2527, in <lambda>
+    lambda: super(CustomTestCase, self)._callTestMethod(method),
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/case.py", line 589, in _callTestMethod
+    if method() is not None:
+       ^^^^^^^^
+  File "/root/pr/sglang/test/registered/unit/mem_cache/test_unified_host_transfer_tracking.py", line 104, in test_host_resident_ids_translate_on_the_band_device
+    band = _band_stub(page_size=4, pool_page_size=4, device="cuda")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/pr/sglang/test/registered/unit/mem_cache/test_unified_host_transfer_tracking.py", line 35, in _band_stub
+    ids = UnitIds(
+          ^^^^^^^^
+  File "/root/pr/sglang/python/sglang/srt/mem_cache/kv/alloc/id_space.py", line 113, in __init__
+    self.virtual_to_physical = torch.full(
+                               ^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: pointer does not correspond to a registered memory region
+Search for `cudaErrorHostMemoryNotRegistered' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+
+=============================== warnings summary ===============================
+registered/unit/mem_cache/test_dense_fused_draft_geometry.py::TestRoutedDraftPool::test_dflash_context_append_routes_normal_and_prefix_writes
+  <frozen abc>:106: DeprecationWarning: MultiPlatformOp is deprecated; subclass sglang.kernels.fused_op.BaseFusedOp instead (RFC #29630).
+
+registered/unit/mem_cache/test_hicache_storage_worker_liveness.py::TestStorageWorkerLiveness::test_escaping_transfer_failure_kills_the_worker_and_the_rank_raises
+  /root/pr/venv/lib/python3.12/site-packages/_pytest/threadexception.py:54: PytestUnhandledThreadExceptionWarning: Exception in thread hicache-prefetch-io
+  
+  Traceback (most recent call last):
+    File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+      self.run()
+    File "/usr/lib/python3.12/threading.py", line 1010, in run
+      self._target(*self._args, **self._kwargs)
+    File "/root/pr/sglang/python/sglang/srt/managers/cache_controller.py", line 586, in _run_storage_worker
+      target()
+    File "/root/pr/sglang/python/sglang/srt/mem_cache/hybrid_cache/hybrid_cache_controller.py", line 442, in prefetch_io_aux_func
+      super().prefetch_io_aux_func()
+    File "/root/pr/sglang/python/sglang/srt/managers/cache_controller.py", line 1506, in prefetch_io_aux_func
+      self._page_transfer(operation)
+    File "/root/pr/sglang/python/sglang/srt/mem_cache/hybrid_cache/hybrid_cache_controller.py", line 1886, in _page_transfer
+      with self.mem_pool_host.layout_lease():
+    File "/usr/lib/python3.12/contextlib.py", line 137, in __enter__
+      return next(self.gen)
+             ^^^^^^^^^^^^^^
+    File "/root/pr/sglang/test/registered/unit/mem_cache/test_hicache_storage_worker_liveness.py", line 631, in layout_lease
+      raise RuntimeError("Unified host layout lease poisoned.")
+  RuntimeError: Unified host layout lease poisoned.
+  
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+    warnings.warn(pytest.PytestUnhandledThreadExceptionWarning(msg))
+
+registered/unit/mem_cache/test_hicache_storage_worker_liveness.py::TestStorageWorkerLiveness::test_invariant_violation_before_the_sidecar_ack_kills_the_worker
+  /root/pr/venv/lib/python3.12/site-packages/_pytest/threadexception.py:54: PytestUnhandledThreadExceptionWarning: Exception in thread hicache-prefetch-io
+  
+  Traceback (most recent call last):
+    File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+      self.run()
+    File "/usr/lib/python3.12/threading.py", line 1010, in run
+      self._target(*self._args, **self._kwargs)
+    File "/root/pr/sglang/python/sglang/srt/managers/cache_controller.py", line 586, in _run_storage_worker
+      target()
+    File "/root/pr/sglang/python/sglang/srt/mem_cache/hybrid_cache/hybrid_cache_controller.py", line 442, in prefetch_io_aux_func
+      super().prefetch_io_aux_func()
+    File "/root/pr/sglang/python/sglang/srt/managers/cache_controller.py", line 1506, in prefetch_io_aux_func
+      self._page_transfer(operation)
+    File "/root/pr/sglang/python/sglang/srt/mem_cache/hybrid_cache/hybrid_cache_controller.py", line 1887, in _page_transfer
+      return self._page_transfer_with_stable_layout(operation)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "/root/pr/sglang/python/sglang/srt/mem_cache/hybrid_cache/hybrid_cache_controller.py", line 1917, in _page_transfer_with_stable_layout
+      self._page_transfer_sidecar(operation, kv_completed_pages)
+    File "/root/pr/sglang/python/sglang/srt/mem_cache/hybrid_cache/hybrid_cache_controller.py", line 1948, in _page_transfer_sidecar
+      self._sync_trailing_keys(transfers_nonkv, sidecar_hashes, sidecar_hit_pages)
+    File "/usr/lib/python3.12/unittest/mock.py", line 1134, in __call__
+      return self._mock_call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "/usr/lib/python3.12/unittest/mock.py", line 1138, in _mock_call
+      return self._execute_mock_call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "/usr/lib/python3.12/unittest/mock.py", line 1193, in _execute_mock_call
+      raise effect
+  AssertionError: trailing-page sidecar keys misaligned
+  
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+    warnings.warn(pytest.PytestUnhandledThreadExceptionWarning(msg))
+
+registered/unit/mem_cache/test_mmap_allocator.py::TestMmapAllocator::test_private_parallel_mapping_is_not_inherited_by_fork
+  /root/pr/sglang/test/registered/unit/mem_cache/test_mmap_allocator.py:209: DeprecationWarning: This process (pid=19836) is multi-threaded, use of fork() may lead to deadlocks in the child.
+    pid = os.fork()
+
+registered/unit/mem_cache/test_swa_unittest.py::TestSWA::test_clearing_the_mapping_does_not_synchronize
+  /root/pr/venv/lib/python3.12/site-packages/torch/cuda/__init__.py:1395: UserWarning: Synchronization debug mode is a prototype feature and does not yet detect all synchronizing operations (Triggered internally at /__w/pytorch/pytorch/torch/csrc/cuda/Module.cpp:1080.)
+    torch._C._cuda_set_sync_debug_mode(debug_mode)
+
+registered/unit/mem_cache/test_unified_post_capture_sizing.py: 50 warnings
+  /root/pr/sglang/python/sglang/srt/layers/attention/flashinfer_mla_backend.py:990: DeprecationWarning: Positional MLA arguments are deprecated; pass plan() and run() arguments by keyword instead. Positional calling will be removed in a future release.
+    wrapper.plan(
+
+registered/unit/mem_cache/test_unified_post_capture_sizing.py::TestUnifiedPostCaptureSizing::test_flashinfer_draft_reads_moved_kv_in_eager_and_graph
+  /root/pr/sglang/python/sglang/srt/layers/attention/flashinfer_mla_backend.py:990: DeprecationWarning: Passing flat BatchMLAPagedAttentionWrapper.plan metadata tensors is deprecated; pass metadata=flashinfer.mla.MLAPlanMetadata.csr(...) or metadata=flashinfer.mla.MLAPlanMetadata.dense(...).
+    wrapper.plan(
+
+registered/unit/mem_cache/test_unified_post_capture_sizing.py: 28 warnings
+  /root/pr/sglang/test/registered/unit/mem_cache/test_unified_post_capture_sizing.py:279: DeprecationWarning: Legacy MLA tensor arguments q_nope/q_pe and ckv_cache/kpe_cache are deprecated; pass query= and kv_cache= structural values instead. This compatibility path will be removed in a future release.
+    backend.forward_metadata.decode_wrapper.run(
+
+registered/unit/mem_cache/test_unified_post_capture_sizing.py::TestUnifiedPostCaptureSizing::test_flashinfer_idle_spec_inputs_use_dummy_decode_metadata
+registered/unit/mem_cache/test_unified_post_capture_sizing.py::TestUnifiedPostCaptureSizing::test_flashinfer_idle_spec_inputs_use_dummy_decode_metadata
+  /root/pr/sglang/test/registered/unit/mem_cache/test_unified_post_capture_sizing.py:828: DeprecationWarning: Legacy MLA tensor arguments q_nope/q_pe and ckv_cache/kpe_cache are deprecated; pass query= and kv_cache= structural values instead. This compatibility path will be removed in a future release.
+    output = backend.forward_metadata.decode_wrapper.run(
+
+registered/unit/mem_cache/test_unified_post_capture_sizing.py::TestUnifiedPostCaptureSizing::test_flashinfer_idle_spec_inputs_use_dummy_decode_metadata
+registered/unit/mem_cache/test_unified_post_capture_sizing.py::TestUnifiedPostCaptureSizing::test_flashinfer_idle_spec_inputs_use_dummy_decode_metadata
+  /root/pr/sglang/test/registered/unit/mem_cache/test_unified_post_capture_sizing.py:839: DeprecationWarning: Legacy MLA tensor arguments q_nope/q_pe and ckv_cache/kpe_cache are deprecated; pass query= and kv_cache= structural values instead. This compatibility path will be removed in a future release.
+    output = backend.forward_metadata.decode_wrapper.run(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+SUBFAILED(dtype=torch.float32, k_kind='gpu', v_kind='gpu') test/registered/unit/mem_cache/test_prefix_valid_fp8_pool.py::TestPrefixValidFp8Pool::test_scale_kind_preserves_eager_division
+SUBFAILED(dtype=torch.float32, k_kind='gpu', v_kind='python') test/registered/unit/mem_cache/test_prefix_valid_fp8_pool.py::TestPrefixValidFp8Pool::test_scale_kind_preserves_eager_division
+SUBFAILED(dtype=torch.float32, k_kind='python', v_kind='gpu') test/registered/unit/mem_cache/test_prefix_valid_fp8_pool.py::TestPrefixValidFp8Pool::test_scale_kind_preserves_eager_division
+SUBFAILED(dtype=torch.float32, k_kind='cpu', v_kind='gpu') test/registered/unit/mem_cache/test_prefix_valid_fp8_pool.py::TestPrefixValidFp8Pool::test_scale_kind_preserves_eager_division
+SUBFAILED(dtype=torch.float32, k_kind='gpu', v_kind='cpu') test/registered/unit/mem_cache/test_prefix_valid_fp8_pool.py::TestPrefixValidFp8Pool::test_scale_kind_preserves_eager_division
+FAILED test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py::TestSwaLoadBackReservation::test_reservation_retries_once_after_device_eviction
+SUBFAILED(stages=1) test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py::TestLoadBackAdmission::test_a_later_load_back_moves_a_queued_one_under_pipeline_stages
+SUBFAILED(stages=2) test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py::TestLoadBackAdmission::test_a_later_load_back_moves_a_queued_one_under_pipeline_stages
+FAILED test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py::TestLoadBackAdmission::test_host_match_stays_pinned_while_reclaim_evicts_host_leaves
+FAILED test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py::TestLoadBackAdmission::test_pricing_ignores_queued_and_unacknowledged_copies
+FAILED test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py::TestLoadBackAdmission::test_queued_backup_follows_a_window_move_and_loads_back
+FAILED test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py::TestLoadBackAdmission::test_reserved_rows_moved_before_submission_receive_the_load
+FAILED test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py::TestLoadBackAdmission::test_shared_budget_reclaims_for_the_load_and_pending_demand
+FAILED test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py::TestWritePolicySwitch::test_incompatible_host_tree_is_rejected_without_side_effects
+FAILED test/registered/unit/mem_cache/test_unified_host_transfer_tracking.py::TestHostCopyIds::test_host_resident_ids_translate_on_the_band_device
+ERROR test/registered/unit/server_args/test_server_args_docs_coverage.py - Fi...
+ERROR test/registered/unit/mem_cache/test_hicache_nixl_storage.py
+ERROR test/registered/unit/mem_cache/test_page_interleave_shard.py
+ERROR test/registered/unit/mem_cache/test_umbp_store.py
+15 failed, 5061 passed, 223 skipped, 88 warnings, 4 errors, 4771 subtests passed in 1744.45s (0:29:04)
+UNIT_DONE

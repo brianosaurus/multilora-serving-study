@@ -1,0 +1,42 @@
+install rc=0
+0.22.0 3.14.5 2.3.5 5.19.0
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4948.01it/s]
+wrote /root/pr/adapters/adapter_0000 (37.0 MB)
+wrote /root/pr/adapters/adapter_0001 (37.0 MB)
+wrote /root/pr/adapters/adapter_0002 (37.0 MB)
+wrote /root/pr/adapters/adapter_0003 (37.0 MB)
+wrote /root/pr/adapters/adapter_0004 (37.0 MB)
+wrote /root/pr/adapters/adapter_0005 (37.0 MB)
+wrote /root/pr/adapters/adapter_0006 (37.0 MB)
+wrote /root/pr/adapters/adapter_0007 (37.0 MB)
+wrote /root/pr/adapters/adapter_0008 (37.0 MB)
+wrote /root/pr/adapters/adapter_0009 (37.0 MB)
+wrote /root/pr/adapters/adapter_0010 (37.0 MB)
+wrote /root/pr/adapters/adapter_0011 (37.0 MB)
+wrote /root/pr/adapters/adapter_0012 (37.0 MB)
+wrote /root/pr/adapters/adapter_0013 (37.0 MB)
+wrote /root/pr/adapters/adapter_0014 (37.0 MB)
+wrote /root/pr/adapters/adapter_0015 (37.0 MB)
+wrote /root/pr/adapters/adapter_0016 (37.0 MB)
+wrote /root/pr/adapters/adapter_0017 (37.0 MB)
+wrote /root/pr/adapters/adapter_0018 (37.0 MB)
+wrote /root/pr/adapters/adapter_0019 (37.0 MB)
+wrote /root/pr/adapters/adapter_0020 (37.0 MB)
+wrote /root/pr/adapters/adapter_0021 (37.0 MB)
+wrote /root/pr/adapters/adapter_0022 (37.0 MB)
+wrote /root/pr/adapters/adapter_0023 (37.0 MB)
+wrote /root/pr/adapters/adapter_0024 (37.0 MB)
+wrote /root/pr/adapters/adapter_0025 (37.0 MB)
+wrote /root/pr/adapters/adapter_0026 (37.0 MB)
+wrote /root/pr/adapters/adapter_0027 (37.0 MB)
+wrote /root/pr/adapters/adapter_0028 (37.0 MB)
+wrote /root/pr/adapters/adapter_0029 (37.0 MB)
+wrote /root/pr/adapters/adapter_0030 (37.0 MB)
+wrote /root/pr/adapters/adapter_0031 (37.0 MB)
+manifest: /root/pr/adapters/manifest.json
+make rc=0
+base weights match
+adapters matching the manifest: 32 of 32
+check rc=0
+ADAPTERS_DONE
