@@ -1,6 +1,6 @@
 # Plan: 4090 check of the 20 to 35 GiB tier default of 128 (written before any run; exploratory, FLAGGED)
 
-Date: 2026-11-29 (pod clock). AI assistance: plan, scripts and analysis drafted with Claude Code; the author approves each step.
+Date: 2026-11-28 (pod clock). AI assistance: plan, scripts and analysis drafted with Claude Code; the author approves each step.
 PR #53433 is open, not merged. Review feedback (sglang-bot, 2026-11-28) led to a revised head: the default running limit is capped only on the 20 to 35 GiB tier, that tier's decode graph range is 128 (it was 256 in the version I measured on the 4090 and 48 on main), the cap is per pipeline microbatch, rounded to the capture alignment, and skipped for non-generation models. My earlier 4090 results are for 256. This run checks 128.
 
 ## Question
