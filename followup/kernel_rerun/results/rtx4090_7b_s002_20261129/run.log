@@ -1,0 +1,18 @@
+16:46:41 blk1 pos1 old up
+16:47:10 blk1 pos1 old cells: 16:4 8:0 16:0 16:1 8:1 16:8 8:4 8:8
+16:52:43 blk1 pos2 new up
+16:53:06 blk1 pos2 new cells: 8:0 8:1 8:8 8:4 16:0 16:1 16:4 16:8
+16:58:39 blk1 pos3 old2 up
+16:59:05 blk1 pos3 old2 cells: 8:8 16:0 8:1 16:8 8:4 16:4 16:1 8:0
+17:04:45 blk2 pos1 new up
+17:05:08 blk2 pos1 new cells: 16:1 8:0 8:4 16:4 8:8 16:0 16:8 8:1
+17:10:24 blk2 pos2 old2 up
+17:10:52 blk2 pos2 old2 cells: 16:8 8:1 16:4 16:1 8:0 8:4 16:0 8:8
+17:16:30 blk2 pos3 old up
+17:16:57 blk2 pos3 old cells: 8:1 16:0 16:1 16:4 8:8 16:8 8:4 8:0
+17:22:31 blk3 pos1 old2 up
+17:22:58 blk3 pos1 old2 cells: 16:4 16:8 8:1 8:8 8:0 16:0 8:4 16:1
+17:28:38 blk3 pos2 old up
+17:29:03 blk3 pos2 old cells: 8:4 16:1 16:0 16:8 8:0 8:8 8:1 16:4
+17:34:40 blk3 pos3 new up
+17:35:04 blk3 pos3 new cells: 8:1 8:0 16:1 16:0 16:4 8:8 8:4 16:8

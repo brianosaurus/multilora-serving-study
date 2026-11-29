@@ -1,0 +1,2633 @@
+=== BUILD START Sun Nov 29 07:33:19 UTC 2026 ===
+rustc 1.100.1 (20ddd0171 2026-11-25)
+cargo 1.100.1 (3acc79c0c 2026-11-05)
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2026 NVIDIA Corporation
+Built on Fri_May_08_10:53:34_AM_PDT_2026
+Cuda compilation tools, release 13.2, V13.2.86
+Build cuda_13.2.r13.2/compiler.37953736_0
+NVIDIA GeForce RTX 4090, 595.112.07
+=== Building old (/root/work/mistralrs-old) in empty /root/work/target_old at Sun Nov 29 07:33:19 UTC 2026 ===
+warning: unused workspace dependency `axum_static`
+   --> Cargo.toml:192:1
+    |
+192 | axum_static = "1.8.6"
+    | ^^^^^^^^^^^
+    |
+    = note: `cargo::unused_workspace_dependencies` is set to `warn` by default
+help: consider removing the workspace dependency `axum_static`
+warning: unused workspace dependency `hyper`
+   --> Cargo.toml:197:1
+    |
+197 | hyper = "1.12.0"
+    | ^^^^^
+    |
+help: consider removing the workspace dependency `hyper`
+warning: workspace (manifest) generated 2 warnings
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-server-core/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-server-core` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-metal-compile/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-metal-compile` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+ --> mistralrs-cli/Cargo.toml:8:1
+  |
+8 | homepage.workspace = true
+  | ^^^^^^^^
+9 | repository.workspace = true
+  | ----------
+  |
+  = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-cli` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-macros/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-macros` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-mcp/Cargo.toml:8:1
+   |
+ 8 | homepage.workspace = true
+   | ^^^^^^^^
+...
+11 | repository.workspace = true
+   | ----------
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-mcp` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-quant/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-quant` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-core/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-core` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-paged-attn/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-paged-attn` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-pyo3/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-pyo3` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-audio/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-audio` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-code-exec/Cargo.toml:8:1
+   |
+ 8 | homepage.workspace = true
+   | ^^^^^^^^
+...
+11 | repository.workspace = true
+   | ----------
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-code-exec` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-vision/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-vision` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-sandbox/Cargo.toml:8:1
+   |
+ 8 | homepage.workspace = true
+   | ^^^^^^^^
+...
+11 | repository.workspace = true
+   | ----------
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-sandbox` (manifest) generated 1 warning
+    Updating crates.io index
+    Updating git repository `https://github.com/huggingface/hf-hub.git`
+ Downloading crates ...
+  Downloaded mimalloc v0.1.52
+  Downloaded new_debug_unreachable v1.0.6
+  Downloaded nibble_vec v0.1.0
+  Downloaded nohash-hasher v0.2.0
+  Downloaded noop_proc_macro v0.3.0
+  Downloaded pastey v0.1.1
+  Downloaded pkg-config v0.3.34
+  Downloaded Inflector v0.11.4
+  Downloaded memmap2 v0.9.12
+  Downloaded metrics v0.24.6
+  Downloaded metrics-exporter-prometheus v0.18.3
+  Downloaded metrics-util v0.20.4
+  Downloaded parking_lot v0.12.5
+  Downloaded phf_macros v0.13.1
+  Downloaded nu-ansi-term v0.50.3
+  Downloaded raw-cpuid v11.6.0
+  Downloaded symphonia-utils-xiph v0.5.5
+  Downloaded mio v1.2.4
+  Downloaded nom v7.1.3
+  Downloaded num-derive v0.4.2
+  Downloaded openssl-probe v0.2.1
+  Downloaded phf_generator v0.13.1
+  Downloaded powerfmt v0.2.0
+  Downloaded rawpointer v0.2.1
+  Downloaded adler2 v2.0.1
+  Downloaded num-bigint v0.4.6
+  Downloaded phf_codegen v0.13.1
+  Downloaded primal-check v0.3.4
+  Downloaded symphonia-metadata v0.5.5
+  Downloaded percent-encoding v2.3.2
+  Downloaded pulp-wasm-simd-flag v0.1.0
+  Downloaded rand v0.8.5
+  Downloaded monostate-impl v0.1.18
+  Downloaded num-conv v0.2.0
+  Downloaded option-ext v0.2.0
+  Downloaded potential_utf v0.1.4
+  Downloaded addr2line v0.25.1
+  Downloaded gemm-c32 v0.19.0
+  Downloaded mime v0.3.17
+  Downloaded nom v8.0.0
+  Downloaded num_cpus v1.17.0
+  Downloaded ordered-float v5.1.0
+  Downloaded packedvec v1.2.5
+  Downloaded phf_shared v0.13.1
+  Downloaded precomputed-hash v0.1.1
+  Downloaded profiling-procmacros v1.0.17
+  Downloaded quick-error v2.0.1
+  Downloaded rand_chacha v0.9.0
+  Downloaded rand_core v0.6.4
+  Downloaded avif-serialize v0.8.6
+  Downloaded monostate v0.1.18
+  Downloaded more-asserts v0.3.1
+  Downloaded multer v3.1.0
+  Downloaded num-complex v0.4.6
+  Downloaded num-rational v0.4.2
+  Downloaded oneshot v0.1.13
+  Downloaded os_str_bytes v6.6.1
+  Downloaded parking_lot_core v0.9.12
+  Downloaded paste v1.0.15
+  Downloaded pathdiff v0.2.3
+  Downloaded phf v0.13.1
+  Downloaded pin-project-internal v1.1.13
+  Downloaded pin-project-lite v0.2.16
+  Downloaded ppv-lite86 v0.2.21
+  Downloaded profiling v1.0.17
+  Downloaded rand_chacha v0.3.1
+  Downloaded rand_core v0.9.5
+  Downloaded rand_core v0.10.1
+  Downloaded rand_isaac v0.4.0
+  Downloaded rand_xoshiro v0.7.0
+  Downloaded arraydeque v0.5.1
+  Downloaded async-trait v0.1.92
+  Downloaded atomic-waker v1.1.2
+  Downloaded autocfg v1.5.0
+  Downloaded gemm v0.19.0
+  Downloaded gemm-c64 v0.19.0
+  Downloaded gemm-f16 v0.19.0
+  Downloaded gemm-f32 v0.19.0
+  Downloaded minijinja-contrib v2.14.0
+  Downloaded num-integer v0.1.46
+  Downloaded once_cell v1.21.4
+  Downloaded quanta v0.12.6
+  Downloaded quinn-udp v0.5.14
+  Downloaded rand_distr v0.4.3
+  Downloaded ravif v0.13.0
+  Downloaded aligned v0.4.3
+  Downloaded apodize v1.0.0
+  Downloaded av1-grain v0.2.5
+  Downloaded cpufeatures v0.2.17
+  Downloaded gearhash v0.1.4
+  Downloaded gemm-common v0.19.0
+  Downloaded mime_guess v2.0.5
+  Downloaded num-traits v0.2.19
+  Downloaded pin-project v1.1.13
+  Downloaded quote v1.0.47
+  Downloaded ahash v0.8.12
+  Downloaded built v0.8.0
+  Downloaded color_quant v1.1.0
+  Downloaded console v0.16.2
+  Downloaded hashbag v0.1.13
+  Downloaded ipnet v2.11.0
+  Downloaded is_terminal_polyfill v1.70.2
+  Downloaded itoa v1.0.18
+  Downloaded miniz_oxide v0.8.9
+  Downloaded prettyplease v0.3.0
+  Downloaded proc-macro2 v1.0.106
+  Downloaded rand v0.10.3
+  Downloaded rapidhash v4.4.1
+  Downloaded bit-set v0.8.0
+  Downloaded hybrid-array v0.4.10
+  Downloaded macro_rules_attribute v0.2.2
+  Downloaded macro_rules_attribute-proc_macro v0.2.2
+  Downloaded terminal_size v0.4.4
+  Downloaded qoi v0.4.1
+  Downloaded anstream v1.0.0
+  Downloaded axum-core v0.5.6
+  Downloaded approx v0.5.1
+  Downloaded block-buffer v0.10.4
+  Downloaded colorchoice v1.0.4
+  Downloaded block-buffer v0.12.1
+  Downloaded cached_proc_macro v0.25.0
+  Downloaded cfg-if v1.0.4
+  Downloaded anstyle-query v1.1.5
+  Downloaded cpufeatures v0.3.1
+  Downloaded as-any v0.3.2
+  Downloaded as-slice v0.2.1
+  Downloaded countio v0.3.0
+  Downloaded clap_lex v1.1.1
+  Downloaded quinn v0.11.9
+  Downloaded rand v0.9.4
+  Downloaded rand_distr v0.5.1
+  Downloaded bit_field v0.10.3
+  Downloaded hashbrown v0.12.3
+  Downloaded markup5ever v0.36.1
+  Downloaded thiserror-impl v2.0.18
+  Downloaded minimal-lexical v0.2.1
+  Downloaded mio v0.8.11
+  Downloaded nix v0.31.3
+  Downloaded png v0.18.0
+  Downloaded pulp v0.22.2
+  Downloaded symphonia-core v0.5.5
+  Downloaded cfg_aliases v0.2.1
+  Downloaded hashbrown v0.15.5
+  Downloaded hashbrown v0.16.1
+  Downloaded hyper v1.12.0
+  Downloaded icu_properties_data v2.1.2
+  Downloaded indicatif v0.18.3
+  Downloaded interprocess v2.2.3
+  Downloaded itertools v0.14.0
+  Downloaded thiserror v2.0.18
+  Downloaded tinyvec_macros v0.1.1
+  Downloaded minijinja v2.14.0
+  Downloaded moxcms v0.8.1
+  Downloaded nalgebra v0.33.2
+  Downloaded nix v0.29.0
+  Downloaded nix v0.30.1
+  Downloaded object v0.37.3
+  Downloaded openai-harmony v0.0.8
+  Downloaded portable-atomic v1.13.0
+  Downloaded quinn-proto v0.11.15
+  Downloaded radix_trie v0.3.0
+  Downloaded akin v0.4.0
+  Downloaded arg_enum_proc_macro v0.3.4
+  Downloaded bit-set v0.5.3
+  Downloaded byteorder-lite v0.1.0
+  Downloaded cached_proc_macro_types v0.1.1
+  Downloaded castaway v0.2.4
+  Downloaded image v0.25.10
+  Downloaded sync_wrapper v1.0.2
+  Downloaded tinyvec v1.10.0
+  Downloaded tokenizers v0.21.4
+  Downloaded tokenizers v0.23.2
+  Downloaded weezl v0.1.12
+  Downloaded aligned-vec v0.6.4
+  Downloaded cmake v0.1.57
+  Downloaded constant_time_eq v0.4.2
+  Downloaded tracing-appender v0.2.5
+  Downloaded tracing-attributes v0.1.31
+  Downloaded tracing-core v0.1.36
+  Downloaded tracing-log v0.2.0
+  Downloaded tracing-serde v0.2.0
+  Downloaded transpose v0.2.3
+  Downloaded try-lock v0.2.5
+  Downloaded tungstenite v0.29.0
+  Downloaded wasm-bindgen-macro v0.2.108
+  Downloaded wasm-bindgen-shared v0.2.108
+  Downloaded web-time v1.1.0
+  Downloaded web_atoms v0.2.3
+  Downloaded which v7.0.3
+  Downloaded whoami v2.1.1
+  Downloaded writeable v0.6.2
+  Downloaded y4m v0.8.0
+  Downloaded yoke v0.8.1
+  Downloaded yoke-derive v0.8.1
+  Downloaded zerofrom v0.1.6
+  Downloaded zerofrom-derive v0.1.6
+  Downloaded zeroize v1.8.2
+  Downloaded pxfm v0.1.27
+  Downloaded rayon-cond v0.4.0
+  Downloaded realfft v3.5.0
+  Downloaded reborrow v0.5.5
+  Downloaded ref-cast v1.0.25
+  Downloaded wasm-bindgen-macro-support v0.2.108
+  Downloaded anstyle v1.0.14
+  Downloaded bitflags v1.3.2
+  Downloaded chacha20 v0.10.2
+  Downloaded darling v0.24.1
+  Downloaded darling_macro v0.23.0
+  Downloaded equator v0.4.2
+  Downloaded equivalent v1.0.2
+  Downloaded rayon-core v1.13.0
+  Downloaded darling_core v0.11.0
+  Downloaded darling_core v0.20.11
+  Downloaded env_home v0.1.0
+  Downloaded equator-macro v0.4.2
+  Downloaded errno v0.3.14
+  Downloaded wide v0.7.33
+  Downloaded darling_core v0.23.0
+  Downloaded darling_macro v0.11.0
+  Downloaded darling_macro v0.20.11
+  Downloaded darling_macro v0.24.1
+  Downloaded enumflags2_derive v0.7.12
+  Downloaded getopts v0.2.24
+  Downloaded zerocopy-derive v0.8.33
+  Downloaded evmap v11.0.0
+  Downloaded getrandom v0.2.17
+  Downloaded getrandom v0.3.4
+  Downloaded idna_adapter v1.2.1
+  Downloaded konst_proc_macros v0.4.1
+  Downloaded loop9 v0.1.5
+  Downloaded xet-runtime v1.8.0
+  Downloaded anstyle-parse v1.0.0
+  Downloaded bm25 v2.3.2
+  Downloaded bs58 v0.5.1
+  Downloaded xet-core-structures v1.8.0
+  Downloaded rayon v1.11.0
+  Downloaded redb v3.1.3
+  Downloaded esaxx-rs v0.1.10
+  Downloaded getrandom v0.4.3
+  Downloaded tracing-subscriber v0.3.22
+  Downloaded winnow v0.7.14
+  Downloaded arrayvec v0.7.6
+  Downloaded byteorder v1.5.0
+  Downloaded enumflags2 v0.7.12
+  Downloaded webpki-roots v1.0.5
+  Downloaded xet-client v1.8.0
+  Downloaded xet-data v1.8.0
+  Downloaded zerocopy v0.8.33
+  Downloaded bit-vec v0.6.3
+  Downloaded bit-vec v0.8.0
+  Downloaded convert_case v0.10.0
+  Downloaded generic-array v0.14.7
+  Downloaded time-core v0.1.8
+  Downloaded tokio v1.54.1
+  Downloaded tracing v0.1.44
+  Downloaded rav1e v0.8.1
+  Downloaded darling_core v0.24.1
+  Downloaded tendril v0.5.0
+  Downloaded thread_local v1.1.9
+  Downloaded tiff v0.11.3
+  Downloaded time v0.3.47
+  Downloaded time-macros v0.2.27
+  Downloaded regex v1.12.4
+  Downloaded bytemuck_derive v1.10.2
+  Downloaded lru-slab v0.1.2
+  Downloaded tokio-macros v2.7.2
+  Downloaded tower-service v0.3.3
+  Downloaded unchecked-index v0.2.2
+  Downloaded unicase v2.9.0
+  Downloaded unit-prefix v0.5.2
+  Downloaded untrusted v0.9.0
+  Downloaded urlencoding v2.1.3
+  Downloaded ref-cast-impl v1.0.25
+  Downloaded clap_derive v4.6.7
+  Downloaded const-oid v0.10.2
+  Downloaded linktime-proc-macro v0.2.3
+  Downloaded typenum v1.19.0
+  Downloaded unicode-ident v1.0.22
+  Downloaded reqwest-middleware v0.5.2
+  Downloaded rgb v0.8.52
+  Downloaded siphasher v1.0.1
+  Downloaded sketches-ddsketch v0.3.1
+  Downloaded doctest-file v1.0.0
+  Downloaded document-features v0.2.12
+  Downloaded dyn-stack-macros v0.1.3
+  Downloaded typed-path v0.13.0
+  Downloaded typewit v1.15.2
+  Downloaded unicode-normalization-alignments v0.1.12
+  Downloaded unicode_categories v0.1.1
+  Downloaded url v2.5.8
+  Downloaded rubato v0.16.2
+  Downloaded simba v0.9.1
+  Downloaded simd-adler32 v0.3.8
+  Downloaded simd_helpers v0.1.0
+  Downloaded displaydoc v0.2.5
+  Downloaded dtoa v1.0.11
+  Downloaded dtoa-short v0.3.5
+  Downloaded dyn-clone v1.0.20
+  Downloaded ego-tree v0.10.0
+  Downloaded endian-type v0.2.0
+  Downloaded extended v0.1.0
+  Downloaded fastrand v2.3.0
+  Downloaded float8 v0.7.0
+  Downloaded unicode-segmentation v1.12.0
+  Downloaded utf-8 v0.7.6
+  Downloaded zerovec-derive v0.11.2
+  Downloaded reqwest v0.12.28
+  Downloaded reqwest v0.13.5
+  Downloaded signal-hook-mio v0.2.5
+  Downloaded dary_heap v0.3.8
+  Downloaded digest v0.11.3
+  Downloaded dunce v1.0.5
+  Downloaded dyn-stack v0.13.2
+  Downloaded either v1.15.0
+  Downloaded encoding_rs_io v0.1.7
+  Downloaded fax v0.2.6
+  Downloaded fax_derive v0.2.0
+  Downloaded fd-lock v4.0.4
+  Downloaded find-msvc-tools v0.1.8
+  Downloaded synstructure v0.13.2
+  Downloaded unicode-width v0.2.2
+  Downloaded variantly v0.4.0
+  Downloaded version_check v0.9.5
+  Downloaded vob v3.0.6
+  Downloaded walkdir v2.5.0
+  Downloaded want v0.3.2
+  Downloaded scraper v0.25.0
+  Downloaded signal-hook-registry v1.4.8
+  Downloaded sparsevec v0.2.2
+  Downloaded crypto-common v0.1.7
+  Downloaded crypto-common v0.2.2
+  Downloaded dirs v6.0.0
+  Downloaded fdeflate v0.3.7
+  Downloaded scopeguard v1.2.0
+  Downloaded crc32fast v1.5.0
+  Downloaded defmac v0.1.3
+  Downloaded digest v0.10.7
+  Downloaded fancy-regex v0.14.0
+  Downloaded wasm-bindgen v0.2.108
+  Downloaded schemars_derive v1.2.0
+  Downloaded selectors v0.33.0
+  Downloaded signal-hook v0.3.18
+  Downloaded colored v3.1.1
+  Downloaded data-url v0.3.2
+  Downloaded defmt v1.2.0
+  Downloaded fancy-regex v0.13.0
+  Downloaded fancy-regex v0.17.0
+  Downloaded flate2 v1.1.8
+  Downloaded fnv v1.0.7
+  Downloaded half v2.7.1
+  Downloaded memchr v2.7.6
+  Downloaded regex-syntax v0.8.11
+  Downloaded const-str v1.1.0
+  Downloaded glob v0.3.3
+  Downloaded heapify v0.2.0
+  Downloaded jobserver v0.1.34
+  Downloaded crossbeam-deque v0.8.6
+  Downloaded directories v6.0.0
+  Downloaded seccompiler v0.5.0
+  Downloaded jiff-core v0.1.1
+  Downloaded tokio-rustls v0.26.4
+  Downloaded globset v0.4.21
+  Downloaded maybe-rayon v0.1.1
+  Downloaded tokio-rayon v2.1.0
+  Downloaded tokio-retry v0.3.2
+  Downloaded tokio-tungstenite v0.29.0
+  Downloaded bitflags v2.10.0
+  Downloaded indexmap v1.9.3
+  Downloaded twox-hash v2.1.5
+  Downloaded utf8parse v0.2.2
+  Downloaded utoipa-swagger-ui v10.0.2
+  Downloaded annotate-snippets v0.12.10
+  Downloaded futf v0.1.5
+  Downloaded konst v0.4.3
+  Downloaded tokio-util v0.7.18
+  Downloaded utoipa v6.0.0
+  Downloaded zlib-rs v0.5.5
+  Downloaded seq-macro v0.3.6
+  Downloaded clap v4.6.7
+  Downloaded h2 v0.4.20
+  Downloaded tinystr v0.8.2
+  Downloaded zune-jpeg v0.5.11
+  Downloaded stable_deref_trait v1.2.1
+  Downloaded bon v3.10.3
+  Downloaded cssparser-macros v0.6.1
+  Downloaded fs2 v0.4.3
+  Downloaded fs_extra v1.3.0
+  Downloaded syn v2.0.114
+  Downloaded toktrie v1.4.0
+  Downloaded servo_arc v0.4.3
+  Downloaded strength_reduce v0.2.4
+  Downloaded data-encoding v2.10.0
+  Downloaded futures-executor v0.3.34
+  Downloaded syn v3.0.8
+  Downloaded uuid v0.8.2
+  Downloaded crossbeam-epoch v0.9.18
+  Downloaded defmt-macros v1.2.0
+  Downloaded dirs-sys v0.5.0
+  Downloaded heck v0.5.0
+  Downloaded rustc-demangle v0.1.27
+  Downloaded sha2 v0.11.1
+  Downloaded crossbeam-utils v0.8.21
+  Downloaded derive_more v2.1.1
+  Downloaded futures v0.3.34
+  Downloaded gif v0.14.1
+  Downloaded stop-words v0.9.0
+  Downloaded hex v0.4.3
+  Downloaded utoipa-gen v6.0.1
+  Downloaded regex-automata v0.4.18
+  Downloaded derivre v0.3.8
+  Downloaded tower-layer v0.3.3
+  Downloaded serde_derive v1.0.229
+  Downloaded sha1 v0.10.6
+  Downloaded deranged v0.5.5
+  Downloaded derive_builder_macro v0.20.2
+  Downloaded base64 v0.13.1
+  Downloaded form_urlencoded v1.2.2
+  Downloaded const_panic v0.2.17
+  Downloaded core2 v0.4.0
+  Downloaded rustc-hash v1.1.0
+  Downloaded futures-core v0.3.34
+  Downloaded toml_writer v1.0.6+spec-1.1.0
+  Downloaded defmt-parser v1.1.0
+  Downloaded derive_more-impl v2.1.1
+  Downloaded sha2 v0.10.9
+  Downloaded spm_precompiled v0.1.4
+  Downloaded bytemuck v1.24.0
+  Downloaded derive_builder_core v0.20.2
+  Downloaded futures-io v0.3.34
+  Downloaded futures-sink v0.3.34
+  Downloaded left-right v0.11.7
+  Downloaded zopfli v0.8.3
+  Downloaded serde-big-array v0.5.1
+  Downloaded serde_path_to_error v0.1.20
+  Downloaded serde_spanned v1.0.4
+  Downloaded futures-macro v0.3.34
+  Downloaded futures-task v0.3.34
+  Downloaded serde_plain v1.0.2
+  Downloaded strsim v0.10.0
+  Downloaded anyhow v1.0.100
+  Downloaded foldhash v0.2.0
+  Downloaded futures-channel v0.3.34
+  Downloaded fxhash v0.2.1
+  Downloaded zune-inflate v0.2.54
+  Downloaded rustc_version v0.4.1
+  Downloaded same-file v1.0.6
+  Downloaded serde_urlencoded v0.7.1
+  Downloaded syn v1.0.109
+  Downloaded zune-core v0.5.1
+  Downloaded rustc-hash v2.1.1
+  Downloaded safe-transmute v0.11.3
+  Downloaded serde_repr v0.1.21
+  Downloaded string_cache_codegen v0.6.1
+  Downloaded ctrlc v3.5.1
+  Downloaded derive_builder v0.20.2
+  Downloaded galil-seiferas v0.1.5
+  Downloaded tower v0.5.3
+  Downloaded utf8_iter v1.0.4
+  Downloaded serde_derive_internals v0.29.1
+  Downloaded semver v1.0.27
+  Downloaded serde v1.0.229
+  Downloaded static_assertions v1.1.0
+  Downloaded string_cache v0.9.0
+  Downloaded csv-core v0.1.13
+  Downloaded foldhash v0.1.5
+  Downloaded icu_provider v2.1.1
+  Downloaded ident_case v1.0.1
+  Downloaded imgref v1.12.0
+  Downloaded safe_arch v0.7.4
+  Downloaded serde_core v1.0.229
+  Downloaded symphonia-codec-pcm v0.5.5
+  Downloaded fuzzy-matcher v0.3.7
+  Downloaded gemm-f64 v0.19.0
+  Downloaded include_dir_macros v0.7.4
+  Downloaded hound v3.5.1
+  Downloaded http-body v1.1.0
+  Downloaded landlock v0.4.4
+  Downloaded safetensors v0.8.0
+  Downloaded spin v0.9.8
+  Downloaded spin v0.10.1
+  Downloaded deunicode v1.6.2
+  Downloaded slab v0.4.11
+  Downloaded smallvec v1.15.1
+  Downloaded include_dir v0.7.4
+  Downloaded tower-http v0.6.11
+  Downloaded v_frame v0.3.9
+  Downloaded serde_json v1.0.154
+  Downloaded darling v0.20.11
+  Downloaded zmij v1.0.16
+  Downloaded ryu v1.0.22
+  Downloaded jiff v0.2.38
+  Downloaded shlex v1.3.0
+  Downloaded http-range-header v0.4.2
+  Downloaded lock_api v0.4.14
+  Downloaded lazy_static v1.5.0
+  Downloaded matchers v0.2.0
+  Downloaded futures-util v0.3.34
+  Downloaded comfy-table v7.2.2
+  Downloaded darling v0.23.0
+  Downloaded strsim v0.11.1
+  Downloaded litrs v1.0.0
+  Downloaded base64 v0.22.1
+  Downloaded bitstream-io v4.9.0
+  Downloaded clap_complete v4.6.11
+  Downloaded allocator-api2 v0.2.21
+  Downloaded cached v0.56.0
+  Downloaded smallvec v2.0.0-alpha.12
+  Downloaded toml_datetime v0.7.5+spec-1.1.0
+  Downloaded serde_with v3.24.0
+  Downloaded litemap v0.8.1
+  Downloaded toktrie_hf_tokenizers v1.4.0
+  Downloaded git-version v0.3.9
+  Downloaded base64 v0.23.1
+  Downloaded iana-time-zone v0.1.64
+  Downloaded http-body-util v0.1.5
+  Downloaded strum v0.27.2
+  Downloaded image-webp v0.2.4
+  Downloaded llguidance v1.4.0
+  Downloaded symlink v0.1.0
+  Downloaded strum_macros v0.27.2
+  Downloaded subtle v2.6.1
+  Downloaded symphonia-bundle-mp3 v0.5.5
+  Downloaded html2text v0.16.6
+  Downloaded rustls-native-certs v0.8.3
+  Downloaded httpdate v1.0.3
+  Downloaded rustls v0.23.46
+  Downloaded rust-mcp-schema v0.9.5
+  Downloaded hyper-util v0.1.19
+  Downloaded cudaforge v0.1.6
+  Downloaded zerotrie v0.2.3
+  Downloaded git-version-macro v0.3.9
+  Downloaded html5ever v0.36.1
+  Downloaded ring v0.17.14
+  Downloaded symphonia v0.5.5
+  Downloaded rustls-platform-verifier v0.6.2
+  Downloaded shellexpand v3.1.2
+  Downloaded mac v0.1.1
+  Downloaded encoding_rs v0.8.35
+  Downloaded lebe v0.5.3
+  Downloaded rustls-pki-types v1.14.0
+  Downloaded humantime v2.4.0
+  Downloaded hyper-rustls v0.27.7
+  Downloaded rustversion v1.0.22
+  Downloaded toml_parser v1.0.6+spec-1.1.0
+  Downloaded lrtable v0.14.1
+  Downloaded rustfft v6.4.1
+  Downloaded toml v0.9.11+spec-1.1.0
+  Downloaded backtrace v0.3.76
+  Downloaded bon-macros v3.10.3
+  Downloaded libloading v0.9.0
+  Downloaded rustls-webpki v0.103.16
+  Downloaded socket2 v0.6.5
+  Downloaded symphonia-bundle-flac v0.5.5
+  Downloaded compact_str v0.9.0
+  Downloaded symphonia-codec-vorbis v0.5.5
+  Downloaded symphonia-format-riff v0.5.5
+  Downloaded crossbeam-channel v0.5.17
+  Downloaded symphonia-format-ogg v0.5.5
+  Downloaded cc v1.2.54
+  Downloaded libm v0.2.15
+  Downloaded rustyline v15.0.0
+  Downloaded rustix v1.1.3
+  Downloaded bytes v1.11.1
+  Downloaded link-section v0.19.3
+  Downloaded tendril v0.4.3
+  Downloaded tempfile v3.25.0
+  Downloaded ctor v1.0.13
+  Downloaded utoipa-swagger-ui-vendored v0.2.0
+  Downloaded darling v0.11.0
+  Downloaded icu_normalizer_data v2.1.1
+  Downloaded cfgrammar v0.14.1
+  Downloaded uuid v1.19.0
+  Downloaded httparse v1.10.1
+  Downloaded serde_with_macros v3.24.0
+  Downloaded rust-stemmers v1.2.0
+  Downloaded bumpalo v3.19.1
+  Downloaded cssparser v0.36.0
+  Downloaded tqdm v0.8.0
+  Downloaded symphonia-format-isomp4 v0.5.5
+  Downloaded axum v0.8.9
+  Downloaded indexmap v2.13.0
+  Downloaded log v0.4.29
+  Downloaded lz4_flex v0.13.1
+  Downloaded sharded-slab v0.1.7
+  Downloaded icu_properties v2.1.2
+  Downloaded matchit v0.8.4
+  Downloaded matrixmultiply v0.3.10
+  Downloaded schemars v0.9.0
+  Downloaded serde-saphyr v0.0.16
+  Downloaded crossterm v0.25.0
+  Downloaded icu_normalizer v2.1.1
+  Downloaded candle-kernels v0.11.1
+  Downloaded zerovec v0.11.5
+  Downloaded schemars v1.2.0
+  Downloaded candle-nn v0.11.1
+  Downloaded icu_collections v2.1.1
+  Downloaded icu_locale_core v2.1.1
+  Downloaded saphyr-parser-bw v0.0.605
+  Downloaded markup5ever v0.37.1
+  Downloaded daachorse v3.0.3
+  Downloaded idna v1.1.0
+  Downloaded html5ever v0.37.1
+  Downloaded hf-xet v1.8.0
+  Downloaded aho-corasick v1.1.4
+  Downloaded clap_builder v4.6.7
+  Downloaded crossterm v0.29.0
+  Downloaded statrs v0.18.0
+  Downloaded http v1.5.0
+  Downloaded sysinfo v0.36.1
+  Downloaded blake3 v1.8.7
+  Downloaded chrono v0.4.43
+  Downloaded zip v9.2.1
+  Downloaded aws-lc-rs v1.19.0
+  Downloaded exr v1.74.0
+  Downloaded sysinfo v0.39.6
+  Downloaded gimli v0.32.3
+  Downloaded candle-core v0.11.1
+  Downloaded bstr v1.12.1
+  Downloaded av-scenechange v0.14.1
+  Downloaded libmimalloc-sys v0.1.49
+  Downloaded cudarc v0.19.10
+  Downloaded libc v0.2.186
+  Downloaded csv v1.4.0
+  Downloaded crc-fast v1.10.0
+  Downloaded linux-raw-sys v0.11.0
+  Downloaded aws-lc-sys v0.47.0
+   Compiling proc-macro2 v1.0.106
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.22
+   Compiling cfg-if v1.0.4
+   Compiling libc v0.2.186
+   Compiling serde_core v1.0.229
+   Compiling log v0.4.29
+   Compiling memchr v2.7.6
+   Compiling serde v1.0.229
+   Compiling version_check v0.9.5
+   Compiling smallvec v1.15.1
+   Compiling autocfg v1.5.0
+   Compiling crossbeam-utils v0.8.21
+   Compiling libm v0.2.15
+   Compiling once_cell v1.21.4
+   Compiling itoa v1.0.18
+   Compiling zmij v1.0.16
+   Compiling num-traits v0.2.19
+   Compiling thiserror v2.0.18
+   Compiling bitflags v2.10.0
+   Compiling allocator-api2 v0.2.21
+   Compiling equivalent v1.0.2
+   Compiling zerocopy v0.8.33
+   Compiling getrandom v0.3.4
+   Compiling syn v2.0.114
+   Compiling syn v3.0.8
+   Compiling parking_lot_core v0.9.12
+   Compiling scopeguard v1.2.0
+   Compiling lock_api v0.4.14
+   Compiling foldhash v0.2.0
+   Compiling rayon-core v1.13.0
+   Compiling generic-array v0.14.7
+   Compiling stable_deref_trait v1.2.1
+   Compiling pin-project-lite v0.2.16
+   Compiling ident_case v1.0.1
+   Compiling jobserver v0.1.34
+   Compiling rand_core v0.9.5
+   Compiling parking_lot v0.12.5
+   Compiling errno v0.3.14
+   Compiling find-msvc-tools v0.1.8
+   Compiling serde_json v1.0.154
+   Compiling shlex v1.3.0
+   Compiling cc v1.2.54
+   Compiling signal-hook-registry v1.4.8
+   Compiling bytes v1.11.1
+   Compiling hashbrown v0.16.1
+   Compiling mio v1.2.4
+   Compiling strsim v0.11.1
+   Compiling crossbeam-epoch v0.9.18
+   Compiling paste v1.0.15
+   Compiling futures-core v0.3.34
+   Compiling regex-syntax v0.8.11
+   Compiling crossbeam-deque v0.8.6
+   Compiling aho-corasick v1.1.4
+   Compiling indexmap v2.13.0
+   Compiling socket2 v0.6.5
+   Compiling tracing-core v0.1.36
+   Compiling futures-sink v0.3.34
+   Compiling slab v0.4.11
+   Compiling crc32fast v1.5.0
+   Compiling arrayvec v0.7.6
+   Compiling icu_normalizer_data v2.1.1
+   Compiling icu_properties_data v2.1.2
+   Compiling synstructure v0.13.2
+   Compiling typenum v1.19.0
+   Compiling futures-channel v0.3.34
+   Compiling http v1.5.0
+   Compiling ryu v1.0.22
+   Compiling futures-io v0.3.34
+   Compiling regex-automata v0.4.18
+   Compiling getrandom v0.2.17
+   Compiling encoding_rs v0.8.35
+   Compiling anyhow v1.0.100
+   Compiling futures-task v0.3.34
+   Compiling bytemuck_derive v1.10.2
+   Compiling thiserror-impl v2.0.18
+   Compiling zerofrom-derive v0.1.6
+   Compiling serde_derive v1.0.229
+   Compiling zerocopy-derive v0.8.33
+   Compiling bytemuck v1.24.0
+   Compiling yoke-derive v0.8.1
+   Compiling zerovec-derive v0.11.2
+   Compiling displaydoc v0.2.5
+   Compiling zerofrom v0.1.6
+   Compiling tokio-macros v2.7.2
+   Compiling tracing-attributes v0.1.31
+   Compiling yoke v0.8.1
+   Compiling futures-macro v0.3.34
+   Compiling tokio v1.54.1
+   Compiling num-complex v0.4.6
+   Compiling futures-util v0.3.34
+   Compiling tracing v0.1.44
+   Compiling ppv-lite86 v0.2.21
+   Compiling either v1.15.0
+   Compiling cmake v0.1.57
+   Compiling rayon v1.11.0
+   Compiling dunce v1.0.5
+   Compiling rand_chacha v0.9.0
+   Compiling pkg-config v0.3.34
+   Compiling rand v0.9.4
+   Compiling rustix v1.1.3
+   Compiling fs_extra v1.3.0
+   Compiling aws-lc-sys v0.47.0
+   Compiling zerovec v0.11.5
+   Compiling httparse v1.10.1
+   Compiling linux-raw-sys v0.11.0
+   Compiling rand_distr v0.5.1
+   Compiling num-integer v0.1.46
+   Compiling lazy_static v1.5.0
+   Compiling fnv v1.0.7
+   Compiling zeroize v1.8.2
+   Compiling object v0.37.3
+   Compiling half v2.7.1
+   Compiling itertools v0.14.0
+   Compiling http-body v1.1.0
+   Compiling ring v0.17.14
+   Compiling percent-encoding v2.3.2
+   Compiling adler2 v2.0.1
+   Compiling aws-lc-rs v1.19.0
+   Compiling gimli v0.32.3
+   Compiling miniz_oxide v0.8.9
+   Compiling tokio-util v0.7.18
+   Compiling rustls-pki-types v1.14.0
+   Compiling crypto-common v0.1.7
+   Compiling block-buffer v0.10.4
+   Compiling tinystr v0.8.2
+   Compiling getrandom v0.4.3
+   Compiling writeable v0.6.2
+   Compiling tower-service v0.3.3
+   Compiling litemap v0.8.1
+   Compiling rustc-demangle v0.1.27
+   Compiling addr2line v0.25.1
+   Compiling rand_core v0.10.1
+   Compiling icu_locale_core v2.1.1
+   Compiling digest v0.10.7
+   Compiling potential_utf v0.1.4
+   Compiling zerotrie v0.2.3
+   Compiling atomic-waker v1.1.2
+   Compiling siphasher v1.0.1
+   Compiling untrusted v0.9.0
+   Compiling same-file v1.0.6
+   Compiling env_home v0.1.0
+   Compiling backtrace v0.3.76
+   Compiling new_debug_unreachable v1.0.6
+   Compiling simd-adler32 v0.3.8
+   Compiling cpufeatures v0.2.17
+   Compiling httpdate v1.0.3
+   Compiling try-lock v0.2.5
+   Compiling want v0.3.2
+   Compiling sha2 v0.10.9
+   Compiling which v7.0.3
+   Compiling walkdir v2.5.0
+   Compiling phf_shared v0.13.1
+   Compiling icu_provider v2.1.1
+   Compiling h2 v0.4.20
+   Compiling icu_collections v2.1.1
+   Compiling regex v1.12.4
+   Compiling fs2 v0.4.3
+   Compiling num_cpus v1.17.0
+   Compiling fastrand v2.3.0
+   Compiling rustls v0.23.46
+   Compiling glob v0.3.3
+   Compiling base64 v0.22.1
+   Compiling mime v0.3.17
+   Compiling phf_generator v0.13.1
+   Compiling form_urlencoded v1.2.2
+   Compiling http-body-util v0.1.5
+   Compiling cudaforge v0.1.6
+   Compiling darling_core v0.20.11
+   Compiling sync_wrapper v1.0.2
+   Compiling raw-cpuid v11.6.0
+   Compiling ipnet v2.11.0
+   Compiling unicase v2.9.0
+   Compiling subtle v2.6.1
+   Compiling rustversion v1.0.22
+   Compiling tower-layer v0.3.3
+   Compiling mime_guess v2.0.5
+   Compiling icu_properties v2.1.2
+   Compiling icu_normalizer v2.1.1
+   Compiling num-bigint v0.4.6
+   Compiling hyper v1.12.0
+   Compiling darling_macro v0.20.11
+   Compiling openssl-probe v0.2.1
+   Compiling darling v0.20.11
+   Compiling rustls-native-certs v0.8.3
+   Compiling num-rational v0.4.2
+   Compiling idna_adapter v1.2.1
+   Compiling tower v0.5.3
+   Compiling hyper-util v0.1.19
+   Compiling pulp v0.22.2
+   Compiling static_assertions v1.1.0
+   Compiling utf8_iter v1.0.4
+   Compiling idna v1.1.0
+   Compiling serde_urlencoded v0.7.1
+   Compiling webpki-roots v1.0.5
+   Compiling ahash v0.8.12
+   Compiling pulp-wasm-simd-flag v0.1.0
+   Compiling bitflags v1.3.2
+   Compiling zlib-rs v0.5.5
+   Compiling reborrow v0.5.5
+   Compiling dyn-stack-macros v0.1.3
+   Compiling dyn-stack v0.13.2
+   Compiling url v2.5.8
+   Compiling unicode-segmentation v1.12.0
+   Compiling seq-macro v0.3.6
+   Compiling http-range-header v0.4.2
+   Compiling cfg_aliases v0.2.1
+   Compiling tower-http v0.6.11
+   Compiling tempfile v3.25.0
+   Compiling phf_codegen v0.13.1
+   Compiling equator-macro v0.4.2
+   Compiling bit-vec v0.8.0
+   Compiling bit-set v0.8.0
+   Compiling equator v0.4.2
+   Compiling flate2 v1.1.8
+   Compiling symphonia-core v0.5.5
+   Compiling derive_builder_core v0.20.2
+   Compiling darling_core v0.24.1
+   Compiling gemm-common v0.19.0
+   Compiling base64 v0.23.1
+   Compiling minimal-lexical v0.2.1
+   Compiling cpufeatures v0.3.1
+   Compiling esaxx-rs v0.1.10
+   Compiling nom v7.1.3
+   Compiling derive_builder_macro v0.20.2
+   Compiling aligned-vec v0.6.4
+   Compiling castaway v0.2.4
+   Compiling phf_macros v0.13.1
+   Compiling monostate-impl v0.1.18
+   Compiling unicode-width v0.2.2
+   Compiling macro_rules_attribute-proc_macro v0.2.2
+   Compiling option-ext v0.2.0
+   Compiling base64 v0.13.1
+   Compiling dirs-sys v0.5.0
+   Compiling phf v0.13.1
+   Compiling monostate v0.1.18
+   Compiling macro_rules_attribute v0.2.2
+   Compiling compact_str v0.9.0
+   Compiling derive_builder v0.20.2
+   Compiling v_frame v0.3.9
+   Compiling symphonia-metadata v0.5.5
+   Compiling string_cache_codegen v0.6.1
+   Compiling darling_macro v0.24.1
+   Compiling rayon-cond v0.4.0
+   Compiling futures-executor v0.3.34
+   Compiling darling v0.24.1
+   Compiling spm_precompiled v0.1.4
+   Compiling dary_heap v0.3.8
+   Compiling bstr v1.12.1
+   Compiling async-trait v0.1.92
+   Compiling rand_core v0.6.4
+   Compiling as-slice v0.2.1
+   Compiling unicode-normalization-alignments v0.1.12
+   Compiling thread_local v1.1.9
+   Compiling av-scenechange v0.14.1
+   Compiling powerfmt v0.2.0
+   Compiling precomputed-hash v0.1.1
+   Compiling unicode_categories v0.1.1
+   Compiling built v0.8.0
+   Compiling deranged v0.5.5
+   Compiling rand_chacha v0.3.1
+   Compiling aligned v0.4.3
+   Compiling web_atoms v0.2.3
+   Compiling futures v0.3.34
+   Compiling chacha20 v0.10.2
+   Compiling gemm-f32 v0.19.0
+   Compiling rav1e v0.8.1
+   Compiling candle-kernels v0.11.1
+   Compiling sharded-slab v0.1.7
+   Compiling tracing-serde v0.2.0
+   Compiling matchers v0.2.0
+   Compiling safe_arch v0.7.4
+   Compiling profiling-procmacros v1.0.17
+   Compiling arg_enum_proc_macro v0.3.4
+   Compiling tracing-log v0.2.0
+   Compiling matrixmultiply v0.3.10
+   Compiling core2 v0.4.0
+   Compiling nom v8.0.0
+   Compiling nu-ansi-term v0.50.3
+   Compiling bumpalo v3.19.1
+   Compiling time-core v0.1.8
+   Compiling y4m v0.8.0
+   Compiling pastey v0.1.1
+   Compiling quick-error v2.0.1
+   Compiling heck v0.5.0
+   Compiling utf-8 v0.7.6
+   Compiling typewit v1.15.2
+   Compiling num-conv v0.2.0
+   Compiling cudarc v0.19.10
+   Compiling byteorder v1.5.0
+   Compiling time v0.3.47
+   Compiling zopfli v0.8.3
+   Compiling const_panic v0.2.17
+   Compiling tracing-subscriber v0.3.22
+   Compiling wide v0.7.33
+   Compiling profiling v1.0.17
+   Compiling bitstream-io v4.9.0
+   Compiling gemm-f16 v0.19.0
+   Compiling rand v0.10.3
+   Compiling rand v0.8.5
+   Compiling av1-grain v0.2.5
+   Compiling sha1 v0.10.6
+   Compiling string_cache v0.9.0
+   Compiling dirs v6.0.0
+   Compiling gemm-c32 v0.19.0
+   Compiling gemm-f64 v0.19.0
+   Compiling gemm-c64 v0.19.0
+   Compiling fancy-regex v0.17.0
+   Compiling float8 v0.7.0
+   Compiling maybe-rayon v0.1.1
+   Compiling git-version-macro v0.3.9
+   Compiling num-derive v0.4.2
+   Compiling fax_derive v0.2.0
+   Compiling pin-project-internal v1.1.13
+   Compiling hybrid-array v0.4.10
+   Compiling blake3 v1.8.7
+   Compiling uuid v1.19.0
+   Compiling approx v0.5.1
+   Compiling crossbeam-channel v0.5.17
+   Compiling simd_helpers v0.1.0
+   Compiling os_str_bytes v6.6.1
+   Compiling libloading v0.9.0
+   Compiling zune-core v0.5.1
+   Compiling daachorse v3.0.3
+   Compiling anstyle v1.0.14
+   Compiling imgref v1.12.0
+   Compiling noop_proc_macro v0.3.0
+   Compiling weezl v0.1.12
+   Compiling iana-time-zone v0.1.64
+   Compiling typed-path v0.13.0
+   Compiling linktime-proc-macro v0.2.3
+   Compiling utf8parse v0.2.2
+   Compiling symlink v0.1.0
+   Compiling signal-hook v0.3.18
+   Compiling konst_proc_macros v0.4.1
+   Compiling link-section v0.19.3
+   Compiling rawpointer v0.2.1
+   Compiling ctor v1.0.13
+   Compiling zip v9.2.1
+   Compiling tracing-appender v0.2.5
+   Compiling tokenizers v0.23.2
+   Compiling konst v0.4.3
+   Compiling convert_case v0.10.0
+   Compiling chrono v0.4.43
+   Compiling loop9 v0.1.5
+   Compiling zune-jpeg v0.5.11
+   Compiling shellexpand v3.1.2
+   Compiling simba v0.9.1
+   Compiling pin-project v1.1.13
+   Compiling fax v0.2.6
+   Compiling git-version v0.3.9
+   Compiling gemm v0.19.0
+   Compiling rand_distr v0.4.3
+   Compiling serde_with_macros v3.24.0
+   Compiling symphonia-utils-xiph v0.5.5
+   Compiling safetensors v0.8.0
+   Compiling fdeflate v0.3.7
+   Compiling zune-inflate v0.2.54
+   Compiling avif-serialize v0.8.6
+   Compiling pxfm v0.1.27
+   Compiling sysinfo v0.39.6
+   Compiling memmap2 v0.9.12
+   Compiling whoami v2.1.1
+   Compiling twox-hash v2.1.5
+   Compiling constant_time_eq v0.4.2
+   Compiling rgb v0.8.52
+   Compiling data-encoding v2.10.0
+   Compiling humantime v2.4.0
+   Compiling redb v3.1.3
+   Compiling oneshot v0.1.13
+   Compiling lebe v0.5.3
+   Compiling byteorder-lite v0.1.0
+   Compiling color_quant v1.1.0
+   Compiling more-asserts v0.3.1
+   Compiling const-str v1.1.0
+   Compiling syn v1.0.109
+   Compiling colored v3.1.1
+   Compiling bit_field v0.10.3
+   Compiling exr v1.74.0
+   Compiling moxcms v0.8.1
+   Compiling image-webp v0.2.4
+   Compiling gif v0.14.1
+   Compiling tungstenite v0.29.0
+   Compiling ravif v0.13.0
+   Compiling lz4_flex v0.13.1
+   Compiling nalgebra v0.33.2
+   Compiling png v0.18.0
+   Compiling serde_with v3.24.0
+   Compiling tiff v0.11.3
+   Compiling derive_more-impl v2.1.1
+   Compiling anstyle-parse v1.0.0
+   Compiling crypto-common v0.2.2
+   Compiling block-buffer v0.12.1
+   Compiling qoi v0.4.1
+   Compiling countio v0.3.0
+   Compiling mio v0.8.11
+   Compiling foldhash v0.1.5
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling safe-transmute v0.11.3
+   Compiling anstyle-query v1.1.5
+   Compiling heapify v0.2.0
+   Compiling colorchoice v1.0.4
+   Compiling mac v0.1.1
+   Compiling const-oid v0.10.2
+   Compiling prettyplease v0.3.0
+   Compiling spin v0.10.1
+   Compiling digest v0.11.3
+   Compiling crc-fast v1.10.0
+   Compiling futf v0.1.5
+   Compiling anstream v1.0.0
+   Compiling signal-hook-mio v0.2.5
+   Compiling hashbrown v0.15.5
+   Compiling image v0.25.10
+   Compiling statrs v0.18.0
+   Compiling derive_more v2.1.1
+   Compiling tokio-tungstenite v0.29.0
+   Compiling tokio-retry v0.3.2
+   Compiling utoipa-gen v6.0.1
+   Compiling nix v0.31.3
+   Compiling terminal_size v0.4.4
+   Compiling serde_repr v0.1.21
+   Compiling enumflags2_derive v0.7.12
+   Compiling strsim v0.10.0
+   Compiling clap_lex v1.1.1
+   Compiling portable-atomic v1.13.0
+   Compiling urlencoding v2.1.3
+   Compiling dtoa v1.0.11
+   Compiling strength_reduce v0.2.4
+   Compiling dtoa-short v0.3.5
+   Compiling transpose v0.2.3
+   Compiling clap_builder v4.6.7
+   Compiling darling_core v0.11.0
+   Compiling utoipa v6.0.0
+   Compiling enumflags2 v0.7.12
+   Compiling tendril v0.4.3
+   Compiling sha2 v0.11.1
+   Compiling clap_derive v4.6.7
+   Compiling strum_macros v0.27.2
+   Compiling tendril v0.5.0
+   Compiling fancy-regex v0.14.0
+   Compiling selectors v0.33.0
+   Compiling rapidhash v4.4.1
+   Compiling stop-words v0.9.0
+   Compiling primal-check v0.3.4
+   Compiling cssparser-macros v0.6.1
+   Compiling vob v3.0.6
+   Compiling gearhash v0.1.4
+   Compiling bit-vec v0.6.3
+   Compiling ref-cast v1.0.25
+   Compiling extended v0.1.0
+   Compiling symphonia-format-riff v0.5.5
+   Compiling bit-set v0.5.3
+   Compiling cssparser v0.36.0
+   Compiling rustfft v6.4.1
+   Compiling metrics v0.24.6
+   Compiling strum v0.27.2
+   Compiling markup5ever v0.37.1
+   Compiling clap v4.6.7
+   Compiling bon-macros v3.10.3
+   Compiling markup5ever v0.36.1
+   Compiling landlock v0.4.4
+   Compiling darling_macro v0.11.0
+   Compiling symphonia-bundle-flac v0.5.5
+   Compiling symphonia-codec-vorbis v0.5.5
+   Compiling symphonia-format-isomp4 v0.5.5
+   Compiling symphonia-format-ogg v0.5.5
+   Compiling symphonia-bundle-mp3 v0.5.5
+   Compiling console v0.16.2
+   Compiling symphonia-codec-pcm v0.5.5
+   Compiling cached_proc_macro v0.25.0
+   Compiling mistralrs-quant v0.10.0 (/root/work/mistralrs-old/mistralrs-quant)
+   Compiling mistralrs-flash-attn v0.10.0 (/root/work/mistralrs-old/mistralrs-flash-attn)
+   Compiling mistralrs-paged-attn v0.10.0 (/root/work/mistralrs-old/mistralrs-paged-attn)
+   Compiling toktrie v1.4.0
+   Compiling rust-mcp-schema v0.9.5
+   Compiling ref-cast-impl v1.0.25
+   Compiling serde_derive_internals v0.29.1
+   Compiling packedvec v1.2.5
+   Compiling seccompiler v0.5.0
+   Compiling servo_arc v0.4.3
+   Compiling multer v3.1.0
+   Compiling arraydeque v0.5.1
+   Compiling cached_proc_macro_types v0.1.1
+   Compiling winnow v0.7.14
+   Compiling llguidance v1.4.0
+   Compiling web-time v1.1.0
+   Compiling rustc-hash v2.1.1
+   Compiling unit-prefix v0.5.2
+   Compiling smallvec v2.0.0-alpha.12
+   Compiling indicatif v0.18.3
+   Compiling saphyr-parser-bw v0.0.605
+   Compiling cached v0.56.0
+   Compiling schemars_derive v1.2.0
+   Compiling Inflector v0.11.4
+   Compiling mistralrs-sandbox v0.10.0 (/root/work/mistralrs-old/mistralrs-sandbox)
+   Compiling toml_parser v1.0.6+spec-1.1.0
+   Compiling sparsevec v0.2.2
+   Compiling uuid v0.8.2
+   Compiling symphonia v0.5.5
+   Compiling realfft v3.5.0
+   Compiling bon v3.10.3
+   Compiling darling v0.11.0
+   Compiling html5ever v0.36.1
+   Compiling html5ever v0.37.1
+   Compiling derivre v0.3.8
+   Compiling cfgrammar v0.14.1
+   Compiling fancy-regex v0.13.0
+   Compiling tokenizers v0.21.4
+   Compiling crossterm v0.25.0
+   Compiling annotate-snippets v0.12.10
+   Compiling fxhash v0.2.1
+   Compiling globset v0.4.21
+   Compiling getopts v0.2.24
+   Compiling mistralrs-core v0.10.0 (/root/work/mistralrs-old/mistralrs-core)
+   Compiling minijinja v2.14.0
+   Compiling rust-stemmers v1.2.0
+   Compiling encoding_rs_io v0.1.7
+   Compiling darling_core v0.23.0
+   Compiling toml_datetime v0.7.5+spec-1.1.0
+   Compiling serde_spanned v1.0.4
+   Compiling sysinfo v0.36.1
+   Compiling csv-core v0.1.13
+   Compiling nibble_vec v0.1.0
+   Compiling ego-tree v0.10.0
+   Compiling apodize v1.0.0
+   Compiling defmac v0.1.3
+   Compiling unchecked-index v0.2.2
+   Compiling pathdiff v0.2.3
+   Compiling nohash-hasher v0.2.0
+   Compiling dyn-clone v1.0.20
+   Compiling toml_writer v1.0.6+spec-1.1.0
+   Compiling endian-type v0.2.0
+   Compiling doctest-file v1.0.0
+   Compiling rustc-hash v1.1.0
+   Compiling hound v3.5.1
+   Compiling spin v0.9.8
+   Compiling utoipa-swagger-ui-vendored v0.2.0
+   Compiling deunicode v1.6.2
+   Compiling bm25 v2.3.2
+   Compiling utoipa-swagger-ui v10.0.2
+   Compiling mistralrs-audio v0.10.0 (/root/work/mistralrs-old/mistralrs-audio)
+   Compiling interprocess v2.2.3
+   Compiling radix_trie v0.3.0
+   Compiling toml v0.9.11+spec-1.1.0
+   Compiling schemars v1.2.0
+   Compiling serde-saphyr v0.0.16
+   Compiling galil-seiferas v0.1.5
+   Compiling scraper v0.25.0
+   Compiling csv v1.4.0
+   Compiling darling_macro v0.23.0
+   Compiling minijinja-contrib v2.14.0
+   Compiling toktrie_hf_tokenizers v1.4.0
+   Compiling rustls-webpki v0.103.16
+   Compiling tqdm v0.8.0
+   Compiling lrtable v0.14.1
+   Compiling html2text v0.16.6
+   Compiling tokio-rustls v0.26.4
+   Compiling hyper-rustls v0.27.7
+   Compiling rustls-platform-verifier v0.6.2
+   Compiling reqwest v0.13.5
+   Compiling reqwest v0.12.28
+   Compiling xet-runtime v1.8.0
+   Compiling xet-core-structures v1.8.0
+   Compiling reqwest-middleware v0.5.2
+   Compiling xet-client v1.8.0
+   Compiling mistralrs-mcp v0.10.0 (/root/work/mistralrs-old/mistralrs-mcp)
+   Compiling openai-harmony v0.0.8
+   Compiling mistralrs-code-exec v0.10.0 (/root/work/mistralrs-old/mistralrs-code-exec)
+   Compiling xet-data v1.8.0
+   Compiling variantly v0.4.0
+   Compiling hf-xet v1.8.0
+   Compiling rubato v0.16.2
+   Compiling nix v0.29.0
+   Compiling candle-core v0.11.1
+   Compiling nix v0.30.1
+   Compiling quanta v0.12.6
+   Compiling hf-hub v1.1.0 (https://github.com/huggingface/hf-hub.git?rev=473de9430b0fbc544fb1d91102180eb713f8dc87#473de943)
+   Compiling axum-core v0.5.6
+   Compiling tokio-rayon v2.1.0
+   Compiling serde_plain v1.0.2
+   Compiling serde-big-array v0.5.1
+   Compiling libmimalloc-sys v0.1.49
+   Compiling left-right v0.11.7
+   Compiling serde_path_to_error v0.1.20
+   Compiling ordered-float v5.1.0
+   Compiling candle-nn v0.11.1
+   Compiling mistralrs-vision v0.10.0 (/root/work/mistralrs-old/mistralrs-vision)
+   Compiling rand_isaac v0.4.0
+   Compiling rand_xoshiro v0.7.0
+   Compiling hashbag v0.1.13
+   Compiling as-any v0.3.2
+   Compiling akin v0.4.0
+   Compiling sketches-ddsketch v0.3.1
+   Compiling metrics-exporter-prometheus v0.18.3
+   Compiling litrs v1.0.0
+   Compiling matchit v0.8.4
+   Compiling axum v0.8.9
+   Compiling document-features v0.2.12
+   Compiling metrics-util v0.20.4
+   Compiling evmap v11.0.0
+   Compiling darling v0.23.0
+   Compiling mistralrs-macros v0.10.0 (/root/work/mistralrs-old/mistralrs-macros)
+   Compiling crossterm v0.29.0
+   Compiling fd-lock v4.0.4
+   Compiling include_dir_macros v0.7.4
+   Compiling data-url v0.3.2
+   Compiling include_dir v0.7.4
+   Compiling rustyline v15.0.0
+   Compiling comfy-table v7.2.2
+   Compiling ctrlc v3.5.1
+   Compiling mimalloc v0.1.52
+   Compiling clap_complete v4.6.11
+   Compiling fuzzy-matcher v0.3.7
+   Compiling directories v6.0.0
+warning: mistralrs-quant@0.10.0: Using 6 threads for compilation
+warning: mistralrs-quant@0.10.0: Using cached cutlass at /root/.cudaforge/git/checkouts/cutlass-7127592069c2fe01
+warning: mistralrs-quant@0.10.0: Compiling 63 of 63 kernels
+warning: mistralrs-quant@0.10.0: CUDA 13.2 detected: enable the `cutile` feature for optimized kernels.
+warning: mistralrs-paged-attn@0.10.0: Using 6 threads for compilation
+warning: mistralrs-paged-attn@0.10.0: Compiling 15 of 15 kernels
+warning: mistralrs-core@0.10.0: Using 6 threads for compilation
+warning: mistralrs-core@0.10.0: Compiling 19 of 19 kernels
+warning: mistralrs-flash-attn@0.10.0: Using 6 threads for compilation
+warning: mistralrs-flash-attn@0.10.0: Cloning cutlass from https://github.com/NVIDIA/cutlass.git
+warning: mistralrs-flash-attn@0.10.0: Fetching cutlass commit 7127592069c2fe01b041e174ba4345ef9b279671
+warning: mistralrs-flash-attn@0.10.0: Cached cutlass at /root/.cudaforge/git/checkouts/cutlass-7127592069c2fe01
+warning: mistralrs-flash-attn@0.10.0: Compiling 53 of 53 kernels
+   Compiling mistralrs v0.10.0 (/root/work/mistralrs-old/mistralrs)
+   Compiling mistralrs-server-core v0.10.0 (/root/work/mistralrs-old/mistralrs-server-core)
+   Compiling mistralrs-cli v0.10.0 (/root/work/mistralrs-old/mistralrs-cli)
+    Finished `release` profile [optimized] target(s) in 41m 40s
+=== old DONE in 2501s | size=545766480 | sha256=e3f54f36e6b6019c1273651a8e9aa813f91bf302982d6b0e72a2fca89ad73d38 ===
+Filesystem      Size  Used Avail Use% Mounted on
+overlay          50G  4.1G   46G   9% /
+=== Building new (/root/work/mistralrs-new) in empty /root/work/target_new at Sun Nov 29 08:15:05 UTC 2026 ===
+warning: unused workspace dependency `axum_static`
+   --> Cargo.toml:192:1
+    |
+192 | axum_static = "1.8.6"
+    | ^^^^^^^^^^^
+    |
+    = note: `cargo::unused_workspace_dependencies` is set to `warn` by default
+help: consider removing the workspace dependency `axum_static`
+warning: unused workspace dependency `hyper`
+   --> Cargo.toml:197:1
+    |
+197 | hyper = "1.12.0"
+    | ^^^^^
+    |
+help: consider removing the workspace dependency `hyper`
+warning: workspace (manifest) generated 2 warnings
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-paged-attn/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-paged-attn` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-audio/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-audio` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-pyo3/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-pyo3` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-code-exec/Cargo.toml:8:1
+   |
+ 8 | homepage.workspace = true
+   | ^^^^^^^^
+...
+11 | repository.workspace = true
+   | ----------
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-code-exec` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-vision/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-vision` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-sandbox/Cargo.toml:8:1
+   |
+ 8 | homepage.workspace = true
+   | ^^^^^^^^
+...
+11 | repository.workspace = true
+   | ----------
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-sandbox` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-server-core/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-server-core` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+ --> mistralrs-cli/Cargo.toml:8:1
+  |
+8 | homepage.workspace = true
+  | ^^^^^^^^
+9 | repository.workspace = true
+  | ----------
+  |
+  = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-cli` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-metal-compile/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-metal-compile` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-macros/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-macros` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-mcp/Cargo.toml:8:1
+   |
+ 8 | homepage.workspace = true
+   | ^^^^^^^^
+...
+11 | repository.workspace = true
+   | ----------
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-mcp` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-quant/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-quant` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-core/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-core` (manifest) generated 1 warning
+   Compiling proc-macro2 v1.0.106
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.22
+   Compiling cfg-if v1.0.4
+   Compiling libc v0.2.186
+   Compiling serde_core v1.0.229
+   Compiling log v0.4.29
+   Compiling memchr v2.7.6
+   Compiling version_check v0.9.5
+   Compiling serde v1.0.229
+   Compiling autocfg v1.5.0
+   Compiling smallvec v1.15.1
+   Compiling crossbeam-utils v0.8.21
+   Compiling libm v0.2.15
+   Compiling once_cell v1.21.4
+   Compiling itoa v1.0.18
+   Compiling zmij v1.0.16
+   Compiling num-traits v0.2.19
+   Compiling thiserror v2.0.18
+   Compiling bitflags v2.10.0
+   Compiling zerocopy v0.8.33
+   Compiling allocator-api2 v0.2.21
+   Compiling syn v2.0.114
+   Compiling syn v3.0.8
+   Compiling equivalent v1.0.2
+   Compiling getrandom v0.3.4
+   Compiling parking_lot_core v0.9.12
+   Compiling scopeguard v1.2.0
+   Compiling lock_api v0.4.14
+   Compiling rayon-core v1.13.0
+   Compiling foldhash v0.2.0
+   Compiling generic-array v0.14.7
+   Compiling stable_deref_trait v1.2.1
+   Compiling pin-project-lite v0.2.16
+   Compiling ident_case v1.0.1
+   Compiling jobserver v0.1.34
+   Compiling serde_json v1.0.154
+   Compiling shlex v1.3.0
+   Compiling errno v0.3.14
+   Compiling find-msvc-tools v0.1.8
+   Compiling rand_core v0.9.5
+   Compiling parking_lot v0.12.5
+   Compiling cc v1.2.54
+   Compiling signal-hook-registry v1.4.8
+   Compiling bytes v1.11.1
+   Compiling mio v1.2.4
+   Compiling strsim v0.11.1
+   Compiling hashbrown v0.16.1
+   Compiling crossbeam-epoch v0.9.18
+   Compiling paste v1.0.15
+   Compiling futures-core v0.3.34
+   Compiling regex-syntax v0.8.11
+   Compiling crossbeam-deque v0.8.6
+   Compiling aho-corasick v1.1.4
+   Compiling socket2 v0.6.5
+   Compiling tracing-core v0.1.36
+   Compiling slab v0.4.11
+   Compiling indexmap v2.13.0
+   Compiling crc32fast v1.5.0
+   Compiling futures-sink v0.3.34
+   Compiling arrayvec v0.7.6
+   Compiling icu_normalizer_data v2.1.1
+   Compiling icu_properties_data v2.1.2
+   Compiling typenum v1.19.0
+   Compiling futures-channel v0.3.34
+   Compiling http v1.5.0
+   Compiling ryu v1.0.22
+   Compiling synstructure v0.13.2
+   Compiling futures-io v0.3.34
+   Compiling getrandom v0.2.17
+   Compiling regex-automata v0.4.18
+   Compiling encoding_rs v0.8.35
+   Compiling futures-task v0.3.34
+   Compiling anyhow v1.0.100
+   Compiling cmake v0.1.57
+   Compiling serde_derive v1.0.229
+   Compiling tokio-macros v2.7.2
+   Compiling bytemuck_derive v1.10.2
+   Compiling thiserror-impl v2.0.18
+   Compiling zerofrom-derive v0.1.6
+   Compiling bytemuck v1.24.0
+   Compiling zerocopy-derive v0.8.33
+   Compiling yoke-derive v0.8.1
+   Compiling zerovec-derive v0.11.2
+   Compiling displaydoc v0.2.5
+   Compiling zerofrom v0.1.6
+   Compiling tokio v1.54.1
+   Compiling tracing-attributes v0.1.31
+   Compiling yoke v0.8.1
+   Compiling futures-macro v0.3.34
+   Compiling num-complex v0.4.6
+   Compiling pkg-config v0.3.34
+   Compiling futures-util v0.3.34
+   Compiling either v1.15.0
+   Compiling tracing v0.1.44
+   Compiling rayon v1.11.0
+   Compiling rustix v1.1.3
+   Compiling fs_extra v1.3.0
+   Compiling dunce v1.0.5
+   Compiling aws-lc-sys v0.47.0
+   Compiling zerovec v0.11.5
+   Compiling ppv-lite86 v0.2.21
+   Compiling rand_chacha v0.9.0
+   Compiling httparse v1.10.1
+   Compiling rand v0.9.4
+   Compiling linux-raw-sys v0.11.0
+   Compiling rand_distr v0.5.1
+   Compiling num-integer v0.1.46
+   Compiling lazy_static v1.5.0
+   Compiling fnv v1.0.7
+   Compiling zeroize v1.8.2
+   Compiling object v0.37.3
+   Compiling half v2.7.1
+   Compiling itertools v0.14.0
+   Compiling http-body v1.1.0
+   Compiling ring v0.17.14
+   Compiling percent-encoding v2.3.2
+   Compiling adler2 v2.0.1
+   Compiling aws-lc-rs v1.19.0
+   Compiling gimli v0.32.3
+   Compiling miniz_oxide v0.8.9
+   Compiling tokio-util v0.7.18
+   Compiling rustls-pki-types v1.14.0
+   Compiling crypto-common v0.1.7
+   Compiling block-buffer v0.10.4
+   Compiling tinystr v0.8.2
+   Compiling getrandom v0.4.3
+   Compiling writeable v0.6.2
+   Compiling tower-service v0.3.3
+   Compiling litemap v0.8.1
+   Compiling rustc-demangle v0.1.27
+   Compiling addr2line v0.25.1
+   Compiling rand_core v0.10.1
+   Compiling icu_locale_core v2.1.1
+   Compiling digest v0.10.7
+   Compiling potential_utf v0.1.4
+   Compiling zerotrie v0.2.3
+   Compiling atomic-waker v1.1.2
+   Compiling siphasher v1.0.1
+   Compiling untrusted v0.9.0
+   Compiling same-file v1.0.6
+   Compiling env_home v0.1.0
+   Compiling new_debug_unreachable v1.0.6
+   Compiling simd-adler32 v0.3.8
+   Compiling cpufeatures v0.2.17
+   Compiling httpdate v1.0.3
+   Compiling backtrace v0.3.76
+   Compiling try-lock v0.2.5
+   Compiling sha2 v0.10.9
+   Compiling want v0.3.2
+   Compiling walkdir v2.5.0
+   Compiling which v7.0.3
+   Compiling phf_shared v0.13.1
+   Compiling icu_provider v2.1.1
+   Compiling h2 v0.4.20
+   Compiling icu_collections v2.1.1
+   Compiling regex v1.12.4
+   Compiling fs2 v0.4.3
+   Compiling num_cpus v1.17.0
+   Compiling rustls v0.23.46
+   Compiling glob v0.3.3
+   Compiling base64 v0.22.1
+   Compiling mime v0.3.17
+   Compiling fastrand v2.3.0
+   Compiling phf_generator v0.13.1
+   Compiling form_urlencoded v1.2.2
+   Compiling http-body-util v0.1.5
+   Compiling cudaforge v0.1.6
+   Compiling darling_core v0.20.11
+   Compiling sync_wrapper v1.0.2
+   Compiling raw-cpuid v11.6.0
+   Compiling unicase v2.9.0
+   Compiling subtle v2.6.1
+   Compiling rustversion v1.0.22
+   Compiling tower-layer v0.3.3
+   Compiling ipnet v2.11.0
+   Compiling mime_guess v2.0.5
+   Compiling icu_properties v2.1.2
+   Compiling icu_normalizer v2.1.1
+   Compiling num-bigint v0.4.6
+   Compiling hyper v1.12.0
+   Compiling darling_macro v0.20.11
+   Compiling openssl-probe v0.2.1
+   Compiling darling v0.20.11
+   Compiling rustls-native-certs v0.8.3
+   Compiling num-rational v0.4.2
+   Compiling idna_adapter v1.2.1
+   Compiling tower v0.5.3
+   Compiling hyper-util v0.1.19
+   Compiling pulp v0.22.2
+   Compiling static_assertions v1.1.0
+   Compiling utf8_iter v1.0.4
+   Compiling idna v1.1.0
+   Compiling serde_urlencoded v0.7.1
+   Compiling webpki-roots v1.0.5
+   Compiling ahash v0.8.12
+   Compiling pulp-wasm-simd-flag v0.1.0
+   Compiling zlib-rs v0.5.5
+   Compiling reborrow v0.5.5
+   Compiling bitflags v1.3.2
+   Compiling dyn-stack-macros v0.1.3
+   Compiling dyn-stack v0.13.2
+   Compiling url v2.5.8
+   Compiling unicode-segmentation v1.12.0
+   Compiling seq-macro v0.3.6
+   Compiling http-range-header v0.4.2
+   Compiling cfg_aliases v0.2.1
+   Compiling tower-http v0.6.11
+   Compiling tempfile v3.25.0
+   Compiling phf_codegen v0.13.1
+   Compiling equator-macro v0.4.2
+   Compiling bit-vec v0.8.0
+   Compiling bit-set v0.8.0
+   Compiling flate2 v1.1.8
+   Compiling equator v0.4.2
+   Compiling symphonia-core v0.5.5
+   Compiling derive_builder_core v0.20.2
+   Compiling darling_core v0.24.1
+   Compiling base64 v0.23.1
+   Compiling gemm-common v0.19.0
+   Compiling minimal-lexical v0.2.1
+   Compiling cpufeatures v0.3.1
+   Compiling esaxx-rs v0.1.10
+   Compiling nom v7.1.3
+   Compiling derive_builder_macro v0.20.2
+   Compiling aligned-vec v0.6.4
+   Compiling castaway v0.2.4
+   Compiling phf_macros v0.13.1
+   Compiling monostate-impl v0.1.18
+   Compiling unicode-width v0.2.2
+   Compiling macro_rules_attribute-proc_macro v0.2.2
+   Compiling option-ext v0.2.0
+   Compiling base64 v0.13.1
+   Compiling dirs-sys v0.5.0
+   Compiling phf v0.13.1
+   Compiling macro_rules_attribute v0.2.2
+   Compiling monostate v0.1.18
+   Compiling compact_str v0.9.0
+   Compiling v_frame v0.3.9
+   Compiling derive_builder v0.20.2
+   Compiling symphonia-metadata v0.5.5
+   Compiling string_cache_codegen v0.6.1
+   Compiling spm_precompiled v0.1.4
+   Compiling darling_macro v0.24.1
+   Compiling rayon-cond v0.4.0
+   Compiling futures-executor v0.3.34
+   Compiling dary_heap v0.3.8
+   Compiling darling v0.24.1
+   Compiling bstr v1.12.1
+   Compiling async-trait v0.1.92
+   Compiling rand_core v0.6.4
+   Compiling as-slice v0.2.1
+   Compiling unicode-normalization-alignments v0.1.12
+   Compiling thread_local v1.1.9
+   Compiling av-scenechange v0.14.1
+   Compiling powerfmt v0.2.0
+   Compiling precomputed-hash v0.1.1
+   Compiling unicode_categories v0.1.1
+   Compiling built v0.8.0
+   Compiling deranged v0.5.5
+   Compiling rand_chacha v0.3.1
+   Compiling aligned v0.4.3
+   Compiling futures v0.3.34
+   Compiling rav1e v0.8.1
+   Compiling web_atoms v0.2.3
+   Compiling gemm-f32 v0.19.0
+   Compiling chacha20 v0.10.2
+   Compiling candle-kernels v0.11.1
+   Compiling sharded-slab v0.1.7
+   Compiling tracing-serde v0.2.0
+   Compiling matchers v0.2.0
+   Compiling safe_arch v0.7.4
+   Compiling profiling-procmacros v1.0.17
+   Compiling arg_enum_proc_macro v0.3.4
+   Compiling tracing-log v0.2.0
+   Compiling core2 v0.4.0
+   Compiling nom v8.0.0
+   Compiling matrixmultiply v0.3.10
+   Compiling nu-ansi-term v0.50.3
+   Compiling bumpalo v3.19.1
+   Compiling time-core v0.1.8
+   Compiling y4m v0.8.0
+   Compiling pastey v0.1.1
+   Compiling quick-error v2.0.1
+   Compiling heck v0.5.0
+   Compiling utf-8 v0.7.6
+   Compiling typewit v1.15.2
+   Compiling num-conv v0.2.0
+   Compiling cudarc v0.19.10
+   Compiling byteorder v1.5.0
+   Compiling time v0.3.47
+   Compiling zopfli v0.8.3
+   Compiling const_panic v0.2.17
+   Compiling tracing-subscriber v0.3.22
+   Compiling wide v0.7.33
+   Compiling bitstream-io v4.9.0
+   Compiling profiling v1.0.17
+   Compiling gemm-f16 v0.19.0
+   Compiling rand v0.10.3
+   Compiling rand v0.8.5
+   Compiling av1-grain v0.2.5
+   Compiling sha1 v0.10.6
+   Compiling string_cache v0.9.0
+   Compiling dirs v6.0.0
+   Compiling gemm-c32 v0.19.0
+   Compiling gemm-f64 v0.19.0
+   Compiling gemm-c64 v0.19.0
+   Compiling fancy-regex v0.17.0
+   Compiling float8 v0.7.0
+   Compiling maybe-rayon v0.1.1
+   Compiling git-version-macro v0.3.9
+   Compiling num-derive v0.4.2
+   Compiling fax_derive v0.2.0
+   Compiling pin-project-internal v1.1.13
+   Compiling hybrid-array v0.4.10
+   Compiling blake3 v1.8.7
+   Compiling uuid v1.19.0
+   Compiling approx v0.5.1
+   Compiling crossbeam-channel v0.5.17
+   Compiling simd_helpers v0.1.0
+   Compiling os_str_bytes v6.6.1
+   Compiling libloading v0.9.0
+   Compiling zune-core v0.5.1
+   Compiling daachorse v3.0.3
+   Compiling anstyle v1.0.14
+   Compiling imgref v1.12.0
+   Compiling noop_proc_macro v0.3.0
+   Compiling weezl v0.1.12
+   Compiling iana-time-zone v0.1.64
+   Compiling typed-path v0.13.0
+   Compiling linktime-proc-macro v0.2.3
+   Compiling utf8parse v0.2.2
+   Compiling symlink v0.1.0
+   Compiling signal-hook v0.3.18
+   Compiling konst_proc_macros v0.4.1
+   Compiling link-section v0.19.3
+   Compiling rawpointer v0.2.1
+   Compiling ctor v1.0.13
+   Compiling konst v0.4.3
+   Compiling zip v9.2.1
+   Compiling tracing-appender v0.2.5
+   Compiling convert_case v0.10.0
+   Compiling tokenizers v0.23.2
+   Compiling chrono v0.4.43
+   Compiling loop9 v0.1.5
+   Compiling zune-jpeg v0.5.11
+   Compiling shellexpand v3.1.2
+   Compiling simba v0.9.1
+   Compiling pin-project v1.1.13
+   Compiling fax v0.2.6
+   Compiling git-version v0.3.9
+   Compiling gemm v0.19.0
+   Compiling rand_distr v0.4.3
+   Compiling serde_with_macros v3.24.0
+   Compiling symphonia-utils-xiph v0.5.5
+   Compiling safetensors v0.8.0
+   Compiling fdeflate v0.3.7
+   Compiling zune-inflate v0.2.54
+   Compiling avif-serialize v0.8.6
+   Compiling pxfm v0.1.27
+   Compiling sysinfo v0.39.6
+   Compiling memmap2 v0.9.12
+   Compiling whoami v2.1.1
+   Compiling constant_time_eq v0.4.2
+   Compiling syn v1.0.109
+   Compiling rgb v0.8.52
+   Compiling data-encoding v2.10.0
+   Compiling humantime v2.4.0
+   Compiling redb v3.1.3
+   Compiling oneshot v0.1.13
+   Compiling lebe v0.5.3
+   Compiling byteorder-lite v0.1.0
+   Compiling color_quant v1.1.0
+   Compiling more-asserts v0.3.1
+   Compiling const-str v1.1.0
+   Compiling colored v3.1.1
+   Compiling bit_field v0.10.3
+   Compiling twox-hash v2.1.5
+   Compiling lz4_flex v0.13.1
+   Compiling exr v1.74.0
+   Compiling moxcms v0.8.1
+   Compiling image-webp v0.2.4
+   Compiling gif v0.14.1
+   Compiling tungstenite v0.29.0
+   Compiling ravif v0.13.0
+   Compiling nalgebra v0.33.2
+   Compiling serde_with v3.24.0
+   Compiling png v0.18.0
+   Compiling tiff v0.11.3
+   Compiling derive_more-impl v2.1.1
+   Compiling anstyle-parse v1.0.0
+   Compiling crypto-common v0.2.2
+   Compiling block-buffer v0.12.1
+   Compiling qoi v0.4.1
+   Compiling countio v0.3.0
+   Compiling mio v0.8.11
+   Compiling foldhash v0.1.5
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling safe-transmute v0.11.3
+   Compiling anstyle-query v1.1.5
+   Compiling heapify v0.2.0
+   Compiling colorchoice v1.0.4
+   Compiling const-oid v0.10.2
+   Compiling mac v0.1.1
+   Compiling prettyplease v0.3.0
+   Compiling spin v0.10.1
+   Compiling crc-fast v1.10.0
+   Compiling digest v0.11.3
+   Compiling futf v0.1.5
+   Compiling anstream v1.0.0
+   Compiling hashbrown v0.15.5
+   Compiling signal-hook-mio v0.2.5
+   Compiling statrs v0.18.0
+   Compiling image v0.25.10
+   Compiling derive_more v2.1.1
+   Compiling tokio-tungstenite v0.29.0
+   Compiling tokio-retry v0.3.2
+   Compiling utoipa-gen v6.0.1
+   Compiling nix v0.31.3
+   Compiling terminal_size v0.4.4
+   Compiling enumflags2_derive v0.7.12
+   Compiling serde_repr v0.1.21
+   Compiling strength_reduce v0.2.4
+   Compiling clap_lex v1.1.1
+   Compiling portable-atomic v1.13.0
+   Compiling urlencoding v2.1.3
+   Compiling strsim v0.10.0
+   Compiling dtoa v1.0.11
+   Compiling dtoa-short v0.3.5
+   Compiling darling_core v0.11.0
+   Compiling clap_builder v4.6.7
+   Compiling transpose v0.2.3
+   Compiling enumflags2 v0.7.12
+   Compiling tendril v0.4.3
+   Compiling utoipa v6.0.0
+   Compiling sha2 v0.11.1
+   Compiling clap_derive v4.6.7
+   Compiling strum_macros v0.27.2
+   Compiling tendril v0.5.0
+   Compiling fancy-regex v0.14.0
+   Compiling selectors v0.33.0
+   Compiling rapidhash v4.4.1
+   Compiling stop-words v0.9.0
+   Compiling primal-check v0.3.4
+   Compiling cssparser-macros v0.6.1
+   Compiling vob v3.0.6
+   Compiling ref-cast v1.0.25
+   Compiling bit-vec v0.6.3
+   Compiling extended v0.1.0
+   Compiling gearhash v0.1.4
+   Compiling symphonia-format-riff v0.5.5
+   Compiling bit-set v0.5.3
+   Compiling cssparser v0.36.0
+   Compiling rustfft v6.4.1
+   Compiling metrics v0.24.6
+   Compiling strum v0.27.2
+   Compiling markup5ever v0.37.1
+   Compiling clap v4.6.7
+   Compiling bon-macros v3.10.3
+   Compiling markup5ever v0.36.1
+   Compiling landlock v0.4.4
+   Compiling darling_macro v0.11.0
+   Compiling symphonia-format-ogg v0.5.5
+   Compiling symphonia-bundle-flac v0.5.5
+   Compiling symphonia-codec-vorbis v0.5.5
+   Compiling symphonia-format-isomp4 v0.5.5
+   Compiling symphonia-bundle-mp3 v0.5.5
+   Compiling console v0.16.2
+   Compiling symphonia-codec-pcm v0.5.5
+   Compiling cached_proc_macro v0.25.0
+   Compiling mistralrs-paged-attn v0.10.0 (/root/work/mistralrs-new/mistralrs-paged-attn)
+   Compiling mistralrs-quant v0.10.0 (/root/work/mistralrs-new/mistralrs-quant)
+   Compiling mistralrs-flash-attn v0.10.0 (/root/work/mistralrs-new/mistralrs-flash-attn)
+   Compiling toktrie v1.4.0
+   Compiling rust-mcp-schema v0.9.5
+   Compiling ref-cast-impl v1.0.25
+   Compiling serde_derive_internals v0.29.1
+   Compiling packedvec v1.2.5
+   Compiling seccompiler v0.5.0
+   Compiling servo_arc v0.4.3
+   Compiling multer v3.1.0
+   Compiling smallvec v2.0.0-alpha.12
+   Compiling cached_proc_macro_types v0.1.1
+   Compiling arraydeque v0.5.1
+   Compiling winnow v0.7.14
+   Compiling llguidance v1.4.0
+   Compiling web-time v1.1.0
+   Compiling unit-prefix v0.5.2
+   Compiling rustc-hash v2.1.1
+   Compiling cached v0.56.0
+   Compiling indicatif v0.18.3
+   Compiling Inflector v0.11.4
+   Compiling saphyr-parser-bw v0.0.605
+   Compiling mistralrs-sandbox v0.10.0 (/root/work/mistralrs-new/mistralrs-sandbox)
+   Compiling schemars_derive v1.2.0
+   Compiling toml_parser v1.0.6+spec-1.1.0
+   Compiling sparsevec v0.2.2
+   Compiling uuid v0.8.2
+   Compiling bon v3.10.3
+   Compiling symphonia v0.5.5
+   Compiling realfft v3.5.0
+   Compiling darling v0.11.0
+   Compiling html5ever v0.36.1
+   Compiling html5ever v0.37.1
+   Compiling derivre v0.3.8
+   Compiling cfgrammar v0.14.1
+   Compiling fancy-regex v0.13.0
+   Compiling tokenizers v0.21.4
+   Compiling crossterm v0.25.0
+   Compiling annotate-snippets v0.12.10
+   Compiling fxhash v0.2.1
+   Compiling globset v0.4.21
+   Compiling getopts v0.2.24
+   Compiling mistralrs-core v0.10.0 (/root/work/mistralrs-new/mistralrs-core)
+   Compiling minijinja v2.14.0
+   Compiling rust-stemmers v1.2.0
+   Compiling encoding_rs_io v0.1.7
+   Compiling darling_core v0.23.0
+   Compiling serde_spanned v1.0.4
+   Compiling toml_datetime v0.7.5+spec-1.1.0
+   Compiling sysinfo v0.36.1
+   Compiling csv-core v0.1.13
+   Compiling nibble_vec v0.1.0
+   Compiling apodize v1.0.0
+   Compiling defmac v0.1.3
+   Compiling ego-tree v0.10.0
+   Compiling unchecked-index v0.2.2
+   Compiling pathdiff v0.2.3
+   Compiling utoipa-swagger-ui-vendored v0.2.0
+   Compiling nohash-hasher v0.2.0
+   Compiling dyn-clone v1.0.20
+   Compiling doctest-file v1.0.0
+   Compiling toml_writer v1.0.6+spec-1.1.0
+   Compiling hound v3.5.1
+   Compiling endian-type v0.2.0
+   Compiling spin v0.9.8
+   Compiling deunicode v1.6.2
+   Compiling rustc-hash v1.1.0
+   Compiling bm25 v2.3.2
+   Compiling radix_trie v0.3.0
+   Compiling mistralrs-audio v0.10.0 (/root/work/mistralrs-new/mistralrs-audio)
+   Compiling toml v0.9.11+spec-1.1.0
+   Compiling interprocess v2.2.3
+   Compiling schemars v1.2.0
+   Compiling serde-saphyr v0.0.16
+   Compiling rustls-webpki v0.103.16
+   Compiling utoipa-swagger-ui v10.0.2
+   Compiling galil-seiferas v0.1.5
+   Compiling scraper v0.25.0
+   Compiling csv v1.4.0
+   Compiling darling_macro v0.23.0
+   Compiling minijinja-contrib v2.14.0
+   Compiling tokio-rustls v0.26.4
+   Compiling hyper-rustls v0.27.7
+   Compiling rustls-platform-verifier v0.6.2
+   Compiling reqwest v0.13.5
+   Compiling reqwest v0.12.28
+   Compiling toktrie_hf_tokenizers v1.4.0
+   Compiling xet-runtime v1.8.0
+   Compiling xet-core-structures v1.8.0
+   Compiling reqwest-middleware v0.5.2
+   Compiling mistralrs-mcp v0.10.0 (/root/work/mistralrs-new/mistralrs-mcp)
+   Compiling xet-client v1.8.0
+   Compiling openai-harmony v0.0.8
+   Compiling mistralrs-code-exec v0.10.0 (/root/work/mistralrs-new/mistralrs-code-exec)
+   Compiling tqdm v0.8.0
+   Compiling xet-data v1.8.0
+   Compiling lrtable v0.14.1
+   Compiling html2text v0.16.6
+   Compiling hf-xet v1.8.0
+   Compiling hf-hub v1.1.0 (https://github.com/huggingface/hf-hub.git?rev=473de9430b0fbc544fb1d91102180eb713f8dc87#473de943)
+   Compiling variantly v0.4.0
+   Compiling rubato v0.16.2
+   Compiling nix v0.29.0
+   Compiling nix v0.30.1
+   Compiling quanta v0.12.6
+   Compiling axum-core v0.5.6
+   Compiling tokio-rayon v2.1.0
+   Compiling serde-big-array v0.5.1
+   Compiling serde_plain v1.0.2
+   Compiling libmimalloc-sys v0.1.49
+   Compiling left-right v0.11.7
+   Compiling serde_path_to_error v0.1.20
+   Compiling rand_isaac v0.4.0
+   Compiling rand_xoshiro v0.7.0
+   Compiling ordered-float v5.1.0
+   Compiling metrics-exporter-prometheus v0.18.3
+   Compiling as-any v0.3.2
+   Compiling hashbag v0.1.13
+   Compiling akin v0.4.0
+   Compiling litrs v1.0.0
+   Compiling matchit v0.8.4
+   Compiling sketches-ddsketch v0.3.1
+   Compiling metrics-util v0.20.4
+   Compiling candle-core v0.11.1
+   Compiling axum v0.8.9
+   Compiling document-features v0.2.12
+   Compiling evmap v11.0.0
+   Compiling candle-nn v0.11.1
+   Compiling mistralrs-vision v0.10.0 (/root/work/mistralrs-new/mistralrs-vision)
+   Compiling darling v0.23.0
+   Compiling mistralrs-macros v0.10.0 (/root/work/mistralrs-new/mistralrs-macros)
+   Compiling crossterm v0.29.0
+   Compiling fd-lock v4.0.4
+   Compiling include_dir_macros v0.7.4
+   Compiling data-url v0.3.2
+   Compiling include_dir v0.7.4
+   Compiling rustyline v15.0.0
+   Compiling comfy-table v7.2.2
+   Compiling mimalloc v0.1.52
+   Compiling ctrlc v3.5.1
+   Compiling clap_complete v4.6.11
+   Compiling fuzzy-matcher v0.3.7
+   Compiling directories v6.0.0
+warning: mistralrs-quant@0.10.0: Using 6 threads for compilation
+warning: mistralrs-quant@0.10.0: Using cached cutlass at /root/.cudaforge/git/checkouts/cutlass-7127592069c2fe01
+warning: mistralrs-quant@0.10.0: Compiling 63 of 63 kernels
+warning: mistralrs-quant@0.10.0: CUDA 13.2 detected: enable the `cutile` feature for optimized kernels.
+warning: mistralrs-paged-attn@0.10.0: Using 6 threads for compilation
+warning: mistralrs-paged-attn@0.10.0: Compiling 15 of 15 kernels
+warning: mistralrs-core@0.10.0: Using 6 threads for compilation
+warning: mistralrs-core@0.10.0: Compiling 19 of 19 kernels
+warning: mistralrs-flash-attn@0.10.0: Using 6 threads for compilation
+warning: mistralrs-flash-attn@0.10.0: Using cached cutlass at /root/.cudaforge/git/checkouts/cutlass-7127592069c2fe01
+warning: mistralrs-flash-attn@0.10.0: Compiling 53 of 53 kernels
+   Compiling mistralrs v0.10.0 (/root/work/mistralrs-new/mistralrs)
+   Compiling mistralrs-server-core v0.10.0 (/root/work/mistralrs-new/mistralrs-server-core)
+   Compiling mistralrs-cli v0.10.0 (/root/work/mistralrs-new/mistralrs-cli)
+    Finished `release` profile [optimized] target(s) in 40m 14s
+=== new DONE in 2415s | size=545831096 | sha256=bba416aa84be63715ff25ca1df9ce6d95a81a5b5ff00b223dcea85725eb2e63d ===
+=== Running LoRA GPU unit tests on new at Sun Nov 29 08:55:24 UTC 2026 ===
+warning: unused workspace dependency `axum_static`
+   --> Cargo.toml:192:1
+    |
+192 | axum_static = "1.8.6"
+    | ^^^^^^^^^^^
+    |
+    = note: `cargo::unused_workspace_dependencies` is set to `warn` by default
+help: consider removing the workspace dependency `axum_static`
+warning: unused workspace dependency `hyper`
+   --> Cargo.toml:197:1
+    |
+197 | hyper = "1.12.0"
+    | ^^^^^
+    |
+help: consider removing the workspace dependency `hyper`
+warning: workspace (manifest) generated 2 warnings
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-paged-attn/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-paged-attn` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-audio/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-audio` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-pyo3/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-pyo3` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-code-exec/Cargo.toml:8:1
+   |
+ 8 | homepage.workspace = true
+   | ^^^^^^^^
+...
+11 | repository.workspace = true
+   | ----------
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-code-exec` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-vision/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-vision` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-sandbox/Cargo.toml:8:1
+   |
+ 8 | homepage.workspace = true
+   | ^^^^^^^^
+...
+11 | repository.workspace = true
+   | ----------
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-sandbox` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-server-core/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-server-core` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+ --> mistralrs-cli/Cargo.toml:8:1
+  |
+8 | homepage.workspace = true
+  | ^^^^^^^^
+9 | repository.workspace = true
+  | ----------
+  |
+  = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-cli` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-metal-compile/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-metal-compile` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-macros/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-macros` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-mcp/Cargo.toml:8:1
+   |
+ 8 | homepage.workspace = true
+   | ^^^^^^^^
+...
+11 | repository.workspace = true
+   | ----------
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-mcp` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-quant/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-quant` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+  --> mistralrs-core/Cargo.toml:13:1
+   |
+ 9 | repository.workspace = true
+   | ----------
+...
+13 | homepage.workspace = true
+   | ^^^^^^^^
+   |
+   = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `mistralrs-core` (manifest) generated 1 warning
+   Compiling getrandom v0.3.4
+   Compiling libc v0.2.186
+   Compiling serde_core v1.0.229
+   Compiling syn v3.0.8
+   Compiling either v1.15.0
+   Compiling bytemuck v1.24.0
+   Compiling serde v1.0.229
+   Compiling anyhow v1.0.100
+   Compiling memchr v2.7.6
+   Compiling aho-corasick v1.1.4
+   Compiling rayon v1.11.0
+   Compiling num-complex v0.4.6
+   Compiling dyn-stack v0.13.2
+   Compiling smallvec v1.15.1
+   Compiling getrandom v0.4.3
+   Compiling serde_json v1.0.154
+   Compiling rustix v1.1.3
+   Compiling itertools v0.14.0
+   Compiling pulp v0.22.2
+   Compiling futures-core v0.3.34
+   Compiling futures-sink v0.3.34
+   Compiling futures-channel v0.3.34
+   Compiling rand_core v0.9.5
+   Compiling regex-automata v0.4.18
+   Compiling rand_chacha v0.9.0
+   Compiling parking_lot_core v0.9.12
+   Compiling rand v0.9.4
+   Compiling parking_lot v0.12.5
+   Compiling unicode-normalization-alignments v0.1.12
+   Compiling rand_distr v0.5.1
+   Compiling hashbrown v0.16.1
+   Compiling monostate v0.1.18
+   Compiling half v2.7.1
+   Compiling rayon-cond v0.4.0
+   Compiling tempfile v3.25.0
+   Compiling slab v0.4.11
+   Compiling indexmap v2.13.0
+   Compiling log v0.4.29
+   Compiling float8 v0.7.0
+   Compiling errno v0.3.14
+   Compiling serde_derive v1.0.229
+   Compiling futures-macro v0.3.34
+   Compiling cudarc v0.19.10
+   Compiling num_cpus v1.17.0
+   Compiling memmap2 v0.9.12
+   Compiling gemm-common v0.19.0
+   Compiling futures-util v0.3.34
+   Compiling zip v9.2.1
+   Compiling console v0.16.2
+   Compiling gemm-f32 v0.19.0
+   Compiling fancy-regex v0.17.0
+   Compiling gemm-f16 v0.19.0
+   Compiling regex v1.12.4
+   Compiling cudaforge v0.1.6
+   Compiling dary_heap v0.3.8
+   Compiling ahash v0.8.12
+   Compiling spm_precompiled v0.1.4
+   Compiling compact_str v0.9.0
+   Compiling gemm-c32 v0.19.0
+   Compiling gemm-c64 v0.19.0
+   Compiling gemm-f64 v0.19.0
+   Compiling tokenizers v0.23.2
+   Compiling safetensors v0.8.0
+   Compiling candle-kernels v0.11.1
+   Compiling mistralrs-quant v0.10.0 (/root/work/mistralrs-new/mistralrs-quant)
+   Compiling futures-executor v0.3.34
+   Compiling gemm v0.19.0
+   Compiling signal-hook-registry v1.4.8
+   Compiling tokio-macros v2.7.2
+   Compiling mio v1.2.4
+   Compiling socket2 v0.6.5
+   Compiling tracing-core v0.1.36
+   Compiling indicatif v0.18.3
+   Compiling tokio v1.54.1
+   Compiling tracing v0.1.44
+   Compiling futures v0.3.34
+   Compiling fancy-regex v0.14.0
+   Compiling sysinfo v0.36.1
+   Compiling candle-core v0.11.1
+   Compiling candle-nn v0.11.1
+warning: mistralrs-quant@0.10.0: Using 6 threads for compilation
+warning: mistralrs-quant@0.10.0: Using cached cutlass at /root/.cudaforge/git/checkouts/cutlass-7127592069c2fe01
+warning: mistralrs-quant@0.10.0: Compiling 63 of 63 kernels
+warning: mistralrs-quant@0.10.0: CUDA 13.2 detected: enable the `cutile` feature for optimized kernels.
+    Finished `release` profile [optimized] target(s) in 5m 46s
+     Running unittests src/lib.rs (work/target_new/release/build/mistralrs-quant/0fa841f095042478/out/mistralrs_quant-0fa841f095042478)
+
+running 81 tests
+test lora::dynamic::cuda::tests::adapter_dispatch_enforces_shapes_rank_and_scale ... ok
+test lora::dynamic::cuda::tests::cuda_dispatch_accepts_decode_and_prefill_inputs ... ok
+test lora::dynamic::cuda::tests::cuda_dispatch_rejects_dtype_and_layout_mismatches ... ok
+test lora::dynamic::execution::tests::adapter_table_installation_is_unique_per_slot ... ok
+test lora::dynamic::execution::tests::adapter_table_owns_linear_and_expert_weights ... ok
+test lora::dynamic::execution::tests::adapter_table_rejects_duplicate_sites ... ok
+test lora::dynamic::execution::tests::adapter_tables_must_match_their_runtime ... ok
+test lora::dynamic::execution::tests::expert_weights_cannot_be_rebound_to_another_site ... ok
+test lora::dynamic::execution::tests::duplicate_insert_does_not_replace_installed_weights ... ok
+test lora::dynamic::execution::tests::persistent_adapter_table_for_an_unrouted_slot_is_inactive ... ok
+test lora::dynamic::execution::tests::ragged_sequence_slots_expand_in_packed_order ... ok
+test lora::dynamic::execution::tests::persistent_adapter_table_routes_installed_weights ... ok
+test lora::dynamic::execution::tests::row_range_scopes_all_executions_and_restores_routes ... ok
+test lora::dynamic::execution::tests::repeated_row_scope_expands_one_route ... ok
+test lora::dynamic::execution::tests::row_remaps_reuse_execution_local_resources ... ok
+test lora::dynamic::execution::tests::row_scope_rejects_out_of_range_routes_without_running ... ok
+test lora::dynamic::execution::tests::row_scope_is_restored_after_panic ... ok
+test lora::dynamic::execution::tests::scope_is_restored_after_panic ... ok
+test lora::dynamic::execution::tests::scopes_nest_and_restore ... ok
+test lora::dynamic::execution::tests::site_weights_block_adapter_table_for_the_same_slot ... ok
+test lora::dynamic::execution::tests::scopes_are_thread_local ... ok
+test lora::dynamic::execution::tests::sites_from_another_runtime_are_rejected ... ok
+test lora::dynamic::execution::tests::weights_for_an_unrouted_slot_do_not_activate_the_site ... ok
+test lora::dynamic::expert::tests::packed_projection_validation_rejects_bad_shapes ... ok
+test lora::dynamic::expert_cuda::tests::direct_dispatch_matches_work_and_projection_boundaries ... ok
+test lora::dynamic::expert_cuda::tests::weak_identity_rejects_expired_and_reordered_entries ... ok
+test lora::dynamic::linear::tests::embedding_delegates_unless_its_site_is_active ... ok
+test lora::dynamic::linear::tests::fast_path_capabilities_are_hidden_only_for_the_targeted_site ... ok
+test lora::dynamic::loader::expert::tests::loads_flat_fused_b_with_expert_major_rank_columns_after_tp_slice ... ok
+test lora::dynamic::expert::tests::routed_weights_scale_down_delta_before_it_is_added ... ok
+test lora::dynamic::loader::expert::tests::loads_packed_interleaved_gate_up_tensors ... ok
+test lora::dynamic::loader::expert::tests::packs_mixtral_w1_w3_w2_names ... ok
+test lora::dynamic::loader::expert::tests::packs_per_expert_peft_tensors_with_rank_padding ... ok
+test lora::dynamic::loader::tests::accepts_safetensors_header_metadata ... ok
+test lora::dynamic::loader::tests::column_sharding_gathers_runtime_order_from_canonical_output_rows ... ok
+test lora::dynamic::loader::tests::embedding_and_malformed_lora_tensors_are_unconsumed ... ok
+test lora::dynamic::loader::tests::loads_compact_expert_site_from_safetensors_metadata ... ok
+test lora::dynamic::loader::tests::loads_each_fused_projection_slice ... ok
+test lora::dynamic::loader::tests::loads_peft_weights_with_column_sharding ... ok
+test lora::dynamic::loader::tests::loads_peft_weights_with_row_sharding ... ok
+test lora::dynamic::loader::tests::loads_peft_weights_with_runtime_feature_permutations ... ok
+test lora::dynamic::loader::tests::rejects_all_unconsumed_tensor_kinds ... ok
+test lora::dynamic::loader::tests::rejects_routed_moe_expert_sites_at_load_time ... ok
+test lora::dynamic::loader::tests::rejects_tensor_sites_declared_as_excluded ... ok
+test lora::dynamic::expert::tests::cpu_reference_supports_f16_and_bf16 ... ok
+test lora::dynamic::loader::tests::rejects_tensor_sites_outside_declared_targets ... ok
+test lora::dynamic::loader::tests::row_sharding_gathers_runtime_order_from_canonical_input_columns ... ok
+test lora::dynamic::loader::tests::site_prefix_alias_loads_canonical_qwen35_moe_adapter_names ... ok
+test lora::dynamic::loader::tests::tensor_index_matches_standard_and_named_pairs ... ok
+test lora::dynamic::loader::tests::tensor_index_rejects_incomplete_and_ambiguous_pairs ... ok
+test lora::dynamic::moe_cuda::tests::descriptor_abi_matches_cuda ... ok
+test lora::dynamic::moe_cuda::tests::descriptors_reject_invalid_rank_and_partial_pointers ... ok
+test lora::dynamic::linear::tests::wrapper_is_inert_without_an_execution_scope ... ok
+test lora::dynamic::moe_cuda::tests::direct_rank128_uses_one_shot_recompute_budget ... ok
+test lora::dynamic::moe_cuda::tests::direct_small_batch_split_plan_matches_vllm_chunking ... ok
+test lora::dynamic::moe_cuda::tests::grouped_wmma_split_plan_uses_the_launched_grid ... ok
+test lora::dynamic::moe_cuda::tests::metadata_capacity_covers_worst_case_pair_fragmentation ... ok
+test lora::dynamic::moe_cuda::tests::output_recompute_cap_balances_occupancy_and_redundant_shrink ... ok
+test lora::dynamic::moe_cuda::tests::output_split_heuristic_fills_small_grids_with_bounded_duplication ... ok
+test lora::dynamic::moe_cuda::tests::projection_layout_supports_packed_gate_up_and_routed_down ... ok
+test lora::dynamic::moe_cuda::tests::selected_descriptor_rank_validation_rejects_invalid_ranges ... ok
+test lora::dynamic::moe_cuda::tests::selected_descriptor_rank_validation_uses_only_requested_slices ... ok
+test lora::dynamic::reference::tests::reference_rejects_different_leading_dimensions_with_equal_row_counts ... ok
+test lora::dynamic::reference::tests::reference_rejects_route_shape_weight_and_dtype_mismatches ... ok
+test lora::dynamic::reference::tests::weights_for_another_site_leave_base_output_unchanged ... ok
+test lora::dynamic::registry::tests::duplicate_sites_must_have_the_same_feature_maps ... ok
+test lora::dynamic::registry::tests::duplicate_sites_must_have_the_same_specification ... ok
+test lora::dynamic::registry::tests::linear_and_expert_sites_share_one_id_namespace ... ok
+test lora::dynamic::registry::tests::linear_feature_maps_must_be_permutations ... ok
+test lora::dynamic::registry::tests::new_sites_cannot_be_registered_after_finalization ... ok
+test lora::dynamic::registry::tests::site_ids_are_independent_of_registration_order ... ok
+test lora::dynamic::registry::tests::site_prefix_aliases_apply_to_linear_and_expert_sites ... ok
+test lora::dynamic::raw::tests::raw_site_activity_matches_delta_execution ... ok
+test lora::dynamic::loader::expert::tests::loads_flat_target_parameters_and_applies_tp_shards ... ok
+test lora::dynamic::reference::tests::mixed_sequence_slots_match_reference_math ... ok
+test lora::dynamic::expert::tests::mixed_base_and_adapters_follow_token_and_expert_routes ... ok
+test lora::dynamic::linear::tests::site_placement_comes_from_the_var_builder ... ok
+test lora::dynamic::cuda::tests::cuda_grouped_matches_per_adapter_loop ... ok
+test lora::dynamic::cuda::tests::cuda_grouped_handles_more_adapters_than_one_launch_holds ... ok
+test lora::dynamic::cuda::tests::cuda_and_fallback_match_at_a_bf16_rounding_boundary ... ok
+test lora::dynamic::cuda::tests::cuda_prefill_and_decode_match_reference_for_mixed_slots ... ok
+
+test result: ok. 81 passed; 0 failed; 0 ignored; 0 measured; 390 filtered out; finished in 3.31s
+
+Filesystem      Size  Used Avail Use% Mounted on
+overlay          50G  4.1G   46G   9% /
+=== ALL BUILDS AND TESTS COMPLETE Sun Nov 29 09:01:16 UTC 2026 ===
+-rw-rw-rw- 1 nobody nogroup 521M Nov 29 08:55 /workspace/bins/mistralrs-new
+-rw-rw-rw- 1 nobody nogroup 521M Nov 29 08:15 /workspace/bins/mistralrs-old
+e3f54f36e6b6019c1273651a8e9aa813f91bf302982d6b0e72a2fca89ad73d38  /workspace/bins/mistralrs-old
+bba416aa84be63715ff25ca1df9ce6d95a81a5b5ff00b223dcea85725eb2e63d  /workspace/bins/mistralrs-new

@@ -1,0 +1,18 @@
+6 blocks; runs above the load limit: 115
+  flagged runs (first 5): ['blk1 pos1 old c8_a0', 'blk1 pos1 old c8_a1', 'blk1 pos1 old c8_a4', 'blk1 pos1 old c32_a8', 'blk1 pos1 old c8_a8']
+
+conc adapters | median ms per token old / new / old2 | new vs old: median change, blocks faster | old2 vs old: median change | tok/s new/old
+   8        0 |   9.19   9.24   9.22 |   +0.7% (per block +1, +1, -0, +1, +1, -0), 2/6 |   +0.3% (max abs per block 1%) | 1.01x
+   8        1 |  12.54  12.65  12.61 |   +1.2% (per block +1, +2, -0, +2, -2, +1), 2/6 |   +1.1% (max abs per block 2%) | 1.09x
+   8        4 |  17.64  12.82  17.68 |  -27.3% (per block -27, -28, -27, -27, -28, -27), 6/6 |   +0.3% (max abs per block 1%) | 1.29x
+   8        8 |  19.59  13.02  19.68 |  -33.5% (per block -35, -33, -33, -34, -34, -33), 6/6 |   +1.2% (max abs per block 7%) | 1.41x
+  32        0 |  14.13  15.09  16.29 |   +5.5% (per block -4, -1, -15, +18, +12, +22), 3/6 |  +12.7% (max abs per block 22%) | 0.94x
+  32        1 |  20.62  26.46  20.92 |  +28.9% (per block +43, -28, -29, +38, +37, +20), 2/6 |   +0.9% (max abs per block 42%) | 0.81x
+  32        4 |  28.21  27.43  31.52 |  -10.7% (per block +15, +12, -14, -8, -14, -30), 4/6 |   +1.9% (max abs per block 29%) | 1.02x
+  32        8 |  31.40  20.06  31.47 |  -36.3% (per block -49, -36, -37, -36, -36, -36), 6/6 |   +0.6% (max abs per block 20%) | 1.53x
+
+Establishment rule (PLAN.md): at a cell, (a) the new build is faster in ALL blocks, and (b) the median change is larger in magnitude than the largest median change at the same concurrency in the unchanged-code cells (0 and 1 adapters, new vs old) and in the old-vs-old-copy control (any adapter count).
+concurrency 8, 8 adapters: INVALID: runs exceeded the load limit; not reported as the rerun
+concurrency 8, 4 adapters: INVALID: runs exceeded the load limit; not reported as the rerun
+concurrency 32, 8 adapters: INVALID: runs exceeded the load limit; not reported as the rerun
+concurrency 32, 4 adapters: INVALID: runs exceeded the load limit; not reported as the rerun

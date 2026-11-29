@@ -1,0 +1,57 @@
+09:16:29 host 94805ecafe3b ok; 96 cores; load 1.68; external CPU median 0.45 max 1.00 cores over 10 s; GPU idle; gpu: NVIDIA GeForce RTX 4090, 210 MHz, 20
+09:16:30 binaries: old e3f54f36e6b6019c  new bba416aa84be6371  old2 e3f54f36e6b6019c
+09:16:37 block 1 position 1: old up (load 1.57)
+09:17:42 block 1 position 1 old: cell order (seed 53): 8:0 8:1 32:1 8:4 32:4 32:0 32:8 8:8
+09:27:29 block 1 position 2: new up (load 4.80)
+09:28:17 block 1 position 2 new: cell order (seed 54): 8:0 32:1 8:1 32:4 32:8 32:0 8:8 8:4
+09:56:55 block 1 position 3: old2 up (load 3.95)
+09:58:00 block 1 position 3 old2: cell order (seed 55): 32:1 8:8 32:0 8:0 8:4 32:4 32:8 8:1
+10:19:14 block 2 position 1: new up (load 3.87)
+10:20:01 block 2 position 1 new: cell order (seed 63): 8:1 8:0 32:0 32:4 32:1 8:4 8:8 32:8
+10:51:18 block 2 position 2: old2 up (load 2.90)
+10:52:22 block 2 position 2 old2: cell order (seed 64): 8:1 32:4 8:4 8:8 32:0 32:1 8:0 32:8
+11:03:31 block 2 position 3: old up (load 4.75)
+11:04:36 block 2 position 3 old: cell order (seed 65): 8:0 32:1 8:8 8:1 32:0 32:8 8:4 32:4
+11:14:00 block 3 position 1: old2 up (load 3.24)
+11:15:05 block 3 position 1 old2: cell order (seed 73): 32:4 8:4 32:1 8:1 8:8 32:8 8:0 32:0
+11:23:39 block 3 position 2: old up (load 3.53)
+11:24:43 block 3 position 2 old: cell order (seed 74): 32:0 8:8 32:1 32:8 32:4 8:0 8:4 8:1
+11:31:55 block 3 position 3: new up (load 5.56)
+11:32:42 block 3 position 3 new: cell order (seed 75): 32:4 8:1 8:4 8:0 32:1 8:8 32:0 32:8
+11:38:24 block 4 position 1: new up (load 4.81)
+11:39:10 block 4 position 1 new: cell order (seed 83): 8:4 32:0 32:1 8:1 8:0 8:8 32:4 32:8
+11:49:39 block 4 position 2: old up (load 3.61)
+11:50:44 block 4 position 2 old: cell order (seed 84): 32:8 8:1 8:4 32:1 8:8 8:0 32:4 32:0
+12:00:32 block 4 position 3: old2 up (load 3.77)
+12:01:37 block 4 position 3 old2: cell order (seed 85): 8:1 32:8 32:4 8:4 8:0 32:0 32:1 8:8
+12:13:56 block 5 position 1: old up (load 2.97)
+12:15:01 block 5 position 1 old: cell order (seed 93): 32:4 8:1 8:8 8:0 8:4 32:1 32:0 32:8
+12:22:51 block 5 position 2: old2 up (load 6.28)
+12:23:56 block 5 position 2 old2: cell order (seed 94): 32:0 8:1 32:4 8:8 32:1 32:8 8:0 8:4
+12:32:47 block 5 position 3: new up (load 2.51)
+12:33:34 block 5 position 3 new: cell order (seed 95): 32:0 32:4 32:8 32:1 8:1 8:0 8:8 8:4
+12:40:16 block 6 position 1: old2 up (load 2.98)
+12:41:21 block 6 position 1 old2: cell order (seed 103): 32:0 8:8 8:4 8:0 8:1 32:4 32:1 32:8
+12:48:53 block 6 position 2: new up (load 4.81)
+12:49:40 block 6 position 2 new: cell order (seed 104): 8:4 32:8 32:0 8:8 32:1 8:1 32:4 8:0
+12:55:00 block 6 position 3: old up (load 2.37)
+12:56:05 block 6 position 3 old: cell order (seed 105): 32:4 8:1 8:8 8:4 32:8 8:0 32:0 32:1
+13:02:00 runs finished; flagged runs: 115
+6 blocks; runs above the load limit: 115
+  flagged runs (first 5): ['blk1 pos1 old c8_a0', 'blk1 pos1 old c8_a1', 'blk1 pos1 old c8_a4', 'blk1 pos1 old c32_a8', 'blk1 pos1 old c8_a8']
+
+conc adapters | median ms per token old / new / old2 | new vs old: median change, blocks faster | old2 vs old: median change | tok/s new/old
+   8        0 |   9.19   9.24   9.22 |   +0.7% (per block +1, +1, -0, +1, +1, -0), 2/6 |   +0.3% (max abs per block 1%) | 1.01x
+   8        1 |  12.54  12.65  12.61 |   +1.2% (per block +1, +2, -0, +2, -2, +1), 2/6 |   +1.1% (max abs per block 2%) | 1.09x
+   8        4 |  17.64  12.82  17.68 |  -27.3% (per block -27, -28, -27, -27, -28, -27), 6/6 |   +0.3% (max abs per block 1%) | 1.29x
+   8        8 |  19.59  13.02  19.68 |  -33.5% (per block -35, -33, -33, -34, -34, -33), 6/6 |   +1.2% (max abs per block 7%) | 1.41x
+  32        0 |  14.13  15.09  16.29 |   +5.5% (per block -4, -1, -15, +18, +12, +22), 3/6 |  +12.7% (max abs per block 22%) | 0.94x
+  32        1 |  20.62  26.46  20.92 |  +28.9% (per block +43, -28, -29, +38, +37, +20), 2/6 |   +0.9% (max abs per block 42%) | 0.81x
+  32        4 |  28.21  27.43  31.52 |  -10.7% (per block +15, +12, -14, -8, -14, -30), 4/6 |   +1.9% (max abs per block 29%) | 1.02x
+  32        8 |  31.40  20.06  31.47 |  -36.3% (per block -49, -36, -37, -36, -36, -36), 6/6 |   +0.6% (max abs per block 20%) | 1.53x
+
+Establishment rule (PLAN.md): at a cell, (a) the new build is faster in ALL blocks, and (b) the median change is larger in magnitude than the largest median change at the same concurrency in the unchanged-code cells (0 and 1 adapters, new vs old) and in the old-vs-old-copy control (any adapter count).
+concurrency 8, 8 adapters: INVALID: runs exceeded the load limit; not reported as the rerun
+concurrency 8, 4 adapters: INVALID: runs exceeded the load limit; not reported as the rerun
+concurrency 32, 8 adapters: INVALID: runs exceeded the load limit; not reported as the rerun
+concurrency 32, 4 adapters: INVALID: runs exceeded the load limit; not reported as the rerun

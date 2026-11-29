@@ -1,0 +1,40 @@
+=== mistral_a2_serial ===
+mistralrs / serial: noise 0.0201, threshold 0.0604; requests evaluated 48/64 (16 incomplete)
+  routed correctly: 38/48  (NOT a pass on the 100% rule)
+  margin d_wrong - d_right: min -0.0446 median 0.1533; d_right median 0.3183 (stand-in noise 0.0201), max 0.4861
+  not routed correctly: 10 (first 10, or all if fewer):
+    prompt 11 adapter adapter_0003: d_right 0.3073 d_wrong 0.2627 nearest other candidate base  [NEAREST IS WRONG]
+    prompt 10 adapter adapter_0003: d_right 0.3862 d_wrong 0.3641 nearest other candidate adapter_0002  [NEAREST IS WRONG]
+    prompt  1 adapter adapter_0001: d_right 0.4861 d_wrong 0.5087 nearest other candidate base  [margin too small]
+    prompt 12 adapter adapter_0003: d_right 0.2871 d_wrong 0.3098 nearest other candidate adapter_0000  [margin too small]
+    prompt 11 adapter adapter_0000: d_right 0.2352 d_wrong 0.2649 nearest other candidate base  [margin too small]
+    prompt  2 adapter adapter_0001: d_right 0.2687 d_wrong 0.3170 nearest other candidate adapter_0002  [margin too small]
+    prompt  3 adapter adapter_0003: d_right 0.4401 d_wrong 0.4895 nearest other candidate adapter_0000  [margin too small]
+    prompt 11 adapter adapter_0002: d_right 0.1858 d_wrong 0.2358 nearest other candidate base  [margin too small]
+    prompt 10 adapter adapter_0000: d_right 0.2860 d_wrong 0.3390 nearest other candidate base  [margin too small]
+    prompt 12 adapter adapter_0002: d_right 0.3235 d_wrong 0.3817 nearest other candidate adapter_0001  [margin too small]
+  probe stats: {'positions': 40960, 'missing_topn': 131, 'dropped_roundtrip': 100, 'errors': 0}
+
+=== mistral_a2_mixed ===
+mistralrs / mixed: noise 0.0201, threshold 0.0604; requests evaluated 48/64 (16 incomplete)
+  routed correctly: 36/48  (NOT a pass on the 100% rule)
+  margin d_wrong - d_right: min -0.0486 median 0.1453; d_right median 0.3386 (stand-in noise 0.0201), max 0.4849
+  not routed correctly: 12 (first 10, or all if fewer):
+    prompt 11 adapter adapter_0003: d_right 0.3154 d_wrong 0.2668 nearest other candidate base  [NEAREST IS WRONG]
+    prompt 10 adapter adapter_0003: d_right 0.3960 d_wrong 0.3758 nearest other candidate adapter_0002  [NEAREST IS WRONG]
+    prompt 12 adapter adapter_0002: d_right 0.3942 d_wrong 0.3963 nearest other candidate adapter_0001  [margin too small]
+    prompt 11 adapter adapter_0000: d_right 0.2470 d_wrong 0.2526 nearest other candidate base  [margin too small]
+    prompt 12 adapter adapter_0003: d_right 0.3230 d_wrong 0.3499 nearest other candidate adapter_0000  [margin too small]
+    prompt 10 adapter adapter_0000: d_right 0.3202 d_wrong 0.3593 nearest other candidate base  [margin too small]
+    prompt  0 adapter adapter_0002: d_right 0.3447 d_wrong 0.3897 nearest other candidate base  [margin too small]
+    prompt  1 adapter adapter_0001: d_right 0.4761 d_wrong 0.5236 nearest other candidate base  [margin too small]
+    prompt  3 adapter adapter_0003: d_right 0.4431 d_wrong 0.4966 nearest other candidate adapter_0000  [margin too small]
+    prompt  2 adapter adapter_0001: d_right 0.2678 d_wrong 0.3225 nearest other candidate adapter_0002  [margin too small]
+  probe stats: {'positions': 40960, 'missing_topn': 144, 'dropped_roundtrip': 100, 'errors': 0}
+
+=== mistral_a2_serial_repeat ===
+mistralrs / serial: noise 0.0201, threshold 0.0604; requests evaluated 0/64 (64 incomplete)
+  routed correctly: 0/0  (NOT a pass on the 100% rule)
+  not routed correctly: 0
+  probe stats: {'positions': 2560, 'missing_topn': 7, 'dropped_roundtrip': 2, 'errors': 0}
+
