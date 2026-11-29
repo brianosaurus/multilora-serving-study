@@ -1,0 +1,43 @@
+2026-11-29T02:53:35 start stock_s1 (stock) load 7.00 8.91 13.56 | module /opt/fast/src/stock/python/sglang/srt/mem_cache/kv_cache_configurator.py
+2026-11-29T02:55:22 stock_s1 ready |  | max_running_requests=4096 | KV #tokens: 600201 | mem usage=0.15 GB
+{"rate": 40.0, "ok": 500, "errors": 0, "ttft_ms": {"p50": 73.93375848187134, "p95": 13229.368730989514, "p99": 14878.764835055918}, "tpot_ms": {"p50": 41.06624542522853, "p95": 44.51457680717956}, "tok_per_s": 3081.3, "max_send_lag_s": 0.003}
+{"rate": 0.0, "ok": 220, "errors": 0, "ttft_ms": {"p50": 18.711160984821618, "p95": 46.522678597830236, "p99": 49.231051699025556}, "tpot_ms": {"p50": 4.925487055186563, "p95": 4.970684690892489}, "tok_per_s": 196.2, "max_send_lag_s": 0}
+{"rate": 0.0, "ok": 2256, "errors": 0, "ttft_ms": {"p50": 1296.9387055491097, "p95": 5996.123814053135, "p99": 6357.811934896739}, "tpot_ms": {"p50": 36.80943398036092, "p95": 41.4037931968062}, "tok_per_s": 3862.8, "max_send_lag_s": 0}
+2026-11-29T03:00:40 stock_s1 decode log lines: 848, with graph: 777
+2026-11-29T03:00:52 done stock_s1
+2026-11-29T03:01:02 start patched_s1 (patched) load 6.48 8.14 11.50 | module /opt/fast/src/patched/python/sglang/srt/mem_cache/kv_cache_configurator.py
+2026-11-29T03:02:10 patched_s1 ready | Admission limit defaults to 128 requests (the request pool holds 4096) | max_running_requests=4096 | KV #tokens: 599470 | mem usage=0.31 GB
+{"rate": 40.0, "ok": 500, "errors": 0, "ttft_ms": {"p50": 43.039031501393765, "p95": 2243.2683741208166, "p99": 3054.0767909912383}, "tpot_ms": {"p50": 12.036952488014371, "p95": 13.315916097059288}, "tok_per_s": 4673.7, "max_send_lag_s": 0.003}
+{"rate": 0.0, "ok": 220, "errors": 0, "ttft_ms": {"p50": 20.473779004532844, "p95": 48.21427013957872, "p99": 56.03578780777753}, "tpot_ms": {"p50": 4.925670902021082, "p95": 4.969564461359932}, "tok_per_s": 195.7, "max_send_lag_s": 0}
+{"rate": 0.0, "ok": 2256, "errors": 0, "ttft_ms": {"p50": 2461.4354660152458, "p95": 4166.2897470232565, "p99": 4267.214643378975}, "tpot_ms": {"p50": 10.6095700038003, "p95": 13.26161313767171}, "tok_per_s": 7713.2, "max_send_lag_s": 0}
+2026-11-29T03:06:36 patched_s1 decode log lines: 910, with graph: 910
+2026-11-29T03:06:48 done patched_s1
+2026-11-29T03:06:59 start stock_s2 (stock) load 7.64 7.92 10.33 | module /opt/fast/src/stock/python/sglang/srt/mem_cache/kv_cache_configurator.py
+2026-11-29T03:08:07 stock_s2 ready |  | max_running_requests=4096 | KV #tokens: 600201 | mem usage=0.15 GB
+{"rate": 40.0, "ok": 500, "errors": 0, "ttft_ms": {"p50": 73.0677205719985, "p95": 13528.02016948117, "p99": 15131.082956976023}, "tpot_ms": {"p50": 42.084957087835335, "p95": 45.250543436647085}, "tok_per_s": 3048.6, "max_send_lag_s": 0.011}
+{"rate": 0.0, "ok": 220, "errors": 0, "ttft_ms": {"p50": 20.554009010083973, "p95": 46.76692054490559, "p99": 49.829240278340876}, "tpot_ms": {"p50": 4.930816885949238, "p95": 4.98340796429135}, "tok_per_s": 195.7, "max_send_lag_s": 0}
+{"rate": 0.0, "ok": 2256, "errors": 0, "ttft_ms": {"p50": 1221.3478295016102, "p95": 5998.263608693378, "p99": 6174.758192471927}, "tpot_ms": {"p50": 37.11831086593878, "p95": 41.57176579708072}, "tok_per_s": 3830.1, "max_send_lag_s": 0}
+2026-11-29T03:13:27 stock_s2 decode log lines: 850, with graph: 779
+2026-11-29T03:13:39 done stock_s2
+2026-11-29T03:13:51 start patched_s2 (patched) load 11.08 9.40 10.09 | module /opt/fast/src/patched/python/sglang/srt/mem_cache/kv_cache_configurator.py
+2026-11-29T03:14:58 patched_s2 ready | Admission limit defaults to 128 requests (the request pool holds 4096) | max_running_requests=4096 | KV #tokens: 600201 | mem usage=0.31 GB
+{"rate": 40.0, "ok": 500, "errors": 0, "ttft_ms": {"p50": 41.108182980678976, "p95": 2016.0002081247499, "p99": 2438.872842093697}, "tpot_ms": {"p50": 11.833844121589554, "p95": 12.539057690836348}, "tok_per_s": 4662.9, "max_send_lag_s": 0.003}
+{"rate": 0.0, "ok": 220, "errors": 0, "ttft_ms": {"p50": 18.802361970301718, "p95": 46.20806956663727, "p99": 49.80479874531739}, "tpot_ms": {"p50": 4.928959267283607, "p95": 4.968509595750624}, "tok_per_s": 196.2, "max_send_lag_s": 0}
+{"rate": 0.0, "ok": 2256, "errors": 0, "ttft_ms": {"p50": 2497.795940027572, "p95": 4266.0168539732695, "p99": 4342.527956352569}, "tpot_ms": {"p50": 10.690653090288231, "p95": 13.284674578659809}, "tok_per_s": 7643.9, "max_send_lag_s": 0}
+2026-11-29T03:19:25 patched_s2 decode log lines: 911, with graph: 911
+2026-11-29T03:19:37 done patched_s2
+2026-11-29T03:19:48 start stock_s3 (stock) load 20.82 14.09 11.72 | module /opt/fast/src/stock/python/sglang/srt/mem_cache/kv_cache_configurator.py
+2026-11-29T03:20:56 stock_s3 ready |  | max_running_requests=4096 | KV #tokens: 600201 | mem usage=0.15 GB
+{"rate": 40.0, "ok": 500, "errors": 0, "ttft_ms": {"p50": 75.81973652122542, "p95": 13694.837944646126, "p99": 15431.364076758035}, "tpot_ms": {"p50": 42.49770733881668, "p95": 45.37237003498653}, "tok_per_s": 3015.8, "max_send_lag_s": 0.018}
+{"rate": 0.0, "ok": 220, "errors": 0, "ttft_ms": {"p50": 19.94277851190418, "p95": 46.67661419953219, "p99": 53.39389554574155}, "tpot_ms": {"p50": 4.929190700943399, "p95": 4.972745821624625}, "tok_per_s": 196.1, "max_send_lag_s": 0}
+{"rate": 0.0, "ok": 2256, "errors": 0, "ttft_ms": {"p50": 1172.9002264910378, "p95": 6277.9932175180875, "p99": 6386.1515129043255}, "tpot_ms": {"p50": 38.16000664172195, "p95": 42.62672874372541}, "tok_per_s": 3898.2, "max_send_lag_s": 0}
+2026-11-29T03:26:15 stock_s3 decode log lines: 849, with graph: 783
+2026-11-29T03:26:27 done stock_s3
+2026-11-29T03:26:37 start patched_s3 (patched) load 13.30 15.94 14.01 | module /opt/fast/src/patched/python/sglang/srt/mem_cache/kv_cache_configurator.py
+2026-11-29T03:27:45 patched_s3 ready | Admission limit defaults to 128 requests (the request pool holds 4096) | max_running_requests=4096 | KV #tokens: 599470 | mem usage=0.31 GB
+{"rate": 40.0, "ok": 500, "errors": 0, "ttft_ms": {"p50": 40.713184454943985, "p95": 1981.7043707356781, "p99": 2428.8930325896936}, "tpot_ms": {"p50": 11.644525794400707, "p95": 12.766642094402771}, "tok_per_s": 4670.9, "max_send_lag_s": 0.004}
+{"rate": 0.0, "ok": 220, "errors": 0, "ttft_ms": {"p50": 17.67645205836743, "p95": 46.006958989892155, "p99": 49.40916488529183}, "tpot_ms": {"p50": 4.931215842632122, "p95": 4.975382852686748}, "tok_per_s": 196.3, "max_send_lag_s": 0}
+{"rate": 0.0, "ok": 2256, "errors": 0, "ttft_ms": {"p50": 2480.486200482119, "p95": 4239.6546437521465, "p99": 4365.2914293750655}, "tpot_ms": {"p50": 10.79265866153617, "p95": 13.299483212360041}, "tok_per_s": 7693.9, "max_send_lag_s": 0}
+2026-11-29T03:32:11 patched_s3 decode log lines: 912, with graph: 912
+2026-11-29T03:32:23 done patched_s3
+2026-11-29T03:32:23 DONE_ADMISSION

@@ -1,0 +1,21 @@
+== r40
+stock    medians: p50 TTFT     73.9 ms  p95 TTFT  13528.0 ms  TPOT  42.08 ms  tok/s  3048.6  errors 0
+         per start p95 [13229, 13528, 13695]  tok/s [3081, 3049, 3016]
+patched  medians: p50 TTFT     41.1 ms  p95 TTFT   2016.0 ms  TPOT  11.83 ms  tok/s  4670.9  errors 0
+         per start p95 [2243, 2016, 1982]  tok/s [4674, 4663, 4671]
+== c1
+stock    medians: p50 TTFT     19.9 ms  p95 TTFT     46.7 ms  TPOT   4.93 ms  tok/s   196.1  errors 0
+         per start p95 [47, 47, 47]  tok/s [196, 196, 196]
+patched  medians: p50 TTFT     18.8 ms  p95 TTFT     46.2 ms  TPOT   4.93 ms  tok/s   196.2  errors 0
+         per start p95 [48, 46, 46]  tok/s [196, 196, 196]
+== c256
+stock    medians: p50 TTFT   1221.3 ms  p95 TTFT   5998.3 ms  TPOT  37.12 ms  tok/s  3862.8  errors 0
+         per start p95 [5996, 5998, 6278]  tok/s [3863, 3830, 3898]
+patched  medians: p50 TTFT   2480.5 ms  p95 TTFT   4239.7 ms  TPOT  10.69 ms  tok/s  7693.9  errors 0
+         per start p95 [4166, 4266, 4240]  tok/s [7713, 7644, 7694]
+stock decode log lines 2547 graph 2339 91.8%
+patched decode log lines 2733 graph 2733 100.0%
+== decision rule (medians over 3 starts)
+c1 TTFT p50 ratio 0.943  TPOT ratio 1.0 (limit 1.10)
+c256 tok/s ratio 1.992 (need >= 0.95)   p95 TTFT ratio 0.707   p50 TTFT ratio 2.031
+r40 p95 TTFT ratio 0.149 (h3 needs <= 0.5)   tok/s ratio 1.532

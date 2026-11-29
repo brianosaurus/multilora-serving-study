@@ -274,3 +274,5 @@ Plan (option 13) and a correction of its base rate ("2 of 6" was wrong; 2 of 8) 
 - 2026-11-28 (correction to the entry above): the wider unit run had 15 failures, not all in the unified-hicache tests as I first said: 5 are numerical mismatches in `test_prefix_valid_fp8_pool.py` (identical on unmodified main) and 10 are in the unified-hicache host-transfer tests (9 also on unmodified main, one order-dependent and unexplained). Not edited: the earlier entry. `followup/sglang_cliff/tier128/RESULTS.md` is corrected.
 
 - 2026-11-28: SGLang PR #53433 admission-cap comparison on a new 4090 pod (`81f732f149f3`); plan `followup/sglang_cliff/admission_plan.md` committed before the runs. The review agent asked for main and current-head numbers at c1 and c256; the earlier numbers measured the pool-cap revision. Exploratory, FLAGGED.
+
+- 2026-11-29: Results of the admission-cap comparison (`followup/sglang_cliff/admission/RESULTS.md`): all pre-registered thresholds passed; stock_s3 started at load 20.8 and is FLAGGED. Local commit only, not pushed.
